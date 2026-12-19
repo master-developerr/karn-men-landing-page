@@ -137,3 +137,13 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **Regret section ("Before you close this page"):** rewritten around the resolution that gets dropped by 10 January. Three cost rows: Rs 648 saving lost at 11:59 pm on 5 January, six weeks (date filled by `[data-six]`), the same year with one more dropped resolution.
 - **Tracking tags renamed:** `newyear_lp`, `newyear_register`. JS state key `karn_xmas2` and CSS class `.xmas` keep their old names on purpose (internal only).
 - **Owner to-do:** the Shopify discount codes `KARNXMAS5`, `KARNXMAS10`, `KARNXMAS15` still carry the Christmas name. The page sends those exact codes, so either create them as they are or rename them in Shopify and in the `CODES` constant together. Confirm the 5 January end date. The regret copy is new and needs owner approval.
+
+## 17. Celebration pass (19 Dec 2026)
+- **Hero:** the portrait is now the full-bleed hero background (`.hbg`), with a dark scrim on the text side. The three product images stay as their own tiles on top. A giant outlined "2027" sits behind the headline and drifts on scroll.
+- **Fireworks and glitter:** rockets launch and burst in the hero and the final section; gold glitter drifts in the hero, the quote and the final section. Canvases only run while visible.
+- **Confetti:** `karnConfetti()` fires two party poppers (once per visit shortly after load, again when the 2027 finale rolls in, and on game win and register). A single burst comes from the pointer on the hero and regret buttons. All of it is off with reduced motion.
+- **Gold ticker band** under the hero, a **2027 odometer** that rolls up in the final section, double-bezel cards with a pointer spotlight, arrow-island buttons with a slight magnetic pull.
+- **Portraits ("What he carries"):** `img/tc-unbothered.jpg`, `tc-edge.jpg` and `tc-magnetic.jpg` are tone-matched copies (lifted grey backdrop) of the three originals so Magnetic no longer looks darker. The originals stay in `img/`.
+- **Phone only (max-width 760px):** hidden are the big quote section, the ebook chapter list, the AM/PM split, the "How KARN builds him" steps, the divider ornaments, reviews 3 and 4, the third regret row, FAQ items 6 and up, and the free-extras subline. The three portraits become a swipe row. Page height at 390 px went from about 17,200 to about 14,000.
+- **Where to look:** all new CSS is in the last blocks of the stylesheet ("Celebration layer", "Hero: the portrait is the full background", "Phone only"); behaviour is in the script block commented "celebration layer: behaviour".
+
