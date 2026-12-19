@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 42-Day Routine Tracker | KARN Men</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a0909;--paper:#f4f0ea;--wine:#993e51;--gold:#c9a45c;--line:#d8cfc3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.55 Outfit,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{letter-spacing:.3em;font-weight:600;font-size:.8rem}
+h1{font:700 clamp(1.8rem,4vw,2.6rem)/1.15 'Libre Baskerville',serif;margin:18px 0 10px;text-wrap:balance}
+p{max-width:62ch;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;background:var(--wine);color:#fff;border:0;font:600 .95rem Outfit,sans-serif;cursor:pointer}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 32px}
+.how div{border-top:2px solid var(--wine);padding-top:10px;font-size:.9rem}
+.how b{display:block}
+.wk{margin-top:22px;break-inside:avoid}
+.wk h2{font:700 1.05rem 'Libre Baskerville',serif;margin:0 0 8px;display:flex;justify-content:space-between;gap:12px}
+.wk h2 small{font:400 .85rem Outfit,sans-serif;color:#6b625a}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.85rem}
+th,td{border:1px solid var(--line);padding:6px 4px;text-align:center}
+th{font-weight:600;background:#ebe4da}
+td:first-child,th:first-child{text-align:left;width:26%;padding-left:8px}
+.box{display:inline-block;width:16px;height:16px;border:1.5px solid #8a8076;border-radius:3px}
+.notes{margin-top:8px;border-bottom:1px solid var(--line);height:26px;font-size:.8rem;color:#6b625a}
+.foot{margin-top:36px;font-size:.8rem;color:#6b625a}
+@media(max-width:600px){.how{grid-template-columns:1fr}table{font-size:.72rem}td:first-child,th:first-child{width:30%}}
+@media print{body{background:#fff}.noprint{display:none}.wrap{padding:0}.wk{margin-top:14px}}
+</style></head>
+<body><div class="wrap">
+<div class="top"><span class="brand">KARN MEN</span><button class="btn noprint" type="button" onclick="print()">Print or save as PDF</button></div>
+<h1>The 42-Day Routine Tracker</h1>
+<p>Six weeks is about how long the routine takes to show. Print this, stick it on your mirror, and tick each step as you do it. If you miss a day, carry on the next morning. The streak matters more than a perfect week.</p>
+<div class="how">
+<div><b>Morning</b>Alpha Clear facewash, pat dry, then SunDefy on face, ears and neck.</div>
+<div><b>Night</b>Alpha Clear facewash, then 3 to 4 drops of Derma Bright before sleep.</div>
+<div><b>Sunday</b>One photo in the same spot and the same light. Compare only with last week.</div>
+</div>
+<div id="weeks"></div>
+<p class="foot">Results vary from man to man. This tracker is a habit aid, not medical advice. karnmen.com</p>
+</div>
+<script>
+const looks=['Week 1: notice how oily you feel by midday.','Week 2: look for less oil by noon.','Week 3: keep going, this is where most men quit.','Week 4: check your marks against your week 1 photo.','Week 5: note any change in tone.','Week 6: put your week 1 and week 6 photos side by side.'];
+const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+document.getElementById('weeks').innerHTML=looks.map((l,i)=>`<section class="wk"><h2>Week ${i+1}<small>${l}</small></h2><table><thead><tr><th scope="col">Step</th>${days.map(d=>`<th scope="col">${d}</th>`).join('')}</tr></thead><tbody>${['Morning','Night'].map(r=>`<tr><td>${r}</td>${days.map(()=>'<td><span class="box"></span></td>').join('')}</tr>`).join('')}<tr><td>Sunday photo</td>${days.map((d,j)=>`<td>${j===6?'<span class="box"></span>':''}</td>`).join('')}</tr></tbody></table><div class="notes">Notes:</div></section>`).join('');
+</script>
+</body></html>

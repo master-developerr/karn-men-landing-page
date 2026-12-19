@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KARN Men routine</title>
+<meta name="claude:search" content="A premium, editorial sales funnel page for a men's skincare routine of three products (facewash, serum, sunscreen) sold as one bundle in a Christmas and New Year offer. Everything is centred in one column: a countdown bar, a large centred serif headline over a full-width portrait, the routine explained step by step, a ruled before-and-now table, a drawn timeline, before-and-after sliders, customer videos, a lab results table, a receipt-style price ledger that drops to 999 rupees, the order box, FAQ and a closing call to action. On arrival a pop-up card game asks the visitor to flip three of nine face-down cards to reveal the three products and win a discount; later a second pop-up offers another 10% for a name and email. Near-black and ivory with wine red and a little gold.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{color-scheme:dark;
+  --ink:#0a0909;--ink2:#121010;--paper:#f4f0ea;--paper2:#ebe5dc;
+  --t:#e9e4dd;--t2:#a59e95;--pt:#1c1917;--pt2:#6b645c;
+  --line:#2a2525;--pline:#d9d1c5;
+  --wine:#993e51;--wine2:#ad4a5f;--gold:#c9a45c;
+  --ok:#3f7d57;
+  --r-btn:4px;--r-img:3px;--r-box:6px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:84px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--ink);color:var(--t);font:400 1.0625rem/1.65 Outfit,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px;text-align:center}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;line-height:1.14;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(2.4rem,6.2vw,5.2rem);letter-spacing:-.03em}
+h2{font-size:clamp(2rem,4.6vw,3.6rem);letter-spacing:-.025em}
+h3{font-size:1.3rem}
+p{margin:0 auto 1em;max-width:58ch;text-wrap:pretty}
+b,strong{font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+.sec{padding:clamp(80px,11vw,150px) max(6vw,20px)}
+.wrap{max-width:1040px;margin-inline:auto}
+.lede{font-size:clamp(1.06rem,1.5vw,1.25rem);color:var(--t2);font-weight:300}
+.kick{font-size:.78rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.paper{background:var(--paper);color:var(--pt)}
+.paper .lede{color:var(--pt2)}
+.paper .kick{color:var(--wine)}
+.small{font-size:.875rem}
+.dim{color:var(--t2)}.paper .dim{color:var(--pt2)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 36px;background:var(--wine);color:#fff;text-decoration:none;font:500 1rem/1 Outfit,sans-serif;letter-spacing:.02em;border:0;border-radius:var(--r-btn);cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--wine2)}
+.btn.light{background:var(--t);color:var(--ink)}.btn.light:hover{background:#fff}
+.btn.line{background:transparent;color:inherit;border:1px solid currentColor}
+.btn.wide{width:min(100%,420px)}
+.btn:disabled{opacity:.6;cursor:default}
+.tl-link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* bar + header */
+.bar{background:var(--wine);color:#fff;font-size:.875rem;padding:9px 16px;letter-spacing:.01em}
+.bar .num{font-weight:600}
+header{position:sticky;top:0;z-index:20;background:rgba(10,9,9,.94);border-bottom:1px solid var(--line)}
+header .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;max-width:1240px;margin:auto;padding:10px max(5vw,16px)}
+.logo{height:28px;width:auto;grid-column:2}
+.saved{justify-self:start;font-size:.8125rem;color:var(--gold);text-decoration:none;white-space:nowrap}
+.bagbtn{justify-self:end;position:relative;width:44px;height:44px;border:0;background:transparent;color:var(--t);cursor:pointer;display:grid;place-items:center}
+.bagbtn svg{width:22px;height:22px}
+.bagbtn i{position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:var(--wine);color:#fff;font:600 11px/18px Outfit,sans-serif;font-style:normal;padding:0 4px}
+.bagbtn i:empty{display:none}
+@media(max-width:420px){.logo{height:22px}.saved{font-size:.75rem}}
+
+/* hero */
+.hero{padding:clamp(64px,9vw,120px) max(6vw,20px) 0}
+.hero .lede{margin:26px auto 36px;max-width:46ch}
+.proofline{margin-top:22px;font-size:.875rem;color:var(--t2)}
+.proofline b{color:var(--t);font-weight:500}
+.heroimg{margin:clamp(56px,7vw,88px) auto 0;max-width:1240px;aspect-ratio:16/7;overflow:hidden}
+.heroimg img{width:100%;height:100%;object-fit:cover;object-position:68% 28%}
+@media(max-width:700px){.heroimg{aspect-ratio:4/5}.heroimg img{object-position:72% 20%}}
+
+/* routine */
+.routine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:64px;text-align:left}
+.routine img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-img)}
+.routine .n{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:18px 0 10px;margin-bottom:14px;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.routine .n span:last-child{color:var(--t2);letter-spacing:.06em}
+.routine h3{margin-bottom:10px}
+.routine p{font-size:.96875rem;color:var(--t2);margin:0}
+@media(max-width:820px){.routine{grid-template-columns:minmax(0,1fr);max-width:440px;margin-inline:auto}}
+.ampm{display:flex;justify-content:center;gap:clamp(28px,6vw,80px);margin-top:64px;padding-top:36px;border-top:1px solid var(--line)}
+.ampm div{font-size:.9375rem;color:var(--t2)}
+.ampm b{display:block;font:400 1.5rem "Libre Baskerville",serif;color:var(--t);margin-bottom:4px}
+
+/* mirror */
+.mlist{max-width:720px;margin:48px auto 0;border-top:1px solid var(--pline)}
+.mlist p{max-width:none;margin:0;padding:22px 8px;border-bottom:1px solid var(--pline);font:400 clamp(1.15rem,2vw,1.4rem)/1.4 "Libre Baskerville",serif;color:var(--pt)}
+.mlist p span{display:block;font:300 .96875rem/1.5 Outfit,sans-serif;color:var(--pt2);margin-top:6px}
+
+/* become */
+.become{background:linear-gradient(180deg,rgba(10,9,9,.88),rgba(10,9,9,.97)),url(img/hero.webp) 70% 30%/cover no-repeat}
+.vs{width:100%;max-width:820px;margin:52px auto 0;border-collapse:collapse;text-align:left;font-size:1rem}
+.vs th{font:500 .78rem Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--t2);padding:0 16px 14px;border-bottom:1px solid var(--line)}
+.vs th:last-child{color:var(--gold)}
+.vs td{padding:20px 16px;border-bottom:1px solid var(--line);vertical-align:top;width:50%}
+.vs td:first-child{color:var(--t2)}
+.vs td:last-child{color:var(--t);font-weight:500}
+@media(max-width:520px){.vs td,.vs th{padding-inline:8px}.vs{font-size:.9375rem}}
+.quote{font:400 clamp(1.4rem,2.8vw,2rem)/1.4 "Libre Baskerville",serif;max-width:26ch;margin:72px auto 0;color:var(--t)}
+
+/* timeline */
+.line3{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:64px}
+.line3::before{content:"";position:absolute;top:7px;left:16.6%;right:16.6%;height:1px;background:var(--pline);transform:scaleX(var(--lp,1));transform-origin:left}
+.line3 div{position:relative;padding:0 14px}
+.line3 div::before{content:"";display:block;width:15px;height:15px;border-radius:50%;background:var(--paper);border:1px solid var(--wine);margin:0 auto 22px}
+.line3 div:first-child::before{background:var(--wine)}
+.line3 small{display:block;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--wine);margin-bottom:6px}
+.line3 b{display:block;font:400 1.5rem "Libre Baskerville",serif;margin-bottom:8px}
+.line3 p{font-size:.96875rem;color:var(--pt2);margin:0}
+@media(max-width:700px){.line3{grid-template-columns:minmax(0,1fr);gap:40px}.line3::before{display:none}}
+
+/* proof */
+.bas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:56px}
+@media(max-width:760px){.bas{grid-template-columns:minmax(0,1fr);max-width:440px;margin-inline:auto}}
+.ba{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:var(--r-img);background:#111;touch-action:pan-y;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .af{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .hd{position:absolute;top:0;bottom:0;left:var(--x,50%);width:1px;background:#fff;transform:translateX(-50%)}
+.ba .hd::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+.ba .lb{position:absolute;top:12px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(10,9,9,.7);padding:4px 8px;border-radius:2px}
+.ba .lb.b{left:12px}.ba .lb.a{right:12px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.who{padding-top:14px;font-size:.9375rem;color:var(--t2)}.who b{display:block;color:var(--t);font-weight:500}
+.vgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:48px}
+.vc{position:relative;background:#000;aspect-ratio:9/16;overflow:hidden;border-radius:var(--r-img)}
+.vc video,.vc img{width:100%;height:100%;object-fit:cover}
+.vc button{position:absolute;inset:0;width:100%;background:linear-gradient(0deg,rgba(0,0,0,.55),rgba(0,0,0,0) 40%);border:0;cursor:pointer;color:#fff;display:flex;align-items:flex-end;justify-content:space-between;padding:12px;font:400 .875rem Outfit,sans-serif}
+.play{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.85);display:grid;place-items:center}
+.play::before{content:"";border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+@media(max-width:860px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.labt{width:100%;max-width:820px;margin:48px auto 0;border-collapse:collapse;text-align:left;font-size:.96875rem}
+.labt th{font:500 .75rem Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--t2);padding:0 12px 12px;border-bottom:1px solid var(--line)}
+.labt td{padding:18px 12px;border-bottom:1px solid var(--line)}
+.labt td:nth-child(2){font:400 1.4rem "Libre Baskerville",serif;color:var(--gold)}
+.labt a{color:var(--t2)}
+@media(max-width:560px){.labt .hide{display:none}}
+.cite{font-size:.8125rem;color:var(--t2);margin-top:18px;max-width:70ch}
+.sep{height:1px;background:var(--line);max-width:1040px;margin:clamp(72px,9vw,112px) auto}
+
+/* ledger */
+.ledger{max-width:560px;margin:52px auto 0;background:var(--paper);color:var(--pt);border-radius:var(--r-box);padding:clamp(24px,4vw,40px);text-align:left}
+.ledger h3{text-align:center;font-size:1.05rem;font-family:Outfit,sans-serif;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--pt2);margin-bottom:22px}
+.lr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-top:1px solid var(--pline);align-items:baseline}
+.lr .k{font-size:1rem}
+.lr .v{font-size:1rem;font-variant-numeric:tabular-nums;text-align:right}
+.lr .d{grid-column:1/-1;font-size:.875rem;color:var(--pt2)}
+.lr.on .v{color:var(--ok)}
+.lr.off .k,.lr.off .v{color:#9a9188}
+.lr.off .v{text-decoration:line-through}
+.lr .act{grid-column:1/-1;margin-top:8px}
+.lr .act .btn{min-height:44px;padding:0 20px;font-size:.9375rem}
+.lr.total{border-top:2px solid var(--pt);padding-top:20px}
+.lr.total .k{font-weight:600}
+.lr.total .v{font:400 2.4rem/1 "Libre Baskerville",serif}
+.state{font-size:.8125rem;margin-left:8px;color:var(--ok);letter-spacing:.04em}
+
+/* included */
+.incl{max-width:640px;margin:48px auto 0;border-top:1px solid var(--pline);text-align:left}
+.incl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 4px;border-bottom:1px solid var(--pline);align-items:baseline}
+.incl b{display:block;font-weight:500}
+.incl span{font-size:.9375rem;color:var(--pt2)}
+.incl .v{font-variant-numeric:tabular-nums;color:var(--pt);white-space:nowrap}
+
+/* buy */
+.obox{max-width:600px;margin:48px auto 0;text-align:left}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.trio img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r-img)}
+.trio span{display:block;text-align:center;font-size:.8125rem;color:var(--t2);margin-top:8px}
+.osum{margin-top:28px;border-top:1px solid var(--line)}
+.osum div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.96875rem;font-variant-numeric:tabular-nums}
+.osum .g{color:#8fc3a2}
+.osum .x{color:var(--t2)}
+.otot{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 6px}
+.otot span{font-weight:500}
+.otot strong{font:400 2.6rem/1 "Libre Baskerville",serif;font-variant-numeric:tabular-nums}
+.otot s{font:300 1rem Outfit,sans-serif;color:var(--t2);margin-right:10px}
+.onote{font-size:.9375rem;color:var(--t2);margin:0 0 22px;max-width:none}
+.obox .btn{width:100%}
+.meta{text-align:center;font-size:.8125rem;color:var(--t2);margin-top:14px;max-width:none}
+.singles{margin-top:28px;font-size:.9375rem;text-align:center}
+.singles summary{cursor:pointer;color:var(--t2);list-style:none;text-decoration:underline;text-underline-offset:4px}
+.singles summary::-webkit-details-marker{display:none}
+.sgl{margin-top:16px;border-top:1px solid var(--line);text-align:left}
+.sgl div{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.sgl img{width:52px;height:52px;border-radius:var(--r-img);object-fit:cover}
+.sgl small{color:var(--t2)}
+.sgl button{min-height:44px;border:1px solid #4a4242;background:transparent;border-radius:var(--r-btn);padding:0 14px;font:500 .875rem Outfit,sans-serif;cursor:pointer;color:var(--t)}
+.sgl p{font-size:.875rem;color:var(--t2);margin:14px 0 0;max-width:none}
+
+/* cost of leaving */
+.cost{max-width:720px;margin:48px auto 0;border-top:1px solid var(--line);text-align:left}
+.cost div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:22px 4px;border-bottom:1px solid var(--line);align-items:baseline}
+.cost b{font:400 1.5rem/1.2 "Libre Baskerville",serif;color:var(--t)}
+.cost span{color:var(--t2)}
+@media(max-width:520px){.cost div{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+/* faq */
+.faqs{max-width:760px;margin:48px auto 0;text-align:left;border-top:1px solid var(--pline)}
+.faqs details{border-bottom:1px solid var(--pline)}
+.faqs summary{cursor:pointer;list-style:none;padding:22px 44px 22px 0;font-weight:500;font-size:1.0625rem;position:relative}
+.faqs summary::-webkit-details-marker{display:none}
+.faqs summary::after{content:"";position:absolute;right:8px;top:30px;width:10px;height:10px;border-right:1.5px solid var(--wine);border-bottom:1.5px solid var(--wine);transform:rotate(45deg);transition:transform .2s}
+.faqs details[open] summary::after{transform:rotate(-135deg);top:34px}
+.faqs p{color:var(--pt2);margin:0 0 22px;max-width:none}
+
+/* final */
+.final{background:linear-gradient(180deg,var(--ink),#1a0b0f)}
+.cd4{display:inline-flex;gap:clamp(18px,4vw,40px);margin:12px auto 40px;font-variant-numeric:tabular-nums}
+.cd4 b{display:block;font:400 clamp(2rem,4vw,2.8rem)/1 "Libre Baskerville",serif}
+.cd4 span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--t2)}
+.ps{max-width:600px;margin:64px auto 0;border-top:1px solid var(--line);padding-top:28px;font-size:.96875rem;color:var(--t2);text-align:left}
+.ps b{color:var(--t)}
+footer{border-top:1px solid var(--line);padding:36px max(5vw,16px);font-size:.875rem;color:var(--t2)}
+footer p{max-width:none;margin:0 0 6px}
+footer a{color:var(--t)}
+
+/* sticky */
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(10,9,9,.97);border-top:1px solid var(--line);padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);transition:transform .3s;text-align:left}
+.sbar.on{transform:none}
+.sbar .in{display:flex;align-items:center;gap:16px;justify-content:space-between;max-width:1240px;margin:auto}
+.sbar b{display:block;font-size:.9375rem;font-weight:500}
+.sbar small{color:var(--t2);font-size:.8125rem}
+.sbar .btn{min-height:48px;padding:0 26px;flex:none}
+
+/* modals */
+.scrim{position:fixed;inset:0;z-index:50;background:rgba(5,4,4,.82);display:none;align-items:center;justify-content:center;padding:14px}
+.scrim.on{display:flex}
+.modal{position:relative;width:min(100%,500px);max-height:calc(100dvh - 28px);overflow:auto;border-radius:var(--r-box);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.modal.dark{background:#0e0c0c;border:1px solid #3a3020;color:var(--t)}
+.modal.lightm{background:var(--paper);color:var(--pt)}
+.mpad{padding:clamp(26px,5vw,38px) clamp(20px,5vw,36px)}
+.close{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:transparent;color:inherit;cursor:pointer;z-index:3;display:grid;place-items:center}
+.close::before,.close::after{content:"";position:absolute;width:16px;height:1.5px;background:currentColor;transform:rotate(45deg)}
+.close::after{transform:rotate(-45deg)}
+.modal h2{font-size:clamp(1.6rem,5vw,2.1rem)}
+.modal .lede{font-size:1rem;margin:12px auto 0}
+.modal .kick{margin-bottom:14px}
+.modal.lightm .kick{color:var(--wine)}
+.modal.lightm .lede{color:var(--pt2)}
+
+/* card game */
+.deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:min(100%,330px,max(150px,calc((100dvh - 360px)*.72)));margin:18px auto 0;perspective:900px}
+@media(max-height:760px){#gameM .mpad{padding:20px 18px}#gameM h2{font-size:1.45rem}#gameM .lede{font-size:.9rem;margin-top:8px}#gameM .kick{margin-bottom:8px}.gcount{margin-top:10px}}
+@media(max-height:600px){#gameM h2{font-size:1.25rem}#gameM .lede{font-size:.85rem;line-height:1.45}.found{display:none}}
+.card{position:relative;aspect-ratio:3/4;border:0;padding:0;background:none;cursor:pointer;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card.up{transform:rotateY(180deg);cursor:default}
+.card:disabled:not(.up){cursor:default;opacity:.45}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--r-box);overflow:hidden}
+.card .b{background:linear-gradient(160deg,#5a2431,#2a0f16);border:1px solid #6b4a2a;display:grid;place-items:center}
+.card .b::before{content:"";position:absolute;inset:5px;border:1px solid rgba(201,164,92,.45);border-radius:3px}
+.card .b span{font:400 1.6rem "Libre Baskerville",serif;color:var(--gold)}
+.card:not(:disabled):hover .b{border-color:var(--gold)}
+.card .f{transform:rotateY(180deg);background:#f4f0ea;color:var(--pt);display:flex;flex-direction:column}
+.card .f img{flex:1;width:100%;object-fit:cover;min-height:0}
+.card .f span{font:500 .6875rem/1.2 Outfit,sans-serif;letter-spacing:.06em;padding:6px 4px;text-transform:uppercase}
+.gcount{margin:18px 0 0;font-size:.9375rem;color:var(--t2);min-height:1.6em}
+.found{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.found i{width:34px;height:4px;border-radius:2px;background:#2e2828;transition:background .3s}
+.found i.on{background:var(--gold)}
+.won .amt{font:400 clamp(3rem,10vw,4.2rem)/1 "Libre Baskerville",serif;color:var(--gold);margin:10px 0 4px}
+.codebox{display:inline-block;margin:16px 0 4px;padding:10px 18px;border:1px dashed var(--gold);border-radius:var(--r-btn);font:500 1.05rem Outfit,sans-serif;letter-spacing:.16em;color:var(--t)}
+.won .btn{width:100%;margin-top:22px}
+.pxline{display:flex;justify-content:center;gap:14px;align-items:baseline;margin-top:14px;font-variant-numeric:tabular-nums}
+.pxline s{color:var(--t2)}
+.pxline b{font:400 1.6rem "Libre Baskerville",serif}
+
+/* register modal */
+.modal form{text-align:left;margin-top:22px}
+.modal label{display:block;font-size:.875rem;font-weight:500;margin:14px 0 6px}
+input[type=text],input[type=email]{width:100%;font:1rem Outfit,sans-serif;padding:12px 14px;border:1px solid #c9bfb2;background:#fff;color:var(--pt);border-radius:var(--r-btn);min-height:50px}
+input:focus{border-color:var(--pt);outline:none}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.8125rem;color:var(--pt2);margin:16px 0}
+.consent input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--wine)}
+.err{color:#a3162e;font-size:.875rem;min-height:1.3em;margin:0 0 6px;max-width:none}
+.modal form .btn{width:100%}
+.skip{display:block;margin:16px auto 0;background:none;border:0;color:inherit;opacity:.65;font:.875rem Outfit,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.pb{text-align:left;font-size:.9375rem;margin-top:20px;border-top:1px solid var(--pline);padding-top:14px}
+.pb summary{cursor:pointer;font-weight:500}
+.pb ol{padding-left:20px;margin:10px 0 0}
+.pb li{margin-bottom:8px}
+
+/* cart */
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(100%,420px);background:var(--paper);color:var(--pt);transform:translateX(105%);transition:transform .28s;display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(0,0,0,.45);visibility:hidden;text-align:left}
+.drawer.on{transform:none;visibility:visible}
+.drawer h2{font-size:1.5rem}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--pline)}
+.dh .close{position:relative;top:0;right:0}
+.ship{padding:12px 20px;font-size:.875rem;border-bottom:1px solid var(--pline);color:var(--pt2)}
+.items{flex:1;overflow:auto;padding:4px 20px}
+.it{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--pline)}
+.it img{width:60px;height:60px;object-fit:cover;border-radius:var(--r-img)}
+.it b{display:block;font-size:.9375rem;font-weight:500}
+.it small{color:var(--pt2)}
+.qty{display:flex;align-items:center;gap:4px;margin-top:6px}
+.qty button{width:34px;height:34px;border:1px solid #c9bfb2;border-radius:var(--r-btn);background:#fff;cursor:pointer;font-size:1rem;color:var(--pt)}
+.qty span{min-width:24px;text-align:center}
+.rm{background:none;border:0;color:var(--pt2);text-decoration:underline;cursor:pointer;font:.8125rem Outfit,sans-serif;padding:4px 0}
+.note{background:var(--paper2);padding:12px 14px;font-size:.875rem;margin:14px 0;border-radius:var(--r-btn)}
+.bump{margin:14px 0;border:1px solid #c9bfb2;border-radius:var(--r-btn);padding:14px;display:grid;grid-template-columns:20px 48px minmax(0,1fr);gap:12px;align-items:center;font-size:.875rem;cursor:pointer;background:#fff}
+.bump input{width:18px;height:18px;accent-color:var(--wine);margin:0}
+.bump img{width:48px;height:48px;object-fit:cover;border-radius:var(--r-img)}
+.df{padding:16px 20px calc(16px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--pline);background:#fff}
+.dt{display:flex;justify-content:space-between;font-size:.9375rem;margin-bottom:4px;font-variant-numeric:tabular-nums}
+.dt.big{font-size:1.15rem;font-weight:600;margin:10px 0 4px}
+.dt.g{color:var(--ok)}
+.df .btn{width:100%;margin-top:12px}
+.df .small{text-align:center;margin:10px 0 0;color:var(--pt2)}
+.empty{padding:40px 0;text-align:center;color:var(--pt2)}
+
+/* ===== festive layer: original Christmas and New Year illustrations ===== */
+:root{--pine:#1d3a2b;--pine2:#2b5440;--pine3:#3d6e52;--warm:#ffd98a}
+.hero{position:relative;overflow:hidden;background:radial-gradient(90% 60% at 50% 0%,#1c0d12 0%,var(--ink) 70%)}
+.hero>.wrap{position:relative;z-index:2}
+.fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.garland{position:absolute;left:0;right:0;top:0;height:150px;width:100%;z-index:2;pointer-events:none}
+.hero{padding-top:clamp(150px,14vw,190px)}
+.garland .bb{transform-box:view-box;animation:sway 3.6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.garland .lt{animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.35}50%{opacity:1}}
+.yr{position:absolute;left:50%;top:-.18em;transform:translateX(-50%);width:min(980px,96vw);z-index:-1;pointer-events:none;overflow:visible}
+.yr text{font:400 300px "Libre Baskerville",serif;fill:none;stroke:var(--gold);stroke-width:1.2;opacity:.16;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3.2s .3s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.h1w{display:inline-block;opacity:0;transform:translateY(.35em);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.shine{position:relative;overflow:hidden}
+.shine::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,240,210,.35),transparent);transform:skewX(-18deg);animation:sheen 4.5s ease-in-out 1.5s infinite}
+@keyframes sheen{0%{left:-60%}35%,100%{left:130%}}
+.sprig{display:block;width:150px;height:56px;margin:0 auto 18px;overflow:visible}
+.sprig .bb{transform-box:view-box;animation:sway 3s ease-in-out infinite alternate}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.ledger{position:relative;margin-top:84px;border-top:10px solid var(--wine)}
+.bow{position:absolute;left:50%;top:-52px;width:110px;height:70px;transform:translateX(-50%);overflow:visible}
+.ledger h3{margin-top:8px}
+.tagstring{position:absolute;right:22px;top:-2px;width:34px;height:50px;overflow:visible}
+.final{position:relative;overflow:hidden}
+.final>.wrap{position:relative;z-index:2}
+.yr2{display:block;width:min(560px,90vw);margin:0 auto 10px;overflow:visible}
+.yr2 text{font:400 150px "Libre Baskerville",serif;fill:none;stroke:var(--gold);stroke-width:1.2;stroke-dasharray:900;stroke-dashoffset:900;opacity:.75}
+.yr2.in text{animation:draw 2.6s ease-out forwards}
+/* game cards */
+.card .b{background:radial-gradient(circle at 50% 40%,#6a2a39 0%,#3a1520 70%,#2a0f16 100%)}
+.card .b svg{width:62%;height:auto;opacity:.95}
+.card .b::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(201,164,92,.07) 0 1px,transparent 1px 9px),repeating-linear-gradient(-45deg,rgba(201,164,92,.07) 0 1px,transparent 1px 9px)}
+.card:not(:disabled):hover{transform:translateY(-3px)}
+.card.up{transform:rotateY(180deg)}
+.spark{position:absolute;inset:-10px;pointer-events:none;z-index:4}
+.spark i{position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:50%;background:var(--gold);animation:spk .7s ease-out forwards}
+@keyframes spk{from{transform:translate(-50%,-50%) scale(1);opacity:1}to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.2);opacity:0}}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70}
+.gamehead{position:relative;height:40px;margin:-6px auto 6px;width:120px}
+@media(max-height:760px){.gamehead{display:none}}
+@media(prefers-reduced-motion:reduce){.h1w,.rv{opacity:1!important;transform:none!important}.yr text,.yr2 text{stroke-dashoffset:0!important}}
+
+/* offer-first blocks */
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:720px;margin:0 auto 34px;border-top:1px solid #3a3020;border-bottom:1px solid #3a3020}
+.strip div{padding:16px 10px}
+.strip div+div{border-left:1px solid #3a3020}
+.strip b{display:block;font:400 clamp(1.3rem,2.6vw,1.9rem)/1.1 "Libre Baskerville",serif;color:var(--gold)}
+.strip span{font-size:.8125rem;color:var(--t2);letter-spacing:.04em}
+@media(max-width:520px){.strip div{padding:14px 4px}.strip b{font-size:1.1rem}.strip span{font-size:.72rem;line-height:1.3;display:block;margin-top:4px}}
+.big39{font:400 clamp(4.5rem,14vw,9rem)/1 "Libre Baskerville",serif;color:var(--wine);letter-spacing:-.04em;margin:8px 0 0}
+.big39 small{display:block;font:500 .8125rem Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--pt2);margin-top:12px}
+.free4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;max-width:900px;margin:48px auto 0;border-top:1px solid var(--pline);border-bottom:1px solid var(--pline)}
+.free4 div{padding:24px 14px}
+.free4 div+div{border-left:1px solid var(--pline)}
+.free4 svg{width:34px;height:34px;margin:0 auto 12px;display:block;stroke:var(--wine);fill:none;stroke-width:1.5}
+.free4 b{display:block;font-weight:600;margin-bottom:4px}
+.free4 span{font-size:.875rem;color:var(--pt2)}
+@media(max-width:760px){.free4{grid-template-columns:repeat(2,minmax(0,1fr))}.free4 div:nth-child(3){border-left:0}.free4 div:nth-child(n+3){border-top:1px solid var(--pline)}}
+.ebook{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center;max-width:920px;margin:64px auto 0;text-align:left}
+@media(max-width:760px){.ebook{grid-template-columns:minmax(0,1fr);text-align:center}}
+.cover{position:relative;width:min(100%,260px);aspect-ratio:3/4;margin:0 auto;perspective:900px}
+.cover .bk{position:absolute;inset:0;border-radius:3px 8px 8px 3px;background:linear-gradient(135deg,#5c1f2c,#2a0f16 70%);box-shadow:18px 24px 40px rgba(0,0,0,.35),inset 8px 0 0 rgba(0,0,0,.25),inset 10px 0 0 rgba(255,255,255,.06);transform:rotateY(-14deg);transform-origin:left center;padding:26px 22px 22px 30px;display:flex;flex-direction:column;justify-content:space-between;color:#f4f0ea;text-align:left;animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{50%{transform:rotateY(-14deg) translateY(-6px)}}
+.cover .bk::after{content:"";position:absolute;inset:10px 10px 10px 18px;border:1px solid rgba(201,164,92,.5);pointer-events:none}
+.cover small{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.cover strong{font:400 1.55rem/1.15 "Libre Baskerville",serif;display:block}
+.cover em{font:400 .8rem/1.4 Outfit,sans-serif;color:#d9c9b8;font-style:normal;display:block;margin-top:8px}
+.cover .lg{height:16px;width:auto;opacity:.9}
+.cover .tagfree{position:absolute;top:-12px;right:-12px;z-index:3;background:var(--gold);color:#1a1206;font:600 .75rem Outfit,sans-serif;letter-spacing:.12em;padding:8px 10px;border-radius:2px;transform:rotate(6deg)}
+.toc{list-style:none;margin:18px 0 26px;padding:0;border-top:1px solid var(--pline);counter-reset:c}
+.toc li{counter-increment:c;padding:12px 0;border-bottom:1px solid var(--pline);display:grid;grid-template-columns:34px minmax(0,1fr);text-align:left}
+.toc li::before{content:counter(c,decimal-leading-zero);font:400 .95rem "Libre Baskerville",serif;color:var(--wine)}
+.toc b{display:block;font-weight:500}
+.toc span{font-size:.875rem;color:var(--pt2)}
+.pb h4{font:400 1.05rem "Libre Baskerville",serif;margin:16px 0 6px}
+.pb p{margin:0 0 8px;max-width:none}
+.h1sub{font:400 clamp(1.25rem,2.6vw,1.9rem)/1.3 "Libre Baskerville",serif;font-style:italic;color:var(--gold);margin:18px auto 0;max-width:none}
+.hero .h1sub+.lede{margin-top:20px}
+.cdl{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--t2);margin:0 auto 6px}
+.hcd{margin:0 auto 28px;color:var(--t)}
+.hcd b{color:var(--gold)}
+
+/* ebook highlight */
+.minibook{display:flex;align-items:center;gap:16px;max-width:460px;margin:0 auto 26px;padding:14px 18px;border:1px solid #4a3b1f;border-radius:var(--r-box);background:linear-gradient(90deg,rgba(201,164,92,.1),rgba(201,164,92,.02));text-align:left;text-decoration:none;color:inherit}
+.minibook .mc{flex:none;width:52px;height:68px;border-radius:2px 5px 5px 2px;background:linear-gradient(135deg,#5c1f2c,#2a0f16 70%);box-shadow:inset 4px 0 0 rgba(0,0,0,.3),4px 6px 14px rgba(0,0,0,.4);position:relative;display:grid;place-items:center;font:400 .55rem/1.15 "Libre Baskerville",serif;color:#f4f0ea;padding:4px 4px 4px 8px;text-align:left}
+.minibook .mc::after{content:"";position:absolute;inset:4px 4px 4px 8px;border:1px solid rgba(201,164,92,.5)}
+.minibook small{display:block;font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.minibook b{display:block;font:400 1.05rem/1.25 "Libre Baskerville",serif;color:var(--t);margin:2px 0}
+.minibook span{font-size:.8125rem;color:var(--t2)}
+.minibook:hover{border-color:var(--gold)}
+.ebfacts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0 0;font-size:.875rem;color:var(--pt2)}
+.ebfacts b{color:var(--wine);font-weight:600}
+.sample{position:relative;margin:22px 0 24px;padding:18px 20px 0;border:1px solid var(--pline);border-radius:var(--r-box);background:#fff;max-height:210px;overflow:hidden;text-align:left}
+.sample small{font-size:.6875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--wine)}
+.sample h4{font:400 1.1rem "Libre Baskerville",serif;margin:6px 0 8px}
+.sample p{font-size:.9375rem;color:var(--pt2);max-width:none;margin:0 0 10px}
+.sample::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff 78%)}
+.sample .lock{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:2;font-size:.8125rem;font-weight:500;color:var(--pt);white-space:nowrap}
+.cover{width:min(100%,300px)}
+.ebook .btn{width:100%}
+@media(max-width:760px){.ebfacts{justify-content:center}.sample{max-height:240px}}
+.ebwrap{background:linear-gradient(180deg,#fff9f0,var(--paper));border:1px solid var(--pline);border-radius:var(--r-box);padding:clamp(24px,4vw,48px);margin-top:64px}
+.ebwrap .ebook{margin-top:0}
+
+.bq2{margin-top:36px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){.bq2{grid-template-columns:minmax(0,1fr)}}
+.bonus{display:grid;gap:10px;margin-top:18px}
+.bonus a{display:block;text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-btn);color:inherit;text-decoration:none}
+.bonus a b{display:block}
+.bonus a span{font-size:.85rem;opacity:.8}
+.bq{margin:22px 0 18px;display:grid;gap:12px;text-align:left}
+.bqh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.875rem;color:var(--t2)}
+.bqh .stars{color:var(--gold);letter-spacing:2px}
+.bq figure{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-btn)}
+.bq blockquote{margin:0;font-size:.9375rem;line-height:1.5;text-wrap:pretty}
+.bq figcaption{margin-top:8px;font-size:.8125rem;font-weight:600}
+.bq figcaption span{font-weight:400;color:var(--t2)}
+.gnote{margin:14px 0;border:1px solid #c9bfb2;border-radius:var(--r-btn);padding:14px;background:#fff;font-size:.875rem}
+.gnote label.gh{display:grid;grid-template-columns:20px minmax(0,1fr);gap:12px;align-items:start;cursor:pointer}
+.gnote input[type=checkbox]{width:18px;height:18px;accent-color:var(--wine);margin:2px 0 0}
+.gnote .gf{display:grid;gap:8px;margin-top:12px}
+.gnote .gf input,.gnote .gf textarea{width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #c9bfb2;border-radius:6px;background:#fff;color:#111}
+.gnote .gf textarea{min-height:76px;resize:vertical}
+.gnote .gc{font-size:.75rem;color:#6b625a;text-align:right}
+.dt span:last-child{white-space:nowrap}
+.dt .up{font-size:.8125rem;font-weight:400;display:block;color:inherit;opacity:.85}
+
+/* ---- design pass ---- */
+.btn{transition:transform .2s,box-shadow .2s,filter .2s;letter-spacing:.02em}
+.btn:not(.line):not(.skip):not(.close):hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn:not(.line):not(.skip):not(.close):not(.shine){box-shadow:0 10px 28px -10px rgba(153,62,81,.8)}
+.kick::after{content:"";display:block;width:34px;height:1px;background:currentColor;opacity:.55;margin:14px auto 0}
+.routine>div{border:1px solid var(--line);border-radius:var(--r-box);padding:12px 12px 24px;background:linear-gradient(180deg,#151212,#0d0b0b);transition:transform .3s,border-color .3s}
+.routine>div:hover{transform:translateY(-4px);border-color:#5a3a43}
+.obox{box-shadow:0 40px 90px -40px rgba(153,62,81,.55),0 0 0 1px rgba(201,164,92,.28)}
+.bq figure{background:rgba(255,255,255,.025)}
+.faqs details{transition:background .2s}
+.faqs details:hover{background:rgba(153,62,81,.05)}
+.mid{margin-top:40px}
+.mid .small{margin:14px auto 0}
+.stock{margin:16px auto 0;max-width:360px;font-size:.875rem;color:var(--t2)}
+.stock b{color:var(--gold);font-weight:600}
+.stock i{display:block;height:6px;border-radius:3px;background:#2a2525;margin-top:10px;overflow:hidden}
+.stock i::after{content:"";display:block;height:100%;width:var(--w,50%);background:linear-gradient(90deg,var(--wine),var(--gold))}
+.toast{position:fixed;left:12px;bottom:92px;z-index:60;max-width:min(330px,calc(100vw - 24px));display:flex;gap:12px;align-items:center;text-align:left;padding:12px 14px;background:#161212;border:1px solid #3a2f2f;border-left:3px solid var(--gold);border-radius:var(--r-box);box-shadow:0 14px 40px rgba(0,0,0,.5);font-size:.8125rem;line-height:1.4;color:var(--t2);transform:translateY(20px);opacity:0;pointer-events:none;transition:transform .4s,opacity .4s}
+.toast.on{transform:none;opacity:1;pointer-events:auto}
+.toast b{display:block;font-weight:600;color:var(--t)}
+.toast button{background:none;border:0;color:var(--t2);font-size:1.25rem;line-height:1;cursor:pointer;padding:4px}
+.gtee{display:flex;gap:14px;align-items:flex-start;text-align:left;margin:20px 0 18px;padding:16px 18px;border:1px solid rgba(201,164,92,.4);border-radius:var(--r-box);background:linear-gradient(90deg,rgba(201,164,92,.09),rgba(201,164,92,.02))}
+.gtee svg{flex:none;width:30px;height:30px;fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.gtee b{display:block;font-weight:600;color:var(--t);margin-bottom:2px}
+.gtee span{font-size:.875rem;line-height:1.5;color:var(--t2)}
+
+/* ---- locked rewards: make them impossible to miss ---- */
+.unlock{margin:0 0 22px;padding:18px 16px;border:1px solid var(--gold);border-radius:var(--r-box);background:linear-gradient(180deg,rgba(201,164,92,.17),rgba(201,164,92,.05));text-align:center;animation:glow 2.6s ease-in-out infinite}
+.unlock b{display:block;font:400 1.25rem/1.3 "Libre Baskerville",serif;color:var(--gold)}
+.unlock>span{display:block;font-size:.85rem;color:var(--t2);margin:6px 0 14px}
+.unlock div{display:grid;gap:10px}
+.unlock button{display:flex;align-items:center;gap:12px;width:100%;padding:13px 14px;font:500 .95rem Outfit,sans-serif;color:#1a1206;background:linear-gradient(180deg,#f3d99a,#c9a45c);border:0;border-radius:var(--r-btn);cursor:pointer;text-align:left;transition:transform .2s,filter .2s}
+.unlock button:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.unlock button i{flex:none;font-style:normal;font-weight:700;background:#1a1206;color:var(--gold);padding:4px 8px;border-radius:3px;font-size:.78rem;white-space:nowrap}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(201,164,92,0)}50%{box-shadow:0 0 0 7px rgba(201,164,92,.15)}}
+.osum .x{background:rgba(201,164,92,.09);border:1px dashed rgba(201,164,92,.65);border-radius:4px;padding:8px 10px;color:var(--t)}
+.osum .x .tl-link{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.lr.off{outline:1px dashed rgba(201,164,92,.7);outline-offset:-1px;background:rgba(201,164,92,.07);border-radius:var(--r-box)}
+.lr.off .btn{animation:glow 2.6s ease-in-out infinite}
+.drawer .note{border:1px dashed rgba(201,164,92,.7);background:rgba(201,164,92,.09)}
+.drawer .note .tl-link{color:var(--gold);font-weight:600}
+
+/* ---- buyer reviews inside the buy box ---- */
+.obox .bq{margin:26px 0 22px;gap:0;padding:20px 18px 6px;border:1px solid var(--line);border-radius:var(--r-box);background:rgba(255,255,255,.02)}
+.obox .bqh{flex-direction:column;align-items:center;gap:4px;text-align:center;padding-bottom:16px}
+.obox .bqh .big{font:400 2.8rem/1 "Libre Baskerville",serif;color:var(--t)}
+.obox .bqh .stars{font-size:1.1rem;letter-spacing:4px}
+.obox .bqh small{font-size:.8rem;color:var(--t2)}
+.obox .bq figure{display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:14px;row-gap:6px;padding:16px 0;border:0;border-top:1px solid var(--line);border-radius:0;background:none}
+.obox .bq .av{grid-row:1/3;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--wine),#5c1f2c);color:#fff;font:600 .95rem Outfit,sans-serif;font-style:normal}
+.obox .bq blockquote{font-size:.95rem;line-height:1.55;color:var(--t)}
+.obox .bq figcaption{margin:0;font-size:.8rem}
+
+/* ---- Christmas offer card in the hero ---- */
+.xmas{position:relative;max-width:460px;margin:34px auto 26px;padding:30px 22px 20px;border:1px solid var(--gold);border-radius:8px;background:radial-gradient(120% 140% at 50% 0%,rgba(201,164,92,.2),rgba(153,62,81,.14) 60%,transparent);box-shadow:0 0 0 4px rgba(201,164,92,.08),0 24px 60px -22px rgba(201,164,92,.4)}
+.xt{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1a1206;font:600 .72rem Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;padding:5px 14px;border-radius:2px;white-space:nowrap}
+.xp{display:flex;justify-content:center;align-items:baseline;gap:16px}
+.xp s{color:var(--t2);font-size:1.25rem}
+.xp b{font:400 clamp(3.2rem,11vw,4.6rem)/1 "Libre Baskerville",serif;background:linear-gradient(180deg,#f8e2a8,#c9a45c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.xmas p{margin:12px auto 10px;font-size:.9rem;color:var(--t2)}
+.xl{display:inline-block;margin-top:12px;padding:11px 20px;border:1px solid var(--gold);border-radius:var(--r-btn);color:var(--gold);font-weight:500;font-size:.9rem;text-decoration:none;transition:background .2s,color .2s}
+.xl:hover{background:var(--gold);color:#1a1206}
+.xs{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:12px}
+.xc{list-style:none;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 4px;padding:0}
+.xc li{font-size:.78rem;padding:5px 11px;border:1px solid rgba(201,164,92,.5);border-radius:999px;color:var(--t)}
+/* ---- hero redesign: rating, headline, photo, price card, one button ---- */
+.hero{padding:clamp(128px,13vw,168px) max(5vw,18px) clamp(56px,7vw,96px)}
+.hero>.wrap{max-width:560px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "i" "b";gap:28px}
+.ha{grid-area:a}.himg{grid-area:i}.hb{grid-area:b}
+.hrate{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;margin-bottom:22px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);font-size:.8125rem;color:var(--t2)}
+.hrate .stars{color:var(--gold);letter-spacing:2px}
+.hero h1{font-size:clamp(2.3rem,9.5vw,3.6rem);line-height:1.08}
+.hero .h1sub{font-size:clamp(1.1rem,4.2vw,1.45rem);margin-top:16px}
+.himg{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3;margin:0;max-width:none;box-shadow:0 30px 80px -30px rgba(0,0,0,.85),0 0 0 1px rgba(201,164,92,.2)}
+.himg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,9,9,.55));pointer-events:none}
+.himg img{width:100%;height:100%;object-fit:cover;object-position:72% 22%}
+.htag{position:absolute;z-index:2;top:14px;right:14px;width:80px;height:80px;border-radius:50%;display:grid;place-content:center;text-align:center;background:linear-gradient(145deg,#f3d99a,#c9a45c);color:#1a1206;font:600 .6rem/1.2 Outfit,sans-serif;letter-spacing:.1em;box-shadow:0 10px 30px rgba(0,0,0,.45);transform:rotate(8deg)}
+.htag b{display:block;font:400 1.7rem/1 "Libre Baskerville",serif;letter-spacing:0}
+.hb .xmas{margin:0 auto 20px}
+.xcd{margin:14px 0 4px}
+.xcd>span{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--t2);margin-bottom:6px}
+.xmas .cd4{margin:0;gap:clamp(14px,4vw,26px)}
+.xmas .cd4 b{font-size:clamp(1.5rem,5vw,2rem);color:var(--gold)}
+.xmas .cd4 span{font-size:.62rem}
+.hcta{display:flex;margin:0 auto}
+.trust{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin:18px 0 0;padding:0;font-size:.8125rem;color:var(--t2)}
+.trust li::before{content:"✓";color:var(--gold);margin-right:6px}
+@media(min-width:960px){
+.hero>.wrap{max-width:1160px;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);grid-template-areas:"a i" "b i";column-gap:clamp(40px,5vw,84px);row-gap:0;text-align:left;align-items:start}
+.ha{align-self:end;padding-bottom:30px}.hb{align-self:start}
+.hero h1{font-size:clamp(2.8rem,4.3vw,4.1rem)}
+.hero .h1sub{margin:16px 0 0}
+.himg{aspect-ratio:4/5}
+.hb .xmas{margin-left:0}
+.hcta{margin-left:0;max-width:420px}
+.trust{justify-content:flex-start}
+}
+.demo{font-style:normal;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;padding:1px 5px;border-radius:2px;margin-left:6px;color:var(--gold);white-space:nowrap}
+
+/* ===== premium pass: refinement only. Fonts, colours, layout and copy are unchanged ===== */
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;scrollbar-width:thin;scrollbar-color:#3a3030 var(--ink)}
+::selection{background:rgba(201,164,92,.38);color:#fff}
+.paper ::selection,.modal.lightm ::selection{background:rgba(153,62,81,.24);color:var(--pt)}
+input{caret-color:var(--wine)}
+input:focus{box-shadow:0 0 0 3px rgba(153,62,81,.18)}
+.paper :focus-visible,.modal.lightm :focus-visible,.drawer :focus-visible{outline-color:var(--wine)}
+.sec{padding-block:clamp(96px,12vw,168px)}
+h1,h2{font-feature-settings:"kern","liga"}
+
+/* surfaces: offset, soft depth in place of halos */
+header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2)}
+.sbar{background:rgba(10,9,9,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:transform .45s var(--ease)}
+.routine>div{border-color:rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 28px 44px -30px rgba(0,0,0,.9);transition:transform .6s var(--ease),border-color .4s var(--ease)}
+.routine img,.trio img,.sgl img{outline:1px solid rgba(255,255,255,.07);outline-offset:-1px}
+.xmas{border-radius:10px;border-color:rgba(201,164,92,.55);box-shadow:0 0 0 6px rgba(201,164,92,.05),inset 0 1px 0 rgba(255,236,190,.16),0 34px 56px -34px rgba(0,0,0,.9)}
+.ledger{box-shadow:0 34px 60px -36px rgba(0,0,0,.9)}
+.modal{box-shadow:0 40px 80px -30px rgba(0,0,0,.75)}
+@keyframes glow{0%,100%{box-shadow:0 12px 26px -18px rgba(201,164,92,.12)}50%{box-shadow:0 16px 34px -16px rgba(201,164,92,.42)}}
+
+/* motion: one authored curve, press feedback, hover only where hover exists */
+.btn{transition:transform .35s var(--ease),box-shadow .35s var(--ease),filter .35s var(--ease),background-color .25s var(--ease)}
+.btn:not(.line):not(.skip):not(.close):active{transform:translateY(0) scale(.98);filter:none;transition-duration:.12s}
+.unlock button:active,.xl:active,.sgl button:active,.qty button:active{transform:scale(.98)}
+.xl,.sgl button,.qty button{transition:background-color .25s var(--ease),color .25s var(--ease),transform .2s var(--ease)}
+.faqs summary::after{transition:transform .35s var(--ease)}
+.drawer{transition:transform .45s var(--ease)}
+.toast{transition:transform .5s var(--ease),opacity .4s var(--ease)}
+.scrim.on{animation:scrimIn .3s var(--ease)}
+.scrim.on .modal{animation:modalIn .45s var(--ease)}
+@keyframes scrimIn{from{opacity:0}}
+@keyframes modalIn{from{opacity:0;transform:translateY(14px) scale(.97)}}
+@media(hover:none){.btn:not(.line):not(.skip):not(.close):hover{transform:none;filter:none}.routine>div:hover{transform:none}.unlock button:hover{transform:none;filter:none}}
+
+/* scroll reveal: rises, sharpens, then hands the element back to its own hover states */
+.rv{opacity:0;transform:translateY(26px);filter:blur(4px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.rv.in{opacity:1;transform:none;filter:none}
+.routine>div.rv{transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease),border-color .4s var(--ease)}
+
+/* statement: the identity line as its own moment, words light up as they cross the trigger line */
+.statement{background:var(--ink);padding-block:clamp(110px,16vw,220px)}
+.stmt{font:400 clamp(2rem,6.4vw,4.6rem)/1.16 "Libre Baskerville",Georgia,serif;letter-spacing:-.03em;max-width:17ch;margin:0 auto;text-wrap:balance}
+.stmt .w{color:rgba(233,228,221,.28);transition:color .9s var(--ease)}
+.stmt .w.on{color:var(--t)}
+.stmt-rule{display:block;width:44px;height:1px;background:var(--gold);opacity:.6;margin:clamp(36px,5vw,56px) auto 0}
+
+/* hero on desktop: price and countdown sit side by side so the main button is in the first screen */
+@media(min-width:960px){
+.hero{padding-top:clamp(100px,8vw,114px);padding-bottom:clamp(48px,5vw,72px)}
+.ha{padding-bottom:22px}
+.hrate{margin-bottom:16px}
+.hb .xmas{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:clamp(20px,3vw,36px);max-width:none;margin-bottom:14px;padding:26px 24px 16px;text-align:left}
+.hb .xmas .xt{left:24px;transform:none}
+.hb .xmas .xp{grid-column:1;grid-row:1;justify-content:flex-start}
+.hb .xmas .xl{grid-column:1;grid-row:2;justify-self:start;margin-top:10px}
+.hb .xmas .xcd{grid-column:2;grid-row:1/3;margin:0;justify-self:end}
+.hb .xmas .cd4{margin:0}
+}
+@media(prefers-reduced-motion:reduce){.rv{filter:none!important}.stmt .w{color:var(--t)!important;transition:none}.scrim.on,.scrim.on .modal{animation:none}}
+
+/* ===== rotating offer bar ===== */
+.bar{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;min-height:40px;padding:0 max(2vw,6px);overflow:hidden}
+.bview{display:grid;justify-items:center;align-items:center;min-height:40px;text-align:center}
+.bslide{grid-area:1/1;display:block;max-width:100%;color:#fff;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transform:translateY(9px);pointer-events:none;visibility:hidden;transition:opacity .5s var(--ease),transform .6s var(--ease),visibility 0s .6s}
+.bslide.out{transform:translateY(-9px)}
+.bslide.on{opacity:1;transform:none;pointer-events:auto;visibility:visible;transition-delay:0s}
+.bslide b{font-weight:600}
+.bnav{display:grid;place-items:center;width:44px;height:40px;padding:0;background:none;border:0;color:#fff;cursor:pointer;opacity:.78;transition:opacity .2s,transform .2s var(--ease)}
+.bnav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bnav:active{transform:scale(.9)}
+.bnav:focus-visible,.bslide:focus-visible{outline:2px solid #fff;outline-offset:-3px}
+@media(hover:hover){.bnav:hover{opacity:1}.bnav.prev:hover{transform:translateX(-2px)}.bnav.next:hover{transform:translateX(2px)}}
+@media(prefers-reduced-motion:reduce){.bslide{transform:none!important;transition:none!important}}
+
+/* ===== persona sections: the man in the room ===== */
+.arch{background:radial-gradient(110% 70% at 85% 0%,rgba(153,62,81,.18),transparent 62%),var(--ink)}
+.arch-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(40px,6vw,80px);align-items:center;text-align:left}
+.arch-copy{order:1}.arch-fig{order:2}
+.arch .kick::after{margin-left:0}
+.arch h2{max-width:15ch;margin-bottom:26px}
+.arch .lede{margin:0 0 1em;max-width:36ch}
+.arch .lede:last-child{color:var(--t);font-weight:400}
+.arch-fig{position:relative;margin:0;aspect-ratio:4/5;max-width:460px;width:100%;overflow:hidden;border-radius:var(--r-box);box-shadow:0 40px 90px -40px rgba(0,0,0,.95),0 0 0 1px rgba(201,164,92,.24)}
+.arch-fig img{width:100%;height:100%;object-fit:cover;object-position:46% 18%}
+.arch-fig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(10,9,9,.72));pointer-events:none}
+.atag{position:absolute;z-index:1;padding:9px 14px;font:500 .78rem/1 Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--t);background:rgba(10,9,9,.78);border:1px solid rgba(201,164,92,.4);border-radius:var(--r-btn)}
+.atag.t1{left:6%;top:13%}.atag.t2{right:6%;top:44%}.atag.t3{left:9%;bottom:10%}
+@media(min-width:900px){.arch-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}.arch-copy{order:0}.arch-fig{order:0;justify-self:end}}
+
+.traits .tr{list-style:none;margin:clamp(40px,6vw,64px) auto 0;padding:0;max-width:900px;text-align:left}
+.trait{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px 18px;padding:clamp(24px,3.4vw,36px) 4px}
+.trait .tl{position:absolute;left:0;right:0;top:0;height:1px;background:var(--pline);transform-origin:left}
+.trait:last-child{border-bottom:1px solid var(--pline)}
+.trait .tn{grid-row:1/3;padding-top:.7em;font:500 .8125rem Outfit,sans-serif;letter-spacing:.16em;color:var(--wine);font-variant-numeric:tabular-nums}
+.trait h3{font:400 clamp(1.7rem,3.6vw,2.6rem)/1.1 "Libre Baskerville",Georgia,serif;letter-spacing:-.02em;color:var(--pt)}
+.trait p{margin:0;max-width:44ch;color:var(--pt2)}
+@media(min-width:820px){.trait{grid-template-columns:72px minmax(0,.85fr) minmax(0,1.15fr);align-items:baseline;gap:0 24px}.trait .tn{grid-row:auto;padding-top:0}}
+@media(hover:hover) and (pointer:fine){.trait h3{transition:transform .6s var(--ease),color .4s var(--ease)}.trait:hover h3{transform:translateX(10px);color:var(--wine)}}
+
+.beats{background:var(--ink);padding-block:clamp(110px,16vw,220px)}
+.beat{font:400 clamp(1.9rem,5.6vw,4rem)/1.18 "Libre Baskerville",Georgia,serif;letter-spacing:-.03em;max-width:19ch;margin:0 auto clamp(44px,7vw,88px);text-wrap:balance;color:var(--t)}
+.beat-end{margin-top:clamp(56px,8vw,104px)}
+.beat-end .lede{font-size:clamp(1.15rem,2vw,1.5rem);color:var(--t);font-weight:300;max-width:30ch;margin-bottom:30px}
+
+/* ===== blended claim section: progress bar, one receipt card ===== */
+.claim{background:radial-gradient(90% 55% at 18% 0%,rgba(153,62,81,.16),transparent 62%),var(--ink);border-top:1px solid var(--line)}
+.claim-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(36px,6vw,64px);align-items:start}
+.claim-l{scroll-margin-top:84px}
+.prog{max-width:520px;margin:38px auto 0;text-align:left;color:var(--t2)}
+.prog .ph{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:18px}
+.prog .pt{font:400 clamp(1.3rem,2.4vw,1.75rem)/1.2 "Libre Baskerville",Georgia,serif;color:var(--t)}
+.prog .pp{font:500 .8125rem Outfit,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);white-space:nowrap;font-variant-numeric:tabular-nums}
+.segs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.seg .trk{position:relative;display:block;height:12px;overflow:hidden;border-radius:6px;background:var(--line);box-shadow:inset 0 1px 2px rgba(0,0,0,.5)}
+.seg .trk i{position:absolute;inset:0;background:linear-gradient(90deg,var(--wine),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform 1s var(--ease)}
+.seg.done .trk i{transform:scaleX(1)}
+.seg .nm{display:flex;justify-content:space-between;gap:6px;margin-top:10px;font-size:.8125rem;color:var(--t2)}
+.seg .nm em{font-style:normal;font-variant-numeric:tabular-nums}
+.seg.done .nm{color:var(--t)}.seg.done .nm em{color:var(--gold)}
+.pnote{margin:16px 0 0;max-width:none;font-size:.8125rem;color:var(--t2)}
+.claimcard{max-width:none;margin:84px 0 0;text-align:left;box-shadow:0 44px 80px -44px rgba(0,0,0,.95),0 0 0 1px rgba(201,164,92,.26)}
+.claimcard h3{margin:8px 0 24px}
+.claimcard .trio{gap:10px}
+.claimcard .trio span{color:var(--pt2)}
+.claimcard .inc-h{margin:34px 0 4px;font:500 .78rem/1.2 Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--wine)}
+.claimcard .incl{margin:0;max-width:none}
+.claimcard .incl div{padding:10px 2px;gap:12px}
+.claimcard .incl span{font-size:.875rem}.claimcard .incl b{font-size:.96875rem}
+.claimcard .incl div:first-child{border-top:0}
+.claimcard #ledger .lr:first-child{border-top:0}
+.claimcard .lr.total{margin-top:4px}
+.claimcard .onote{margin:16px 0 22px;font-size:.875rem;color:var(--pt2);text-align:left}
+.claimcard .btn{width:100%;min-height:58px;height:auto;padding:14px 20px;line-height:1.25;text-align:center}
+.claimcard .meta{color:var(--pt2)}
+.claimcard .gtee{border-color:rgba(153,62,81,.35);background:rgba(153,62,81,.06)}
+.claimcard .gtee svg{stroke:var(--wine)}
+.claimcard .gtee b{color:var(--pt)}.claimcard .gtee span{color:var(--pt2)}
+.claimcard .singles summary{color:var(--pt2)}
+.claimcard .sgl{border-top-color:var(--pline)}
+.claimcard .sgl div{border-bottom-color:var(--pline)}
+.claimcard .sgl small,.claimcard .sgl p{color:var(--pt2)}
+.claimcard .sgl button{color:var(--pt);border-color:#bfb5a6}
+.claimcard .stock{max-width:none;color:var(--pt2)}
+.claimcard .stock b{color:var(--wine)}
+.claimcard .stock i{background:#e4dccf}
+@media(min-width:960px){
+  .claim-grid{grid-template-columns:minmax(0,1fr) minmax(0,540px);gap:clamp(48px,6vw,96px)}
+  .claim-l{position:sticky;top:104px;text-align:left}
+  .claim-l .sprig{margin-left:0}
+  .claim-l .kick::after{margin-left:0}
+  .claim-l .lede{margin-inline:0}
+  .prog{margin-left:0}
+  .claimcard{margin-top:52px}
+}
+
+/* ===== slimmer order card, calmer reward rows, narrow-screen trims ===== */
+.prods{border-top:1px solid var(--pline)}
+.prods>div{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--pline)}
+.prods img{width:48px;height:48px;border-radius:var(--r-img);object-fit:cover}
+.prods span{font-size:.8125rem;line-height:1.35;color:var(--pt2)}
+.prods b{display:block;font-size:1rem;font-weight:500;color:var(--pt)}
+.prods em{font-style:normal;font-size:1.05rem;font-variant-numeric:tabular-nums;color:var(--pt)}
+.prods .bund{grid-template-columns:minmax(0,1fr) auto;border-bottom:0;padding:16px 0 2px}
+.prods .bund b{font-size:1.05rem;font-weight:600}
+.prods .bund em{font:400 2rem/1 "Libre Baskerville",Georgia,serif;color:var(--wine)}
+.prods s{color:var(--pt2)}
+.perks{margin-top:20px}
+.perks svg{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.perks .ship{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:var(--r-box);background:var(--wine);color:#fff}
+.perks .ship svg{flex:none;width:36px;height:36px;stroke:#fff}
+.perks .ship b{display:block;font:400 clamp(1.1rem,4vw,1.35rem)/1.25 "Libre Baskerville",Georgia,serif}
+.perks .ship span{font-size:.8125rem;opacity:.88}
+.gifts3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.gifts3>div{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;text-align:center;border-radius:var(--r-box);background:var(--paper2)}
+.gifts3 svg{width:30px;height:30px;stroke:var(--wine)}
+.gifts3 b{font-size:.96875rem;font-weight:600;line-height:1.25;color:var(--pt)}
+.pfoot{margin:10px auto 0;max-width:none;font-size:.8125rem;color:var(--pt2)}
+.giftlist:not(:has(>div:not([hidden]))){display:none}
+.giftlist{margin:12px 0 0}
+.claimcard .inc-h{margin:28px 0 8px}
+.claimcard .onote:empty{display:none}
+.claimcard .lr{padding:13px 0}
+.claimcard .lr.off{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 12px;margin:6px 0;padding:14px;outline:0;border-top-color:transparent;border-radius:var(--r-box);background:rgba(153,62,81,.07)}
+.claimcard .lr.off .k{color:var(--pt)}
+.claimcard .lr.off .v{color:var(--wine);font-weight:600;text-decoration:none}
+.claimcard .lr.off .d{grid-column:1;grid-row:2}
+.claimcard .lr.off .act{grid-column:2;grid-row:2;margin:0}
+.claimcard .lr.off .btn{min-height:40px;padding:0 18px;font-size:.875rem}
+.claimcard .lr.total .v{font-size:2.1rem}
+.assure{display:grid;gap:8px;margin:18px 0 0}
+.claimcard .assure .gtee{margin:0;padding:12px 14px;gap:12px}
+.claimcard .assure .gtee svg{width:26px;height:26px}
+.claimcard .meta{margin-top:12px}
+@media(max-width:600px){
+  .sec{padding-block:68px}
+  .beats,.statement{padding-block:96px}
+  .free4 span,.sample{display:none}
+  .free4 div{padding:18px 10px}
+  .bq2 figure:nth-child(n+3){display:none}
+  .arch-fig{aspect-ratio:1}
+  .claim .sprig{display:none}
+  .claim-grid{gap:28px}
+  .prog{margin-top:24px}
+  .claimcard{margin-top:64px;padding:22px 16px}
+  .gifts3{gap:6px}
+  .gifts3>div{padding:14px 6px}
+  .gifts3 b{font-size:.875rem}
+  .perks .ship{padding:14px}
+  .trait{padding-block:22px}
+  .beat{margin-bottom:44px}
+}
+</style>
+</head>
+<body>
+
+<div class="bar" id="bar" role="region" aria-label="Christmas offer highlights">
+  <button class="bnav prev" type="button" aria-label="Previous offer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="bview">
+    <a class="bslide on" href="#buy" data-ev="bar"><b>39% off MRP</b> this Christmas</a>
+    <a class="bslide" href="#buy" data-ev="bar">Offer ends in <span class="num" data-cd>…</span></a>
+    <a class="bslide" href="#buy" data-ev="bar"><b>Free ebook</b> with your order</a>
+    <a class="bslide" href="#buy" data-ev="bar"><b>Free shipping</b> across India</a>
+    <a class="bslide" href="#buy" data-ev="bar"><b>Cash on delivery</b> available</a>
+    <a class="bslide" href="#buy" data-ev="bar">Free <b>42-day tracker</b> and Big Day plan</a>
+    <a class="bslide" href="#buy" data-ev="bar"><b>Free replacement</b> if it arrives damaged</a>
+  </div>
+  <button class="bnav next" type="button" aria-label="Next offer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<header><div class="in">
+  <a class="saved" href="#offer" id="saved">See the offer</a>
+  <img class="logo" src="img/logo.svg" alt="KARN MEN" width="134" height="30">
+  <button class="bagbtn" type="button" id="bagbtn" aria-label="Open your bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="bagn"></i></button>
+</div></header>
+
+<section class="hero">
+  <canvas class="fx" data-top=".06" data-span=".3" aria-hidden="true"></canvas>
+  <svg class="garland" viewBox="0 0 1400 150" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+  <div class="wrap">
+    <div class="ha"><div class="hrate"><span class="stars" aria-hidden="true">★★★★★</span> 4.92 from 26 reviews on karnmen.com</div>
+    <h1 id="h1">Look sharper in six weeks. Pay 39% less today.</h1>
+    <p class="h1sub">And the men's skincare playbook is yours, free.</p>
+    <p class="lede" id="sub" hidden></p></div>
+    <div class="himg"><img src="img/hero.webp" alt="A well-groomed man in a dark shirt" width="1600" height="900"><span class="htag"><b>39%</b>OFF MRP</span></div>
+    <div class="hb">
+    
+    <div class="xmas"><div class="xt">Christmas offer</div><div class="xp"><s>₹1,647</s><b>₹999</b></div><div class="xcd"><span>Offer ends in</span><div class="cd4" aria-label="Time left on the Christmas offer"><div><b data-d>00</b><span>Days</span></div><div><b data-h>00</b><span>Hrs</span></div><div><b data-m>00</b><span>Min</span></div><div><b data-s>00</b><span>Sec</span></div></div></div><a class="xl" href="#offer">See how to unlock it</a></div>
+    
+    
+    <a class="btn wide shine hcta" href="#buy" data-ev="hero">Claim my Christmas price</a>
+    <ul class="trust"><li>Free shipping</li><li>Cash on delivery</li><li>Dermatologist-tested</li></ul>
+    </div>
+  </div>
+  
+</section>
+
+<section class="sec paper" id="deal"><div class="wrap">
+  <svg class="sprig" data-k="wine" viewBox="0 0 150 56" aria-hidden="true"></svg>
+  <div class="kick">Your exclusive Christmas offer</div>
+  <h2>39% off, plus three free guides and free shipping.</h2>
+  <div class="big39"><span data-count="39">39</span>% off<small>MRP ₹1,647, you pay ₹999</small></div>
+  
+  <div class="free4">
+    <div><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg><b>Free ebook</b><span>The 60-Second Routine Playbook</span></div>
+    <div><svg viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><b>Free shipping</b><span>Anywhere in India, dispatched in 1 to 2 days</span></div>
+    <div><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="1"/><path d="M8 2v4M16 2v4M4 9h16M8 13l2 2 4-4"/></svg><b>Free 42-day tracker</b><span>A printable mirror chart to tick off every morning and night</span></div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><b>Free Big Day plan</b><span>Seven days to look your sharpest for a wedding, interview or date</span></div>
+  </div>
+  <div class="ebwrap" id="ebook"><div class="ebook">
+    <div class="cover"><span class="tagfree">FREE</span><div class="bk"><div><small>KARN Men Playbook</small><strong>The 60-Second Routine</strong><em>The men's skincare guide for Indian skin and Indian weather</em></div><small style="color:#d9c9b8">KARN MEN</small></div></div>
+    <div>
+      <div class="kick" style="margin-bottom:10px">Free with your Christmas offer</div>
+      <h3 style="font-size:clamp(1.5rem,2.6vw,2rem)">The 60-Second Routine Playbook</h3>
+      
+      <div class="ebfacts"><span><b>6</b> chapters</span><span><b>10</b> minute read</span><span>Written for <b>Indian skin</b> and weather</span><span><b>₹0</b> with this offer</span></div>
+      <div class="sample"><small>Free preview, chapter 1</small><h4>Know your skin in ten seconds</h4><p>Wash your face, wait an hour, then press a clean tissue on your forehead, nose and cheeks. Oil everywhere means oily skin. Oil only on the forehead and nose means combination skin. No oil and a tight feeling means dry skin.</p><p>Most Indian men are oily or combination, which is why the right cleanser matters more than anything else you</p><span class="lock">Register to read all six chapters</span></div>
+      <ol class="toc">
+        <li><span><b>Know your skin in ten seconds</b>The tissue test for oily, dry or combination skin</span></li>
+        <li><span><b>The morning minute</b>Wash, dry and the two-finger sunscreen rule</span></li>
+        <li><span><b>The night minute</b>What to take off and what to put on before sleep</span></li>
+        <li><span><b>Five mistakes most men make</b>And the simple fix for each</span></li>
+        <li><span><b>Gym, beard and bike</b>Sweat, helmets and the places men forget</span></li>
+        <li><span><b>Your six-week tracker</b>How to see your progress week by week</span></li>
+      </ol>
+      <button class="btn shine" type="button" data-reg>Unlock my free ebook and 10% off</button>
+    </div>
+  </div></div>
+</div></section>
+
+<section class="sec" id="how"><div class="wrap">
+  <svg class="sprig" viewBox="0 0 150 56" aria-hidden="true"></svg>
+  <div class="kick">The routine from the ad</div>
+  <h2>Three formulas built to run together, sixty seconds, twice a day.</h2>
+  
+  <div class="routine">
+    <div><img src="img/fw2.webp" alt="Alpha Clear facewash" width="900" height="900" loading="lazy"><div class="n"><span>Step 1, cleanse</span><span>AM and PM</span></div><h3>Alpha Clear Facewash</h3><p>Salicylic Acid 2% clears oil and breakouts without drying.</p></div>
+    <div><img src="img/se2.webp" alt="Derma Bright serum" width="900" height="900" loading="lazy"><div class="n"><span>Step 2, treat</span><span>PM</span></div><h3>Derma Bright Serum</h3><p>Fades dark spots and uneven tone overnight.</p></div>
+    <div><img src="img/ss.webp" alt="SunDefy sunscreen" width="900" height="900" loading="lazy"><div class="n"><span>Step 3, protect</span><span>AM</span></div><h3>SunDefy SPF 50 PA+++</h3><p>Matte SPF 50 with no white cast.</p></div>
+  </div>
+  <div class="ampm"><div><b>Morning</b>Facewash, then sunscreen</div><div><b>Night</b>Facewash, then serum</div></div>
+</div></section>
+
+<section class="sec arch" id="man"><div class="wrap">
+  <div class="arch-grid">
+    <figure class="arch-fig"><img src="img/model.webp" alt="A composed man in a dark robe, looking away from the camera" width="900" height="900" loading="lazy"><span class="atag t1">Unbothered</span><span class="atag t2">Magnetic</span><span class="atag t3">An edge</span></figure>
+    <div class="arch-copy">
+      <div class="kick">The man in the room</div>
+      <h2>You know the type. He walks in and the room adjusts.</h2>
+      <p class="lede">He is not the loudest man there. He does not need to be. He has a stillness and a weight, and people feel it before he says a word.</p>
+      <p class="lede">Part of you has always wanted to be him.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec paper traits"><div class="wrap">
+  <div class="kick">What he carries</div>
+  <h2>Five things that make a man hard to ignore.</h2>
+  <ol class="tr">
+    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">01</span><h3>Unbothered</h3><p>Praise does not inflate him. Pressure does not shrink him.</p></li>
+    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">02</span><h3>Magnetic</h3><p>Eyes find him first. He lets them, and he never looks back to check.</p></li>
+    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">03</span><h3>An edge</h3><p>A little dangerous, never careless. Warm with the people he chooses, hard to read for everyone else.</p></li>
+    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">04</span><h3>Self-owned</h3><p>He does not wait to be picked. He decides what he wants and walks toward it.</p></li>
+    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">05</span><h3>Well kept</h3><p>Clear skin, clean lines, a routine he never skips. The small details most men ignore are what he is known for.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec beats"><div class="wrap">
+  <p class="beat">You remember him.</p>
+  <p class="beat">Not because he was loud, rich or lucky.</p>
+  <p class="beat">Because he looked like a man who had already decided who he was.</p>
+  <div class="beat-end">
+    <p class="lede">That decision starts at the mirror, with your face.</p>
+    <div class="mid"><a class="btn wide shine" href="#buy" data-ev="mid1">Start becoming him</a><p class="small dim">Free shipping across India. Cash on delivery available.</p></div>
+  </div>
+</div></section>
+
+<section class="sec become"><div class="wrap">
+  <div class="kick">Who you become</div>
+  <h2>The way you look decides how a room reads you before you speak.</h2>
+  <table class="vs">
+    <thead><tr><th scope="col">Today</th><th scope="col">Six weeks in</th></tr></thead>
+    <tbody>
+      <tr><td>You check the mirror before every meeting</td><td>You walk in without checking</td></tr>
+      <tr><td>Your face looks oily in every photo after noon</td><td>Your skin stays fresh and oil-free, even in the heat</td></tr>
+      <tr><td>You angle your face to hide the marks</td><td>Your skin looks even and clear</td></tr>
+      <tr><td>Your resolutions are gone by 10 January</td><td>You keep a promise of sixty seconds, twice a day</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="sec statement"><div class="wrap">
+  <p class="stmt" id="stmt">Discipline is what you do when nobody is watching, twice a day, every day.</p>
+  <span class="stmt-rule" aria-hidden="true"></span>
+</div></section>
+
+<section class="sec paper"><div class="wrap">
+  <div class="kick">What to expect</div>
+  <h2 id="tlh">Start this week and see the change by January.</h2>
+  <div class="line3">
+    <div><small>Day 1</small><b>Protected</b></div>
+    <div><small>Weeks 1 to 2</small><b>Less oil</b></div>
+    <div><small>Weeks 4 to 6</small><b>Even tone</b></div>
+  </div>
+  <p class="small dim" style="margin-top:48px">This is KARN's guidance for consistent daily use. Results vary from man to man.</p>
+  <div class="mid"><a class="btn wide shine" href="#buy" data-ev="mid2">Get The Routine, 39% off MRP</a></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="kick">Proof</div>
+  <h2>The founders tested it on their own faces first.</h2>
+  <p class="lede" style="margin-top:20px">Drag the line to compare.</p>
+  <div class="bas">
+    <div><div class="ba"><img src="img/before-surjith.webp" alt="Surjith before" width="700" height="875" loading="lazy"><img class="af" src="img/after-surjith.webp" alt="Surjith after" width="700" height="875" loading="lazy"><div class="hd"></div><span class="lb b">Before</span><span class="lb a">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare Surjith before and after"></div><div class="who"><b>Surjith</b>Founder, KARN Men</div></div>
+    <div><div class="ba"><img src="img/before-navdeep.webp" alt="Navdeep before" width="700" height="875" loading="lazy"><img class="af" src="img/after-navdeep.webp" alt="Navdeep after" width="700" height="875" loading="lazy"><div class="hd"></div><span class="lb b">Before</span><span class="lb a">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare Navdeep before and after"></div><div class="who"><b>Navdeep</b>Chief Formulation Officer, KARN Men</div></div>
+  </div>
+  <div class="sep"></div>
+  <h2>What buyers say.</h2>
+  
+  <div class="bq bq2">
+    <figure><blockquote>“I used to get acne regularly, but ever since I started using this face wash, the breakouts have stopped. I’m genuinely surprised by the results.”</blockquote><figcaption>Suhaan K. <span>on Alpha Clear Facewash, verified buyer</span></figcaption></figure>
+    <figure><blockquote>“I’ve been using for a month and the results are insane.”</blockquote><figcaption>Gaurav N. <span>on Derma Bright Serum</span></figcaption></figure>
+    <figure><blockquote>“Lightweight and non-greasy. Finally a sunscreen I actually enjoy wearing.”</blockquote><figcaption>Yash S. <span>on SunDefy Sunscreen</span></figcaption></figure>
+    <figure><blockquote>“Simple and does what I want from a facewash. Doesn’t leave my skin feeling tight and I like how clean my face feels after washing.”</blockquote><figcaption>Pandey <span>on Alpha Clear Facewash</span></figcaption></figure>
+  </div>
+  <div class="sep"></div>
+  <h2>Clinically tested and lab-checked.</h2>
+  <p class="lede" style="margin-top:18px">Tested on volunteers under dermatologist supervision. Lab-analysed.</p>
+  <table class="labt">
+    <thead><tr><th scope="col">Formula</th><th scope="col">pH</th><th scope="col" class="hide">Result</th><th scope="col">Report</th></tr></thead>
+    <tbody>
+      <tr><td>Alpha Clear Facewash</td><td>5.54</td><td class="hide">Non-irritant, heavy metals within limits</td><td><a href="https://karnmen.com/cdn/shop/files/km-certificate-facewash.jpg">View</a></td></tr>
+      <tr><td>Derma Bright Serum</td><td>5.53</td><td class="hide">Non-irritant, pathogens absent</td><td><a href="https://karnmen.com/cdn/shop/files/km-certificate-serum.jpg">View</a></td></tr>
+      <tr><td>SunDefy Sunscreen</td><td>7.46</td><td class="hide">Non-irritant, standard quality</td><td><a href="https://karnmen.com/cdn/shop/files/km-certificate-sunscreen.jpg">View</a></td></tr>
+    </tbody>
+  </table>
+  <p class="cite" style="margin-inline:auto">In-vivo study D01-6Q09-O1-JE26, Mascot Spincontrol Clinical Research Centres, IS 4011:2018, 3 September 2026. Lab analysis by D N Laboratory Pvt. Ltd., Panchkula, Form COS-24, 13 June 2026.</p>
+</div></section>
+
+<section class="sec claim" id="buy"><div class="wrap">
+  <div class="claim-grid">
+    <div class="claim-l" id="offer">
+      <svg class="sprig" viewBox="0 0 150 56" aria-hidden="true"></svg>
+      <div class="kick">The Christmas price</div>
+      <h2>Claim The Routine.</h2>
+      <p class="lede" style="margin-top:18px">Up to 39% off MRP. Ends in <span class="num" data-cd>…</span></p>
+      <div class="prog" id="prog">
+        <div class="ph"><strong class="pt" aria-live="polite">1 of 3 savings unlocked</strong><span class="pp"><span data-pp>21</span>% off MRP</span></div>
+        <div class="segs">
+          <div class="seg done"><span class="trk"><i></i></span><span class="nm">Bundle <em>21%</em></span></div>
+          <div class="seg"><span class="trk"><i></i></span><span class="nm">Card game <em>+5%</em></span></div>
+          <div class="seg"><span class="trk"><i></i></span><span class="nm">Register <em>+10%</em></span></div>
+        </div>
+        <p class="pnote">Plus 3% more when you pay online.</p>
+      </div>
+    </div>
+    <div class="claim-r">
+      <div class="ledger claimcard">
+        <svg class="bow" viewBox="0 0 110 90" aria-hidden="true"></svg>
+        <h3>Your order</h3>
+        <div class="prods">
+          <div><img src="img/fw.webp" alt="" width="96" height="96" loading="lazy"><span><b>Alpha Clear Facewash</b>100 ml</span><em>₹499</em></div>
+          <div><img src="img/se.webp" alt="" width="96" height="96" loading="lazy"><span><b>Derma Bright Serum</b>30 ml</span><em>₹549</em></div>
+          <div><img src="img/ss2.webp" alt="" width="96" height="96" loading="lazy"><span><b>SunDefy SPF 50 Sunscreen</b>50 ml</span><em>₹599</em></div>
+          <div class="bund"><span><b>Routine bundle, 21% off</b>MRP <s>₹1,647</s></span><em>₹1,299</em></div>
+        </div>
+        <div class="perks">
+          <div class="ship"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Free shipping across India</b>Dispatched in 1 to 2 business days</span></div>
+          <div class="gifts3">
+            <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg><b>Free ebook</b></div>
+            <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="1"/><path d="M8 2v4M16 2v4M4 9h16M8 13l2 2 4-4"/></svg><b>Free 42-day tracker</b></div>
+            <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><b>Free Big Day plan</b></div>
+          </div>
+          <p class="pfoot">The ebook, tracker and plan unlock when you register.</p>
+          <div class="incl giftlist"><div id="gifts" hidden></div></div>
+        </div>
+        <h4 class="inc-h" aria-live="polite">Unlock more savings</h4>
+        <div id="ledger"></div>
+        <p class="onote" id="onote"></p>
+        <button class="btn shine" type="button" data-add="routine" id="claim">Add to bag</button>
+        <div class="assure">
+          <div class="gtee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3z"/><circle cx="12" cy="12" r="2.5"/><path d="M6 10v4M18 10v4"/></svg><div><b>Cash on delivery</b><span>Pay ₹99 online to confirm, the rest at your door.</span></div></div>
+          <div class="gtee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg><div><b>Free replacement if damaged</b><span>Email a photo to karnmenindia@gmail.com within 2 days of delivery.</span></div></div>
+        </div>
+        <p class="meta">Secured by Razorpay. First batch, limited stock.</p>
+        <details class="singles"><summary>Buying one product on its own</summary>
+          <div class="sgl" id="sgl"></div>
+          <p class="small dim" style="margin-top:14px">Christmas rewards apply to The Routine only.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="kick">Before you close this page</div>
+  <h2>Here is what leaving costs you.</h2>
+  <div class="cost">
+    <div><b class="num">39% off</b><span>On the ₹1,647 MRP. Closes when the countdown ends.</span></div>
+    <div><b>Six weeks</b><span>Start tonight and see the change by <span data-six>six weeks from now</span>.</span></div>
+    <div><b>First batch</b><span>Limited stock. No date yet for the next batch.</span></div>
+  </div>
+  <div style="margin-top:48px"><a class="btn wide" href="#offer" data-ev="loss">Check my price</a></div>
+</div></section>
+
+<section class="sec paper"><div class="wrap">
+  <div class="kick">Questions</div>
+  <h2>Before you order.</h2>
+  <div class="faqs">
+    <details open><summary>How do I get 39% off MRP?</summary><p>Every saving is worked out on the MRP of ₹1,647. Buying all three as The Routine takes off 21%. The card game takes off another 5%, registering another 10%, and paying online by UPI or card another 3%. Together that is 39% off MRP, so you pay ₹999.</p></details>
+    <details><summary>Do I need to type a code?</summary><p>No. Your code is added to the checkout link when you click Checkout. It is also shown on screen in case you need it.</p></details>
+    <details><summary>Can I still pay cash on delivery?</summary><p>Yes. You keep the bundle saving and both rewards. The extra 3% applies only to online payment. For cash on delivery you pay ₹99 online to confirm the order and the rest in cash when it arrives.</p></details>
+    <details><summary>When does the Christmas price end?</summary><p id="endq">When the countdown at the top of this page reaches zero.</p></details>
+    <details><summary>I have never had a skincare routine. Is this complicated?</summary><p>No. In the morning you use the facewash, then the sunscreen. At night you use the facewash, then the serum. Each takes about sixty seconds.</p></details>
+    <details><summary>Is it suitable for sensitive skin?</summary><p>Yes, with one adjustment. The salicylic acid in the facewash can cause mild dryness on very sensitive skin, so start once a day and build up to twice a day over two weeks.</p></details>
+    <details><summary>Will the sunscreen leave a white cast or feel greasy?</summary><p>SunDefy is made to leave no white cast and a matte finish, with oil control for humid weather.</p></details>
+    <details><summary>When will it arrive?</summary><p>Shipping is free. Orders are dispatched within 1 to 2 business days and take 3 to 5 business days to metro cities, 5 to 7 to tier-2 and tier-3 cities, and 7 to 10 to remote areas and the Northeast.</p></details>
+    <details><summary>What if something arrives damaged?</summary><p>Email <a href="mailto:karnmenindia@gmail.com">karnmenindia@gmail.com</a> within 2 days of delivery with a photo, and a replacement is dispatched within 2 business days at no cost. Launch-batch sales are otherwise final.</p></details>
+  </div>
+</div></section>
+
+<section class="sec final">
+  <canvas class="fx" data-top=".05" data-span=".45" aria-hidden="true"></canvas>
+  <div class="wrap">
+  <div class="kick">Exclusive Christmas offer</div>
+  <h2>Up to 39% off and a free ebook, only until the countdown ends.</h2>
+  
+  <div class="cd4" aria-label="Time left on the Christmas price"><div><b data-d>00</b><span>Days</span></div><div><b data-h>00</b><span>Hours</span></div><div><b data-m>00</b><span>Minutes</span></div><div><b data-s>00</b><span>Seconds</span></div></div>
+  <div><button class="btn wide" type="button" data-add="routine">Add The Routine to my bag</button></div>
+  
+</div></section>
+
+<footer>
+  <p>© <span id="yr">2026</span> KARN MEN. Formulated for Indian skin.</p>
+  <p><a href="mailto:karnmenindia@gmail.com">karnmenindia@gmail.com</a> &nbsp; <a href="https://www.instagram.com/karn.men/">Instagram</a> &nbsp; <a href="https://karnmen.com/pages/shipping">Shipping</a> &nbsp; <a href="https://karnmen.com/pages/returns">Returns</a> &nbsp; <a href="https://karnmen.com/pages/terms-conditions">Terms</a></p>
+</footer>
+
+<div class="sbar" id="sbar"><div class="in">
+  <div><b>The Routine, <span data-pct>21%</span> off MRP</b><small>Free ebook. Ends in <span class="num" data-cd style="white-space:nowrap">…</span></small></div>
+  <a class="btn" href="#buy">Claim it</a>
+</div></div>
+
+<aside class="drawer" id="drawer" aria-label="Your bag">
+  <div class="dh"><h2>Your bag</h2><button class="close" type="button" id="drawerx" aria-label="Close bag"></button></div>
+  <div class="ship">Free shipping across India</div>
+  <div class="items" id="items"></div>
+  <div class="df" id="df"></div>
+</aside>
+
+<div class="scrim" id="gameS" role="dialog" aria-modal="true" aria-labelledby="gameT"><div class="modal dark" id="gameM"></div></div>
+<div class="scrim" id="regS" role="dialog" aria-modal="true" aria-labelledby="regT"><div class="modal lightm" id="regM"></div></div>
+
+<!-- GSAP drives the scroll motion. If these two files are blocked or offline the page falls back to its CSS and IntersectionObserver reveals. Developer: self-host them if you prefer no third-party request. -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+{
+/* ================= SETTINGS: edit before the page goes live ================= */
+const SHOP='https://karnmen.com';
+const LEAD_ENDPOINT='';                     // webhook (Zapier, Make, Klaviyo, Google Sheets) that receives each registration as JSON
+const END='2027-01-01T23:59:00+05:30';      // when the Christmas price ends, in IST. Confirm with KARN.
+const FULL=1647,ROUTINE=1299;
+const OFF={game:84,reg:167,prepaid:49};
+     // shares of the ₹1,647 MRP: bundle 21%, game 5%, register 10%, online 3% = 39% off, ₹999
+const CODES={game:'KARNXMAS5',reg:'KARNXMAS10',both:'KARNXMAS15'}; // create in Shopify as FIXED amounts: ₹84, ₹167 and ₹251 off, minimum order ₹1,299
+const GIFTS=[];                             // real extra gifts only, for example ['Travel pouch','With every Christmas order','₹199 value']
+const DEMO_MODE=!/[?&]demo=0/.test(location.search);   // PROTOTYPE: sample data on. Developer: set to false once the real feeds below exist.
+const STOCK_LEFT=DEMO_MODE?23:null, STOCK_TOTAL=DEMO_MODE?300:null;    // DEVELOPER: feed these from live Shopify inventory. Demo numbers show while DEMO_MODE is true.
+const RECENT_ORDERS=DEMO_MODE?[{n:'Rahul',c:'Pune',at:new Date(Date.now()-20*6e4).toISOString()},{n:'Arjun',c:'Bengaluru',at:new Date(Date.now()-47*6e4).toISOString()},{n:'Imran',c:'Hyderabad',at:new Date(Date.now()-3*36e5).toISOString()}]:[];                     // DEVELOPER: feed from the Shopify orders API as {n:first name,c:city,at:ISO time}. Sample orders show while DEMO_MODE is true.
+const GAME_DELAY=30000;                     // card game pop-up 30 s after the visitor lands
+const REG_FIRST=20000,REG_REPEAT=180000;     // register pop-up 20 s after the game closes, then every 3 min, three times at most, then only on exit intent or 60% scroll
+const P={
+  fw:{n:'Alpha Clear Anti-Acne Facewash',sh:'Alpha Clear',s:'100 ml, cleanse',p:499,v:'45800770666687',img:'img/fw.webp',step:'Step 1, cleanse'},
+  se:{n:'Derma Bright Serum',sh:'Derma Bright',s:'30 ml, treat',p:549,v:'45800770699455',img:'img/se.webp',step:'Step 2, treat'},
+  ss:{n:'SunDefy UV Shield Sunscreen',sh:'SunDefy',s:'50 ml, protect',p:599,v:'45800890204351',img:'img/ss.webp',step:'Step 3, protect'}
+};
+/* hero per ad: link each ad to ?angle=shine etc. so the page repeats the ad's words */
+const ANGLES={
+  shine:['Washed at eight, oily by noon. Not in 2027.','Salicylic acid for the oil, a serum for the marks and SPF 50 with no white cast, in sixty seconds a day. This Christmas all three are ₹999.'],
+  discipline:['Presence is built in private, twice a day.',null],
+  gift:['The Christmas gift that shows on your face every day.','Three formulas made for Indian men\'s skin, sixty seconds a day. Give it to yourself or to the man who needs it. This Christmas all three are ₹999.'],
+  sunscreen:['SPF 50 with no white cast and a matte finish, even in the heat.','The sunscreen men actually wear, with the facewash and serum that clear oil and fade marks. This Christmas all three are ₹999.'],
+  value:['Three full-size products for ₹999 this Christmas.','Facewash, serum and SPF 50 sunscreen built for men\'s skin, normally ₹1,647, with free shipping and cash on delivery.']
+};
+/* ============================================================================ */
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const inr=n=>'₹'+n.toLocaleString('en-IN');
+const pc=a=>Math.round(a/1647*100)+'%';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem('karn_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('karn_'+k,JSON.stringify(v))}catch(e){}}};
+const ses={get(k){try{return sessionStorage.getItem('karn_'+k)}catch(e){return null}},set(k){try{sessionStorage.setItem('karn_'+k,'1')}catch(e){}}};
+const params=new URLSearchParams(location.search);
+const utm={};for(const [k,v] of params)if(k.startsWith('utm_'))utm[k]=v;
+const fromAd=!!(params.get('utm_source')||params.get('fbclid')||params.get('gclid')||params.get('angle'));
+$('#yr').textContent=new Date().getFullYear();
+
+function track(ev,data={}){
+  const d={...data,...utm};
+  try{window.fbq&&fbq(['ViewContent','AddToCart','InitiateCheckout','Lead'].includes(ev)?'track':'trackCustom',ev,d)}catch(e){}
+  try{window.gtag&&gtag('event',ev,d)}catch(e){}
+  try{(window.dataLayer=window.dataLayer||[]).push({event:ev,...d})}catch(e){}
+}
+track('ViewContent',{content_name:'The Routine',value:ROUTINE,currency:'INR'});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-ev]');if(a)track('CTAClick',{position:a.dataset.ev})});
+const ang=ANGLES[params.get('angle')];
+if(ang){$('#h1').textContent=ang[0];if(ang[1])$('#sub').textContent=ang[1]}
+
+/* ---------- countdown to a real deadline ---------- */
+const endT=new Date(END).getTime(),pad=n=>String(n).padStart(2,'0');
+$('#endq').textContent='The Christmas price ends on '+new Date(END).toLocaleString('en-IN',{day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST. After that the extra Christmas rewards close.';
+function tick(){
+  const ms=Math.max(0,endT-Date.now()),d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
+  $$('[data-cd]').forEach(e=>e.textContent=ms?`${d}d ${pad(h)}h ${pad(m)}m ${pad(s)}s`:'ended');
+  $$('.cd4 [data-d]').forEach(e=>e.textContent=pad(d));$$('.cd4 [data-h]').forEach(e=>e.textContent=pad(h));$$('.cd4 [data-m]').forEach(e=>e.textContent=pad(m));$$('.cd4 [data-s]').forEach(e=>e.textContent=pad(s));
+}
+tick();setInterval(tick,1000);
+{const t=new Date(Date.now()+42*864e5);$('#tlh').textContent=`Start this week and see the change by ${t.toLocaleString('en-IN',{month:'long'})}.`;$$('[data-six]').forEach(e=>e.textContent=t.toLocaleString('en-IN',{day:'numeric',month:'long'}))}
+
+/* ---------- reward state ---------- */
+if(params.get('reset')){try{localStorage.removeItem('karn_xmas2');sessionStorage.removeItem('karn_gameClosed')}catch(e){}}
+const st=store.get('xmas2',{won:false,reg:false,name:''});
+const save=()=>store.set('xmas2',st);
+const price=()=>ROUTINE-(st.won?OFF.game:0)-(st.reg?OFF.reg:0);
+const code=()=>st.won&&st.reg?CODES.both:st.won?CODES.game:st.reg?CODES.reg:'';
+function paint(){
+  const p=price();
+  $$('[data-price]').forEach(e=>e.textContent=inr(p));
+  $$('[data-pct]').forEach(e=>e.textContent=pc(FULL-p));
+  $('#saved').textContent=FULL-p>348?`${pc(FULL-p)} off MRP unlocked`:'See the offer';
+  const row=(k,v,d,cls='',act='')=>`<div class="lr ${cls}"><span class="k">${k}</span><span class="v">${v}</span>${d?`<span class="d">${d}</span>`:''}${act?`<div class="act">${act}</div>`:''}</div>`;
+  $('#ledger').innerHTML=
+    row(`Christmas card game${st.won?'<span class="state">Won</span>':''}`,'−'+pc(OFF.game),st.won?'':'Flip three cards to win it.',st.won?'on':'off',st.won?'':'<button class="btn" type="button" data-game>Play now</button>')+
+    row(`Register with your email${st.reg?'<span class="state">Done</span>':''}`,'−'+pc(OFF.reg),st.reg?'':'Plus your free ebook, tracker and plan.',st.reg?'on':'off',st.reg?'':'<button class="btn line" type="button" data-reg>Register</button>')+
+    row('Pay online by UPI or card','−'+pc(OFF.prepaid),'','on')+
+    `<div class="lr total"><span class="k">Your price, ${pc(FULL-p+OFF.prepaid)} off MRP</span><span class="v">${inr(p-OFF.prepaid)}</span></div>`;
+  $('#onote').textContent=code()?`Code ${code()} is applied automatically.`:'';
+  {const un=$('#unlock');if(un){const m=[];if(!st.won)m.push(['game','Play the 10-second card game','+'+pc(OFF.game)+' off MRP']);if(!st.reg)m.push(['reg','Register for your free ebook','+'+pc(OFF.reg)+' off MRP']);un.hidden=!m.length;un.innerHTML=m.length?`<b>${m.length===2?'2 rewards are waiting for you':'1 reward is waiting for you'}</b><span>Tap to unlock. Each one is applied to your order automatically.</span><div>${m.map(([k,t,v])=>`<button type="button" data-${k}><i>${v}</i>${t}</button>`).join('')}</div>`:''}}
+  {const on=[true,!!st.won,!!st.reg],u=on.filter(Boolean).length,pg=$('#prog');if(pg){const n=Math.round((FULL-p)/FULL*100);
+    pg.querySelector('.pt').textContent=`${u} of 3 savings unlocked`;
+    pg.querySelectorAll('.seg').forEach((sg,k)=>sg.classList.toggle('done',on[k]));
+    if(window.karnProg)karnProg(on,n);else pg.querySelector('[data-pp]').textContent=n}}
+  $('#claim').textContent=`Add to bag, ${inr(p)}`;
+  render();
+}
+
+if(GIFTS.length){$('#gifts').outerHTML=GIFTS.map(([t,d,v])=>`<div><span><b>${esc(t)}</b>${esc(d)}</span><span class="v">${esc(v)}</span></div>`).join('')}
+$('#sgl').innerHTML=Object.entries(P).map(([k,x])=>`<div><img src="${x.img}" alt="" width="52" height="52" loading="lazy"><span>${x.n}<br><small>${x.s}</small></span><button type="button" data-add="${k}">Add, ${inr(x.p)}</button></div>`).join('');
+$$('.ba input').forEach(r=>r.addEventListener('input',()=>r.parentElement.style.setProperty('--x',r.value+'%')));
+
+/* ---------- videos ---------- */
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.vc button');if(!b)return;
+  const c=b.parentElement;$$('video').forEach(x=>x.pause());
+  const v=document.createElement('video');v.src='v/'+c.dataset.v+'.mp4';v.controls=true;v.playsInline=true;v.poster=c.querySelector('img').src;
+  c.innerHTML='';c.appendChild(v);v.play().catch(()=>{});track('VideoPlay',{video:c.dataset.v});
+});
+
+/* ---------- cart ---------- */
+let cart=store.get('cart',{fw:0,se:0,ss:0});
+const keys=Object.keys(P);
+const sub=()=>keys.reduce((s,k)=>s+P[k].p*cart[k],0);
+const sets=()=>Math.min(cart.fw,cart.se,cart.ss);
+const rew=()=>sets()>0?(st.won?OFF.game:0)+(st.reg?OFF.reg:0):0;
+const total=()=>sub()-sets()*(FULL-ROUTINE)-rew();
+const count=()=>cart.fw+cart.se+cart.ss;
+let lostWarn='';
+
+function checkoutURL(){
+  const parts=keys.filter(k=>cart[k]>0).map(k=>P[k].v+':'+cart[k]).join(',');
+  const q={...utm,ref:'xmas_lp'};if(sets()>0&&code())q.discount=code();
+  return SHOP+'/cart/'+parts+'?'+new URLSearchParams(q);
+}
+function render(){
+  store.set('cart',cart);
+  $('#bagn').textContent=count()||'';
+  if(!count()){$('#items').innerHTML='<div class="empty">Your bag is empty.<br><br><a class="btn" href="#buy" id="emptygo">See The Routine</a></div>';$('#df').innerHTML='';return}
+  const have=keys.filter(k=>cart[k]).length;
+  $('#items').innerHTML=(lostWarn?`<div class="note">${lostWarn} <button class="tl-link" type="button" id="complete">Put it back</button></div>`:'')+
+  keys.filter(k=>cart[k]).map(k=>`<div class="it"><img src="${P[k].img}" alt="" width="60" height="60"><div><b>${P[k].n}</b><small>${P[k].s}</small><div class="qty"><button type="button" data-q="${k}" data-d="-1" aria-label="One fewer ${P[k].sh}">−</button><span>${cart[k]}</span><button type="button" data-q="${k}" data-d="1" aria-label="One more ${P[k].sh}">+</button></div></div><div style="text-align:right" class="num">${inr(P[k].p*cart[k])}<br><button class="rm" type="button" data-rm="${k}">Remove</button></div></div>`).join('')+
+  (sets()>0?`<label class="bump"><input type="checkbox" id="bump" ${cart.ss>sets()?'checked':''}><img src="img/ss2.webp" alt="" width="48" height="48"><span><b>Add a spare SunDefy for ₹599</b><br>Keep one in your bag or on the bike so the sunscreen step never gets skipped.</span></label>`
+   :(lostWarn?'':`<div class="note">Add the other ${have===2?'product':'two'} to get 21% off MRP and unlock your Christmas rewards. <button class="tl-link" type="button" id="complete">Complete my routine</button></div>`));
+  const bund=sets()*(FULL-ROUTINE),r=rew();
+  $('#df').innerHTML=`<div class="dt"><span>Subtotal</span><span>${inr(sub())}</span></div>${bund?`<div class="dt g"><span>Routine bundle, 21% off MRP</span><span>−${inr(bund)}</span></div>`:''}${r?`<div class="dt g"><span>Christmas rewards, ${pc(r)} off MRP (${code()})</span><span>−${inr(r)}</span></div>`:''}<div class="dt"><span>Shipping</span><span>Free</span></div><div class="dt"><span>Ebook: The 60-Second Routine Playbook</span><span>${st.reg?'Free':'Free when you register'}</span></div><div class="dt"><span>42-day tracker and Big Day plan</span><span>${st.reg?'Free':'Free when you register'}</span></div><div class="dt big"><span>Total</span><span>${inr(total())}</span></div>${sets()>0?`<div class="dt g"><span>Pay by UPI: save ${inr(OFF.prepaid)} more<small class="up">Taken off at checkout when you pay online</small></span><span>${inr(total()-OFF.prepaid)}</span></div>`:''}${sets()>0&&!(st.won&&st.reg)?`<div class="note">You still have ${pc((st.won?0:OFF.game)+(st.reg?0:OFF.reg))} off MRP locked. <a class="tl-link" href="#offer" id="tooffer">Unlock them</a></div>`:''}<a class="btn" id="checkout" href="${checkoutURL()}">Checkout securely</a><p class="small">Choose UPI at checkout to save ${inr(OFF.prepaid)}. Card and cash on delivery also work, secured by Razorpay.</p>`;
+}
+const drawer=$('#drawer');
+const openCart=()=>{drawer.classList.add('on');setTimeout(()=>$('#drawerx').focus(),50)};
+const closeCart=()=>drawer.classList.remove('on');
+$('#bagbtn').onclick=openCart;$('#drawerx').onclick=closeCart;
+function reduce(k,n){const had=sets()>0;cart[k]=Math.max(0,n);lostWarn=had&&sets()===0?'Removing this drops your bundle saving and Christmas rewards.':'';render()}
+drawer.addEventListener('click',e=>{
+  const q=e.target.closest('[data-q]'),rm=e.target.closest('[data-rm]');
+  if(q){const k=q.dataset.q;+q.dataset.d<0?reduce(k,cart[k]-1):(cart[k]++,lostWarn='',render())}
+  if(rm)reduce(rm.dataset.rm,0);
+  if(e.target.id==='complete'){for(const k of keys)cart[k]=Math.max(cart[k],1);lostWarn='';track('AddToCart',{content_name:'Complete routine'});render()}
+  if(e.target.id==='checkout')track('InitiateCheckout',{value:total(),currency:'INR',num_items:count(),coupon:code()});
+  if(e.target.id==='emptygo'||e.target.id==='tooffer')closeCart();
+});
+drawer.addEventListener('change',e=>{if(e.target.id==='bump'){cart.ss=sets()+(e.target.checked?1:0);if(e.target.checked)track('AddToCart',{content_name:'SunDefy spare (order bump)',value:599,currency:'INR'});render()}});
+function add(w){
+  if(w==='routine'){for(const k of keys)cart[k]=Math.max(cart[k],sets()+1)}else cart[w]+=1;
+  lostWarn='';track('AddToCart',{content_name:w==='routine'?'The Routine':P[w].n,value:w==='routine'?price():P[w].p,currency:'INR'});
+  render();openCart();
+}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a)add(a.dataset.add)});
+const sbar=$('#sbar');
+let heroGone=false,buyIn=false;
+const syncBar=()=>sbar.classList.toggle('on',heroGone&&!buyIn);
+new IntersectionObserver(es=>{const en=es[es.length-1];heroGone=!en.isIntersecting&&en.boundingClientRect.top<0;syncBar()}).observe($('.hero'));
+new IntersectionObserver(es=>{buyIn=es[es.length-1].isIntersecting;syncBar()},{rootMargin:'-120px 0px -120px 0px'}).observe($('#buy'));
+
+/* ---------- modal helpers ---------- */
+let lastFocus=null;
+const openM=s=>{lastFocus=document.activeElement;s.classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>{const f=s.querySelector('.card:not(:disabled),input,.btn');f&&f.focus()},60)};
+const closeM=s=>{if(!s.classList.contains('on'))return;s.classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus&&lastFocus.focus();if(s.id==='gameS'){ses.set('gameClosed');scheduleReg(REG_FIRST)}if(s.id==='regS'&&!st.reg)scheduleReg(REG_REPEAT)};
+$$('.scrim').forEach(s=>s.addEventListener('click',e=>{if(e.target===s||e.target.closest('[data-close]'))closeM(s)}));
+addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.scrim.on').forEach(closeM);closeCart()}});
+const FLAKE='<svg viewBox="0 0 100 100" fill="none" stroke="#c9a45c" stroke-width="3" stroke-linecap="round">'+[0,60,120,180,240,300].map(a=>`<g transform="rotate(${a} 50 50)"><path d="M50 50V10M50 24l-9-9M50 24l9-9M50 36l-7-7M50 36l7-7"/></g>`).join('')+'<circle cx="50" cy="50" r="6" fill="#c9a45c" stroke="none"/></svg>';
+const CLOSE='<button class="close" type="button" data-close aria-label="Close"></button>';
+
+/* ---------- pop-up 1: flip three of nine cards ---------- */
+const gS=$('#gameS'),gM=$('#gameM');
+function gameIntro(){
+  const order=['fw','se','ss'].sort(()=>Math.random()-.5);let n=0;
+  gM.innerHTML=`${CLOSE}<div class="mpad"><div class="kick">Christmas offer</div><h2 id="gameT">Play to unlock an exclusive Christmas offer</h2><p class="lede">We hid the three steps of The Routine behind these cards. Flip any three to find all of them and unlock an extra ${pc(OFF.game)} off MRP, on top of the ${pc(348)} bundle saving.</p>
+  <div class="deck" id="deck">${Array.from({length:9},(_,i)=>`<button class="card" type="button" aria-label="Card ${i+1}, face down"><span class="b">${FLAKE}</span><span class="f"></span></button>`).join('')}</div>
+  <p class="gcount" id="gcount" aria-live="polite">Three cards to go.</p><div class="found" aria-hidden="true"><i></i><i></i><i></i></div></div>`;
+  track('GameShown');
+  $('#deck').addEventListener('click',e=>{
+    const c=e.target.closest('.card');if(!c||c.disabled||n>=3)return;
+    const k=order[n++];
+    c.querySelector('.f').innerHTML=`<img src="${P[k].img}" alt=""><span>${P[k].sh}</span>`;
+    c.classList.add('up');c.disabled=true;window.karnSpark&&karnSpark(c);c.setAttribute('aria-label',`${P[k].sh}, ${P[k].step}`);
+    $$('#gameM .found i')[n-1].classList.add('on');
+    $('#gcount').textContent=n===1?`${P[k].sh} found. Two cards to go.`:n===2?`${P[k].sh} found. One card left.`:'You found the full routine.';
+    if(n===3){$$('#deck .card:not(.up)').forEach(x=>x.disabled=true);setTimeout(gameWon,1100)}
+  });
+}
+function gameWon(){
+  st.won=true;save();paint();track('GameWon');window.karnConfetti&&karnConfetti();
+  gM.innerHTML=`${CLOSE}<div class="mpad won"><div class="kick">You found all three</div><h2 id="gameT">Your exclusive Christmas offer is unlocked</h2><div class="amt">${pc(FULL-price())} off MRP</div><p class="lede">The bundle saving plus your extra ${pc(OFF.game)} from the game. The code is added to your checkout automatically.</p><div class="codebox">${CODES.game}</div>
+  <div class="pxline"><s>MRP ₹1,647</s><b>${inr(price())}</b></div>
+  <button class="btn" type="button" data-close>Continue to The Routine</button><p class="small dim" style="margin:16px auto 0">Next reward: register for another 10% off MRP and the free ebook, The 60-Second Routine Playbook.</p></div>`;
+  setTimeout(()=>gM.querySelector('.btn').focus(),40);
+}
+function showGame(why){gameIntro();openM(gS);track('PopupShown',{popup:'game',trigger:why})}
+function tryGame(){if(st.won||ses.get('gameClosed'))return;if($('.scrim.on')||drawer.classList.contains('on'))return setTimeout(tryGame,4000);showGame(fromAd?'ad':'timer')}
+setTimeout(tryGame,GAME_DELAY);
+
+/* ---------- pop-up 2: register for another 10% ---------- */
+const rS=$('#regS'),rM=$('#regM');
+const okEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+function regForm(){
+  rM.innerHTML=`${CLOSE}<div class="mpad"><div class="kick">Extra 10% off plus a free ebook</div><h2 id="regT">Register for another 10% off MRP and your free ebook.</h2><p class="lede">Add your name and email and your Routine goes from ${pc(FULL-price())} to <b>${pc(FULL-price()+OFF.reg)} off MRP</b>. Pay online and it reaches ${pc(FULL-price()+OFF.reg+OFF.prepaid)} off.</p>
+  <form id="regf" novalidate>
+    <label for="rn">First name</label><input type="text" id="rn" autocomplete="given-name" required>
+    <label for="re">Email</label><input type="email" id="re" autocomplete="email" inputmode="email" required>
+    <label class="consent"><input type="checkbox" id="rc"><span>Email me my code, the 60-Second Routine Playbook and KARN offers. I can unsubscribe at any time.</span></label>
+    <p class="err" id="rerr" role="alert"></p>
+    <button class="btn" type="submit">Unlock 10% off and my free ebook</button>
+  </form><button class="skip" type="button" data-close>No thanks, I will pay full price</button></div>`;
+  $('#regf').onsubmit=e=>{
+    e.preventDefault();
+    const n=$('#rn').value.trim(),em=$('#re').value.trim(),btn=e.target.querySelector('.btn');
+    if(!n)return $('#rerr').textContent='Please add your first name.';
+    if(!okEmail(em))return $('#rerr').textContent='Please check your email address.';
+    if(!$('#rc').checked)return $('#rerr').textContent='Tick the box so we can email you your code.';
+    btn.disabled=true;btn.textContent='Unlocking…';
+    st.reg=true;st.name=n;save();
+    sendLead({source:'xmas_register',name:n,email:em,won_game:st.won});
+    regDone();paint();
+  };
+}
+const PLAYBOOK=`<details class="pb" open><summary>Read your free ebook: The 60-Second Routine Playbook</summary>
+<h4>1. Know your skin in ten seconds</h4><p>Wash your face, wait an hour, then press a clean tissue on your forehead, nose and cheeks. Oil everywhere means oily skin. Oil only on the forehead and nose means combination skin. No oil and a tight feeling means dry skin. Most Indian men are oily or combination.</p>
+<h4>2. The morning minute</h4><p>Wash with a salicylic acid facewash for about 20 seconds and pat dry. Then squeeze sunscreen along two fingers and spread it over your face, ears and the back of your neck. If you are outdoors for long, apply again after three to four hours.</p>
+<h4>3. The night minute</h4><p>Wash again to take off the day's oil, sweat, pollution and sunscreen. Then press 3 to 4 drops of serum into your skin and let it absorb before you sleep.</p>
+<h4>4. Five mistakes most men make</h4><p>Using bathing soap on the face. Scrubbing hard. Skipping sunscreen on cloudy days or short rides. Switching products every week. Not washing after the gym or a sweaty ride.</p>
+<h4>5. Gym, beard and bike</h4><p>Wash within an hour of a workout. Under a beard, work the facewash into the skin, not just the hair. On a bike, the forehead line under the helmet and the back of the neck take the most sun, so cover them with sunscreen.</p>
+<h4>6. Your six-week tracker</h4><p>Take one photo every Sunday in the same light. Around weeks 1 to 2, look for less oil. Around weeks 4 to 6, look for lighter marks. Results vary from man to man, so compare yourself only with last week's photo.</p></details>`;
+function regDone(){
+  rM.innerHTML=`${CLOSE}<div class="mpad"><div class="kick">Registered, ${esc(st.name)}</div><h2 id="regT">Your extra 10% off, free ebook and two bonus guides are unlocked.</h2><p class="lede">The Routine is now <b>${pc(FULL-price())} off MRP</b> (${inr(price())}), or <b>${pc(FULL-price()+OFF.prepaid)} off</b> (${inr(price()-OFF.prepaid)}) when you pay online. Code ${code()} is added to your checkout automatically.</p>
+  <button class="btn" type="button" data-add="routine" data-close style="width:100%;margin-top:22px">Add The Routine to my bag</button>${st.won?'':`<button class="skip" type="button" data-game data-close>Play the card game for ${pc(OFF.game)} more</button>`}<div class="bonus"><a href="tracker.html" target="_blank" rel="noopener"><b>Open your 42-day tracker</b><span>Printable, for your mirror</span></a><a href="bigday.html" target="_blank" rel="noopener"><b>Open your Big Day plan</b><span>Seven days to look your sharpest</span></a></div>${PLAYBOOK}</div>`;
+  track('RegisterDone');window.karnConfetti&&karnConfetti();
+}
+function sendLead(lead){
+  const l={...lead,utm,page:location.pathname,at:new Date().toString()};
+  const all=store.get('leads',[]);all.push(l);store.set('leads',all);
+  track('Lead',{source:lead.source});
+  if(LEAD_ENDPOINT)fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(l)}).catch(()=>{});
+}
+function showReg(why){regForm();openM(rS);track('PopupShown',{popup:'register',trigger:why})}
+let regT=0,regN=0;
+function scheduleReg(ms){clearTimeout(regT);if(st.reg)return;regT=setTimeout(()=>{if(st.reg)return;if($('.scrim.on')||drawer.classList.contains('on'))return scheduleReg(5000);if(++regN>3)return;showReg('timer')},ms)}
+if(st.won&&!st.reg)scheduleReg(REG_FIRST);
+
+/* one last register offer per session: exit intent on desktop, 60% scroll on any device */
+{let fired=!!ses.get('exit');const fire=why=>{if(fired||st.reg||$('.scrim.on')||drawer.classList.contains('on'))return;fired=true;ses.set('exit');showReg(why)};
+document.addEventListener('mouseout',e=>{if(!e.relatedTarget&&e.clientY<=0&&performance.now()>20000)fire('exit_intent')});
+addEventListener('scroll',()=>{if(scrollY+innerHeight>=document.documentElement.scrollHeight*.6&&performance.now()>25000)fire('scroll_60')},{passive:true})}
+
+/* real signals only: these show nothing unless the owner supplies real numbers in SETTINGS */
+if(STOCK_LEFT!=null){const w=STOCK_TOTAL?Math.max(4,Math.round(STOCK_LEFT/STOCK_TOTAL*100)):0;$('#onote').insertAdjacentHTML('afterend',`<p class="stock"><b>Only ${STOCK_LEFT} Routines left</b> in the first batch.${DEMO_MODE?' <em class="demo">demo data</em>':''}${w?`<i style="--w:${w}%"></i>`:''}</p>`)}
+{const t0=Date.now(),live=RECENT_ORDERS.map(o=>({...o,t:new Date(o.at).getTime()})).filter(o=>t0-o.t>0&&t0-o.t<72*36e5).sort((a,b)=>b.t-a.t).slice(0,6);
+if(live.length){const tt=document.createElement('div');tt.className='toast';tt.setAttribute('role','status');document.body.appendChild(tt);let i=0,off=false;
+const ago=ms=>{const m=Math.round(ms/6e4);return m<2?'just now':m<60?m+' minutes ago':m<120?'an hour ago':m<1440?Math.floor(m/60)+' hours ago':'yesterday'};
+const show=()=>{if(off||i>=live.length*2)return;if($('.scrim.on')||drawer.classList.contains('on'))return setTimeout(show,5000);const o=live[i++%live.length];tt.innerHTML=`<span><b>${esc(o.n)} from ${esc(o.c)}</b>ordered The Routine, ${ago(Date.now()-o.t)}${DEMO_MODE?' <em class="demo">demo data</em>':''}</span><button type="button" aria-label="Close">×</button>`;tt.querySelector('button').onclick=()=>{off=true;tt.classList.remove('on')};tt.classList.add('on');setTimeout(()=>tt.classList.remove('on'),6500);setTimeout(show,30000)};
+setTimeout(show,14000)}}
+
+document.addEventListener('click',e=>{
+  if(e.target.closest('[data-game]')){setTimeout(()=>{closeCart();if(!st.won&&!$('.scrim.on'))showGame('click')},0)}
+  if(e.target.closest('[data-reg]')){setTimeout(()=>{closeCart();if(!st.reg&&!$('.scrim.on')){regForm();openM(rS)}},0)}
+});
+
+paint();
+}
+</script>
+<script>
+/* ===== festive layer: illustrations and motion ===== */
+{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const NS='http://www.w3.org/2000/svg';
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const GREENS=['#1d3a2b','#24473a','#2b5440','#3d6e52','#1a3326'];
+/* pine needles along a list of points */
+function needles(pts,len=14){
+  let h='';
+  for(const [x,y,a] of pts){
+    for(let k=0;k<6;k++){
+      const ang=a+(rnd()-.5)*2.6+(k%2?Math.PI/2:-Math.PI/2)*(.6+rnd()*.5);
+      const l=len*(.55+rnd()*.6);
+      h+=`<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x+Math.cos(ang)*l).toFixed(1)}" y2="${(y+Math.sin(ang)*l).toFixed(1)}" stroke="${GREENS[Math.floor(rnd()*GREENS.length)]}" stroke-width="${(1.6+rnd()*1.4).toFixed(1)}" stroke-linecap="round"/>`;
+    }
+  }
+  return h;
+}
+const qpt=(p0,p1,p2,t)=>[(1-t)**2*p0[0]+2*(1-t)*t*p1[0]+t*t*p2[0],(1-t)**2*p0[1]+2*(1-t)*t*p1[1]+t*t*p2[1]];
+function bauble(x,y,len,r,kind,delay){
+  const g=kind==='gold'?'url(#gGold)':kind==='wine'?'url(#gWine)':'url(#gIvory)';
+  return `<g class="bb" style="transform-origin:${x}px ${y}px;animation-delay:-${delay}s"><line x1="${x}" y1="${y}" x2="${x}" y2="${y+len}" stroke="#c9a45c" stroke-width="1" opacity=".7"/><rect x="${x-3}" y="${y+len-3}" width="6" height="5" rx="1" fill="#c9a45c"/><circle cx="${x}" cy="${y+len+r+1}" r="${r}" fill="${g}"/><ellipse cx="${x-r*.35}" cy="${y+len+r*.6}" rx="${r*.28}" ry="${r*.18}" fill="#fff" opacity=".55"/></g>`;
+}
+const DEFS=`<defs><radialGradient id="gGold" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffe7a8"/><stop offset=".45" stop-color="#d4ad5f"/><stop offset="1" stop-color="#7a5a22"/></radialGradient><radialGradient id="gWine" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#e0899b"/><stop offset=".45" stop-color="#a3445a"/><stop offset="1" stop-color="#4a1622"/></radialGradient><radialGradient id="gIvory" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#e9e2d6"/><stop offset="1" stop-color="#9c9284"/></radialGradient><radialGradient id="gLight"><stop offset="0" stop-color="#fff4cf"/><stop offset=".35" stop-color="#ffd98a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs>`;
+
+/* hero garland: two swags of pine with fairy lights and hanging baubles */
+function garland(el){
+  const W=1400,swags=[[[0,6],[350,120],[700,34]],[[700,34],[1050,120],[1400,6]]];
+  const pts=[];swags.forEach(([a,b,c])=>{for(let t=0;t<=1;t+=.008){const p=qpt(a,b,c,t),q=qpt(a,b,c,Math.min(1,t+.01));pts.push([p[0],p[1],Math.atan2(q[1]-p[1],q[0]-p[0])])}});
+  let lights='';swags.forEach(([a,b,c],si)=>{for(let t=.05;t<1;t+=.07){const [x,y]=qpt(a,b,c,t);lights+=`<circle class="lt" cx="${x.toFixed(1)}" cy="${(y+6).toFixed(1)}" r="9" fill="url(#gLight)" style="animation-delay:-${(rnd()*2.4).toFixed(2)}s"/>`}});
+  let bbs='';const spots=[[.18,0,'gold',34,11],[.42,0,'wine',58,14],[.7,0,'ivory',30,10],[.3,1,'gold',52,13],[.58,1,'wine',36,11],[.84,1,'gold',26,9],[.86,0,'gold',40,12],[.14,1,'wine',30,10]];
+  spots.forEach(([t,si,k,len,r],i)=>{const [a,b,c]=swags[si];const [x,y]=qpt(a,b,c,t);bbs+=bauble(Math.round(x),Math.round(y+4),len,r,k,(i*.7).toFixed(1))});
+  el.innerHTML=DEFS+`<g>${needles(pts,16)}</g>${lights}${bbs}`;
+}
+document.querySelectorAll('.garland').forEach(garland);
+
+/* section sprig: two crossed pine branches, a bauble and holly berries */
+function sprig(el){
+  const pts=[];
+  for(let t=0;t<=1;t+=.04){pts.push([75-t*70,16+t*14,Math.PI*.95]);pts.push([75+t*70,16+t*14,Math.PI*.05])}
+  const kind=el.dataset.k||'gold';
+  el.innerHTML=DEFS+`<g>${needles(pts,11)}</g><circle cx="64" cy="20" r="4" fill="#a3445a"/><circle cx="70" cy="14" r="3.6" fill="#b4505f"/><circle cx="58" cy="15" r="3.2" fill="#8f3446"/>${bauble(86,18,10,9,kind,1)}`;
+}
+document.querySelectorAll('.sprig').forEach(sprig);
+
+/* gift bow on the price ledger */
+document.querySelectorAll('.bow').forEach(b=>{b.innerHTML=DEFS+`<path d="M55 48 C30 18 4 22 10 44 C14 58 40 56 55 48Z" fill="#993e51"/><path d="M55 48 C80 18 106 22 100 44 C96 58 70 56 55 48Z" fill="#993e51"/><path d="M55 48 C36 30 18 30 20 42" fill="none" stroke="#6e2636" stroke-width="2"/><path d="M55 48 C74 30 92 30 90 42" fill="none" stroke="#6e2636" stroke-width="2"/><path d="M50 52 L36 80 L46 76 L50 84 L55 54Z" fill="#7f3042"/><path d="M60 52 L74 80 L64 76 L60 84 L55 54Z" fill="#7f3042"/><ellipse cx="55" cy="49" rx="9" ry="8" fill="#b4505f"/><ellipse cx="52" cy="46" rx="3" ry="2" fill="#fff" opacity=".35"/>`});
+
+/* staggered headline */
+function splitH1(){const h=document.getElementById('h1');if(!h||RM)return;const w=h.textContent.trim().split(/\s+/);h.innerHTML=w.map((x,i)=>`<span class="h1w" style="animation-delay:${(.15+i*.06).toFixed(2)}s">${x}</span>`).join(' ')}
+splitH1();
+
+/* reveal on scroll */
+/* with GSAP loaded, the GSAP layer below owns scroll reveals; this CSS and IntersectionObserver layer is the fallback */
+if(!RM&&!(window.gsap&&window.ScrollTrigger)&&'IntersectionObserver' in window){
+  const sel='.sec h2,.sec .lede,.routine>div,.vs,.quote,.line3>div,.bas>div,.vgrid,.labt,.ledger,.incl>div,.cost>div,.faqs,.sprig,.ps,.yr2,.cd4,.trait,.arch-fig';
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);
+    /* once revealed, give the element back its own hover transitions and drop the stagger delay */
+    if(!t.matches('.yr2')){const done=ev=>{if(ev.target!==t)return;t.removeEventListener('transitionend',done);t.classList.remove('rv','in');t.style.transitionDelay=''};t.addEventListener('transitionend',done)}}}),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll(sel).forEach((el,i)=>{if(el.closest('.hero'))return;el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].indexOf(el):0;el.style.transitionDelay=(Math.min(sib,4)*.08)+'s';io.observe(el)});
+}else if(RM||!(window.gsap&&window.ScrollTrigger))document.querySelectorAll('.yr2').forEach(e=>e.classList.add('in'));
+
+/* statement: split into words, light each one as it crosses the trigger line, in reading order */
+(function(){
+  const p=document.getElementById('stmt');if(!p)return;
+  p.innerHTML=p.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');
+  const ws=[...p.querySelectorAll('.w')];
+  if(RM||!('IntersectionObserver' in window)){ws.forEach(w=>w.classList.add('on'));return}
+  const io=new IntersectionObserver(es=>{
+    es.filter(e=>e.isIntersecting).map(e=>e.target).sort((a,b)=>ws.indexOf(a)-ws.indexOf(b))
+      .forEach((w,i)=>{w.style.transitionDelay=(i*70)+'ms';w.classList.add('on');io.unobserve(w)});
+  },{rootMargin:'0px 0px -28% 0px'});
+  ws.forEach(w=>io.observe(w));
+})();
+
+/* fireworks and snow on a canvas, only while the section is on screen */
+function sky(canvas,opts){
+  const ctx=canvas.getContext('2d');let W,H,dpr,parts=[],flakes=[],on=false,raf=0,next=600,last=performance.now();
+  const COLS=['#f0d491','#c9a45c','#e9e4dd','#c96a7e'];
+  function size(){dpr=Math.min(devicePixelRatio||1,2);W=canvas.clientWidth;H=canvas.clientHeight;canvas.width=W*dpr;canvas.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);flakes=Array.from({length:Math.round(W/22)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.6,v:Math.random()*.35+.15,s:Math.random()*Math.PI*2}))}
+  function burst(){const x=W*(.15+Math.random()*.7),y=H*(opts.top||.12)+Math.random()*H*(opts.span||.3),c=COLS[Math.floor(Math.random()*COLS.length)],n=46;for(let i=0;i<n;i++){const a=i/n*Math.PI*2,sp=1.2+Math.random()*2.2;parts.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,l:1,c})}}
+  function frame(t){
+    const dt=Math.min(50,t-last);last=t;ctx.clearRect(0,0,W,H);
+    next-=dt;if(next<=0){burst();next=1800+Math.random()*2200}
+    ctx.globalCompositeOperation='lighter';
+    for(const p of parts){p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.vx*=.985;p.vy*=.985;p.l-=.011;ctx.globalAlpha=Math.max(0,p.l)*.85;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,1.6,0,6.3);ctx.fill()}
+    parts=parts.filter(p=>p.l>0);
+    ctx.globalCompositeOperation='source-over';ctx.fillStyle='#fff';
+    for(const f of flakes){f.y+=f.v;f.s+=.01;f.x+=Math.sin(f.s)*.25;if(f.y>H){f.y=-4;f.x=Math.random()*W}ctx.globalAlpha=.35;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.3);ctx.fill()}
+    ctx.globalAlpha=1;raf=on?requestAnimationFrame(frame):0;
+  }
+  size();addEventListener('resize',size);
+  new IntersectionObserver(([e])=>{on=e.isIntersecting;if(on&&!raf){last=performance.now();raf=requestAnimationFrame(frame)}}).observe(canvas.parentElement);
+}
+if(!RM)document.querySelectorAll('canvas.fx').forEach(c=>sky(c,{top:+c.dataset.top||.1,span:+c.dataset.span||.3}));
+
+/* confetti burst, used when a reward unlocks */
+window.karnConfetti=function(){
+  if(RM)return;let c=document.getElementById('confetti');if(!c){c=document.createElement('canvas');c.id='confetti';document.body.appendChild(c)}
+  const ctx=c.getContext('2d'),W=c.width=innerWidth,H=c.height=innerHeight,COLS=['#c9a45c','#f0d491','#993e51','#e9e4dd','#2b5440'];
+  const ps=Array.from({length:140},()=>({x:W/2+(Math.random()-.5)*80,y:H*.45,vx:(Math.random()-.5)*14,vy:-Math.random()*13-4,r:Math.random()*Math.PI,vr:(Math.random()-.5)*.3,w:6+Math.random()*6,h:3+Math.random()*4,c:COLS[Math.floor(Math.random()*COLS.length)]}));
+  let n=0;(function f(){ctx.clearRect(0,0,W,H);for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.vx*=.99;p.r+=p.vr;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillStyle=p.c;ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);ctx.restore()}if(++n<140)requestAnimationFrame(f);else ctx.clearRect(0,0,W,H)})();
+};
+/* sparkle on a flipped card */
+window.karnSpark=function(card){
+  if(RM)return;const s=document.createElement('span');s.className='spark';
+  s.innerHTML=Array.from({length:12},(_,i)=>{const a=i/12*Math.PI*2,d=40+Math.random()*20;return `<i style="--dx:${(Math.cos(a)*d).toFixed(0)}px;--dy:${(Math.sin(a)*d).toFixed(0)}px"></i>`}).join('');
+  card.appendChild(s);setTimeout(()=>s.remove(),800);
+};
+}
+</script>
+<script>
+/* ===== GSAP motion layer =====
+   Owns scroll reveals, the persona choreography and the savings bar when gsap + ScrollTrigger load.
+   Without them, or with prefers-reduced-motion, the page is fully readable and the CSS fallbacks run. */
+(function(){
+if(!window.gsap||!window.ScrollTrigger)return;
+gsap.registerPlugin(ScrollTrigger);
+gsap.defaults({ease:'expo.out',duration:1});
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const mm=gsap.matchMedia();
+mm.add('(prefers-reduced-motion: no-preference)',()=>{
+  const hidden=[];
+  const cnt=$('[data-count]');
+  try{
+    /* 1. generic reveals, batched so items that enter together stagger together */
+    const sel='.sec h2,.sec .kick,.sec .lede,.sprig,.routine>div,.ampm>div,.free4>div,.big39,.ebook,.vs thead,.vs tbody tr,.line3>div,.bas>div,.vgrid,.labt,.bq2 figure,.cost>div,.faqs,.ps,.prog,.claimcard,.cd4';
+    const reveal=$$(sel).filter(el=>!el.closest('.hero,.scrim,.drawer'));
+    gsap.set(reveal,{autoAlpha:0,y:34});hidden.push(...reveal);
+    ScrollTrigger.batch(reveal,{start:'top 90%',once:true,
+      onEnter:b=>gsap.to(b,{autoAlpha:1,y:0,duration:1.1,stagger:.09,overwrite:'auto',clearProps:'transform,opacity,visibility'})});
+
+    /* 2. the man in the room: portrait unmasks, tags float, image drifts */
+    const fig=$('.arch-fig');
+    if(fig){
+      const img=$('img',fig),tags=$$('.atag',fig);
+      gsap.set(fig,{autoAlpha:0,y:46,clipPath:'inset(12% 12% 12% 12%)'});hidden.push(fig);
+      gsap.to(fig,{autoAlpha:1,y:0,clipPath:'inset(0% 0% 0% 0%)',duration:1.5,scrollTrigger:{trigger:fig,start:'top 88%',once:true},clearProps:'clipPath,transform,opacity,visibility'});
+      gsap.set(tags,{autoAlpha:0});hidden.push(...tags);
+      gsap.to(tags,{autoAlpha:1,duration:.9,stagger:.22,delay:.7,scrollTrigger:{trigger:fig,start:'top 78%',once:true}});
+      gsap.fromTo(img,{scale:1.14,yPercent:-5},{scale:1.14,yPercent:5,ease:'none',scrollTrigger:{trigger:fig,start:'top bottom',end:'bottom top',scrub:true}});
+      tags.forEach((t,i)=>gsap.to(t,{yPercent:i%2?-32:32,duration:2.6+i*.5,ease:'sine.inOut',repeat:-1,yoyo:true,scrollTrigger:{trigger:fig,toggleActions:'play pause resume pause'}}));
+    }
+
+    /* 3. the five traits: hairline draws, then number, name and line rise */
+    $$('.trait').forEach(t=>{
+      const ln=$('.tl',t),parts=[$('.tn',t),$('h3',t),$('p',t)];
+      gsap.set(ln,{scaleX:0});gsap.set(parts,{autoAlpha:0,y:28});hidden.push(...parts);
+      gsap.timeline({scrollTrigger:{trigger:t,start:'top 88%',once:true}})
+        .to(ln,{scaleX:1,duration:1.3,ease:'expo.inOut'})
+        .to(parts,{autoAlpha:1,y:0,stagger:.1,duration:1,clearProps:'transform,opacity,visibility'},'-=.85');
+    });
+
+    /* 4. the three beats light up as they cross the middle of the screen */
+    $$('.beat').forEach(b=>gsap.fromTo(b,{opacity:.14,y:26},{opacity:1,y:0,ease:'none',scrollTrigger:{trigger:b,start:'top 90%',end:'top 55%',scrub:.6}}));
+
+    /* 5. timeline hairline draws with the scroll */
+    const l3=$('.line3');
+    if(l3)gsap.fromTo(l3,{'--lp':0},{'--lp':1,ease:'none',scrollTrigger:{trigger:l3,start:'top 82%',end:'bottom 62%',scrub:.5}});
+
+    /* 6. 39% counts up; the year outline draws when seen */
+    if(cnt){const o={v:0};cnt.textContent='0';gsap.to(o,{v:+cnt.dataset.count,duration:1.8,ease:'power2.out',snap:{v:1},onUpdate:()=>{cnt.textContent=o.v},scrollTrigger:{trigger:cnt,start:'top 88%',once:true}})}
+    $$('.yr2').forEach(y=>ScrollTrigger.create({trigger:y,start:'top 90%',once:true,onEnter:()=>y.classList.add('in')}));
+
+    /* 7. the savings bar: fills in sequence when seen, then moves again each time a reward unlocks */
+    const pg=$('#prog');
+    if(pg){
+      const segs=$$('.seg',pg),fills=$$('.seg .trk i',pg),pp=$('[data-pp]',pg),shown={v:0};
+      const cur={on:segs.map(s=>s.classList.contains('done')),pct:+pp.textContent||0};
+      let seen=false;
+      gsap.set(fills,{scaleX:0});pp.textContent='0';
+      const play=prev=>{
+        const tl=gsap.timeline();let t=0;
+        fills.forEach((f,i)=>{
+          if(cur.on[i]){
+            tl.to(f,{scaleX:1,duration:.85,ease:'power3.inOut',overwrite:'auto'},t);
+            if(prev&&!prev[i])tl.fromTo($('.nm em',segs[i]),{scale:1.6,transformOrigin:'right center'},{scale:1,duration:.9,ease:'back.out(2.4)',clearProps:'transform'},t+.55);
+            t+=.55;
+          }else tl.to(f,{scaleX:0,duration:.4,ease:'power2.out',overwrite:'auto'},0);
+        });
+        tl.to(shown,{v:cur.pct,duration:1.3,ease:'power2.out',snap:{v:1},onUpdate:()=>{pp.textContent=shown.v}},0);
+      };
+      window.karnProg=(on,pct)=>{const prev=cur.on;cur.on=on;cur.pct=pct;if(seen)play(prev);else pp.textContent=pct};
+      ScrollTrigger.create({trigger:pg,start:'top 88%',once:true,onEnter:()=>{seen=true;shown.v=0;play(null)}});
+    }
+  }catch(err){
+    console.warn('KARN motion layer stopped, showing the page without it',err);
+    gsap.set(hidden,{autoAlpha:1,x:0,y:0,clearProps:'all'});
+    if(cnt)cnt.textContent=cnt.dataset.count;
+  }
+  return()=>{delete window.karnProg};
+});
+addEventListener('load',()=>ScrollTrigger.refresh());
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>ScrollTrigger.refresh());
+})();
+</script>
+<script>
+/* rotating offer bar: changes every 3.8 s, pauses on hover and focus, arrows step by hand, still under reduced motion */
+(function(){
+  const bar=document.getElementById('bar');if(!bar)return;
+  const sl=[...bar.querySelectorAll('.bslide')],RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i=0,t=0,hold=false;
+  const go=n=>{const p=sl[i];i=(n+sl.length)%sl.length;if(p===sl[i])return;p.classList.remove('on');p.classList.add('out');sl[i].classList.remove('out');sl[i].classList.add('on')};
+  const arm=()=>{clearInterval(t);if(RM)return;t=setInterval(()=>{if(!hold&&!document.hidden)go(i+1)},3800)};
+  bar.querySelector('.prev').addEventListener('click',()=>{go(i-1);arm()});
+  bar.querySelector('.next').addEventListener('click',()=>{go(i+1);arm()});
+  bar.addEventListener('mouseenter',()=>hold=true);bar.addEventListener('mouseleave',()=>hold=false);
+  bar.addEventListener('focusin',()=>hold=true);bar.addEventListener('focusout',()=>hold=false);
+  arm();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

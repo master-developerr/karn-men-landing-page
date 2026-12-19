@@ -1,0 +1,104 @@
+# KARN Men ad landing page: handoff (19 Dec 2026)
+
+Paste this whole file into a new chat to continue.
+
+## 1. What this is
+Front-end-only landing page for Meta ads to karnmen.com (men's skincare, India). It is a PROTOTYPE to show a developer, who will build the real backend later. Product: "The Routine", a 3-step set (Alpha Clear Facewash 100 ml, Derma Bright Serum 30 ml, SunDefy SPF 50 Sunscreen 50 ml), sold as an identity ("a man who has his life handled").
+
+- Live page (public artifact): https://claude.ai/artifact/BCXt64yBwLizUynJPBXdb4
+- Artifact slug: 5297995b-4fcf-4598-a1d7-cfe562a98497, title "KARN Men routine"
+- Version at export: 1797677341-3f1c
+- This folder is an exact copy of that version (index.html sha256 starts bb14492117ae8795). Unused customer videos were left out of the zip (the video section was removed from the page).
+- Files: index.html (whole page: HTML, CSS, JS), tracker.html (free 42-day tracker), bigday.html (free 7-day plan), img/ (22 images).
+- Do not use the older karn-landing-page.zip in Downloads: it is an earlier build (old amounts, no hero redesign).
+
+## 2. Offer maths and owner rules
+- MRP of the three: Rs 1,647. Routine bundle price Rs 1,299 (21% off). Final Rs 999 with every reward unlocked (39% off MRP).
+- Savings stack, each as a share of MRP: bundle 21% (Rs 348), card game 5% (Rs 84), register 10% (Rs 167), pay online 3% (Rs 49 taken off at Razorpay).
+- Shopify discount codes (fixed amounts, minimum order Rs 1,299): KARNXMAS5 = Rs 84, KARNXMAS10 = Rs 167, KARNXMAS15 = Rs 251. Razorpay prepaid discount Rs 49.
+- Order bump: spare SunDefy for Rs 599. COD: pay Rs 99 online to confirm, rest at the door.
+- Freebies must cost nothing (digital only): ebook "The 60-Second Routine Playbook" (6 chapters, chapter 1 previewed), 42-day tracker, Big Day plan. No towel. Do not advertise a handwritten note.
+- Prices never end in 3; prefer 7/9 or round numbers.
+- Purchase happens from the landing page: the bag hands off to karnmen.com checkout with a cart link plus the discount code. Not via the product page.
+- Countdown is to a real deadline: 1 Jan 2027 23:59 IST (constant END in the script settings).
+- The original owner rule "no fake timers or fake purchase alerts" was relaxed by the owner for this prototype only (see section 4).
+
+## 3. Page structure now (top to bottom)
+1. Top bar: offer + countdown. Sticky header (See the offer / logo / bag).
+2. HERO (redesigned today): rating chip (4.92 from 26 reviews on karnmen.com), H1 "Look sharper in six weeks. Pay 39% less today.", subline about the free playbook, hero photo with a gold "39% OFF MRP" badge, Christmas offer card (Rs 1,647 struck, big Rs 999, live countdown, "See how to unlock it" -> #offer), one main button "Claim my Christmas price" -> #buy, trust ticks (free shipping, cash on delivery, dermatologist-tested). Two columns on desktop (>= 960px), stacked on mobile. The ad-angle paragraph (#sub) is hidden but kept because ?angle= URLs write into it.
+3. #deal: "39% off plus three free guides", big 39%, four freebies, ebook block with chapter-1 preview and register button.
+4. #how: the three products as cards (one short line each), morning/night split.
+5. Mirror test (4 one-line problems) + mid-page button.
+6. Who you become (today vs six weeks table + quote).
+7. What to expect timeline + mid-page button.
+8. Proof: founders' before/after sliders (Surjith, Navdeep), buyer quotes, lab table with report links and citation line.
+9. #offer: "Your price" ledger with a progress bar ("1 of 3 savings unlocked, plus 3% more when you pay online"). Locked rows are highlighted.
+10. "In your order" list.
+11. #buy: product trio, UNLOCK PANEL (glowing gold, one button per locked reward: card game +5%, register +10%), order summary, price, demo stock line, rebuilt reviews block (4.92 big, initials avatars), GUARANTEE box (damaged in transit: free replacement, email photo within 2 days of delivery, ships in 2 business days), add-to-bag button, singles in a details toggle.
+12. "Cost of leaving" (3 lines), FAQ (accordion), final countdown + button, footer.
+13. Sticky bottom bar "Claim it", bag drawer, two modals (card game, register).
+
+## 4. Prototype-only items (must be replaced by the developer)
+- DEMO_MODE constant (top of the first script, in the SETTINGS block, default ON; add ?demo=0 to the URL to turn it off). With it ON the page shows:
+  - a stock line ("Only 23 Routines left" with a bar), and
+  - bottom-left "Rahul from Pune ordered The Routine, 20 minutes ago" toasts (three sample orders).
+  Both carry a small "demo data" tag. They are sample data, not real. Developer: feed STOCK_LEFT/STOCK_TOTAL from live Shopify inventory and RECENT_ORDERS from the Shopify orders API ({n: first name, c: city, at: ISO time}); only orders from the last 72 hours show. Then set DEMO_MODE=false.
+- DO NOT run paid ad traffic to this version while DEMO_MODE is on (made-up stock/orders shown to real customers; India's 2023 dark-pattern guidelines treat false urgency and fake scarcity as prohibited). The countdown is to a real deadline and is fine.
+- LEAD_ENDPOINT is an empty string. Registrations are only saved in the visitor's own browser (localStorage "karn_leads") and are not sent anywhere. Developer: point LEAD_ENDPOINT at a webhook (Klaviyo / Zapier / Sheets). sendLead() already POSTs JSON {source, name, email, won_game, utm, page, at}.
+- Meta Pixel and GA4: the page pushes events through track() (ViewContent, AddToCart, InitiateCheckout, Lead, CTAClick, PopupShown, GameShown, GameWon, RegisterDone). The Pixel/GA4 base code is NOT installed on this artifact; add it on the real domain.
+
+## 5. Popups and behaviour
+- Card game pop-up: opens 30 s after load (GAME_DELAY), once per session unless won/closed; win = +5% and code KARNXMAS5.
+- Register pop-up (name + email, ticked consent, 10% + ebook + tracker + Big Day plan, code KARNXMAS10, both = KARNXMAS15): 20 s after the game closes, then every 3 minutes, max 3 timed shows, plus one last offer on desktop exit intent or at 60% scroll (once per session).
+- Hash links, sticky bar and the unlock panel buttons open the same modals.
+- Ad angles: ?angle=shine | discipline | gift | sunscreen | value rewrites the H1 (and the hidden sub). utm_* params are forwarded to checkout.
+- Reset test state: add ?reset=1.
+
+## 6. Decisions made in the conversation
+- Start from the live artifact, not the zip or the brief (the brief describes a quiz, a snowflake game and a 60% pop-up that are NOT in this build).
+- Reduce text everywhere: about 20 paragraphs removed or cut to one line; the closing P.S. removed. Legal lines kept (lab citation, results-vary).
+- Hero: no paragraph under the headline; the price card and its "See how to unlock it" button stay. The label and four pills under the price were removed at the owner's request.
+- Guarantee: only the replacement-for-damage promise (2 days). A money-back guarantee was offered but needs the owner's decision (window, conditions, return shipping) and would contradict the FAQ line "launch-batch sales are otherwise final".
+- Skills applied: copywriting, offers, popups, marketing psychology principles. Onboarding and co-marketing were not applicable.
+
+## 7. Open items / next steps
+1. Look at the new hero on a real phone and on desktop. I verified the old hero and the new hero card pieces on screen earlier, but the final hero redesign (this export) was NOT yet viewed after publishing, and the buy box (unlock panel, reviews, guarantee, demo toasts) has not been seen on screen either. Scrolling in the preview pane was unreliable.
+2. Decide on a money-back guarantee (optional).
+3. Consider moving the routine section (#how) above #deal so products come before the offer explainer.
+4. Lead webhook, UPI first in Razorpay settings, hosting on karnmen.com's own domain (needed for Pixel) are developer/owner tasks.
+5. Confirm the claims shown (4.92 from 26 reviews, "dermatologist-tested", before/afters) match karnmen.com, and that "first batch, limited stock" is true.
+
+## 8. Technical notes for editing
+- Single index.html, no build step. Settings block near the top of the first <script>: SHOP, LEAD_ENDPOINT, END, FULL/ROUTINE, OFF, CODES, GIFTS, DEMO_MODE, STOCK_*, RECENT_ORDERS, GAME_DELAY, REG_FIRST/REG_REPEAT, products P (Shopify variant ids), ANGLES.
+- The CSS added in this session sits at the end of the <style> block under comments ("design pass", "locked rewards", "buyer reviews", "Christmas offer card", "hero redesign").
+- Editing the live artifact: tool edit_version with base_version = current version, shared_live "public", artifact_title "KARN Men routine". The artifact is public, so every edit is immediately live.
+- Hero JS caveat: splitH1() splits the H1 text into animated word spans, so keep the H1 plain text (no inner tags).
+
+## 9. Local edits after export (20 Dec 2026)
+These two changes are in this folder only. They are NOT in the live artifact, which could not be edited from the session that made them.
+* Register popup: the marketing-consent checkbox (`#rc`) is no longer pre-ticked. The existing "Tick the box" error still blocks submit.
+* Sticky bottom bar: now hidden while the buy box (`#buy`) is on screen, so it no longer covers the real add-to-bag button. Text shortened to "Free ebook. Ends in ..." so the countdown stays on one line on a phone. The observer reads the latest entry, not the first.
+Still open: hero button sits just below the fold at 1280x800 (optional spacing tweak); confirm the guarantee contact email on the page.
+
+## 10. Premium pass (local only, 20 Dec 2026)
+Refinement, not a redesign. Fonts (Libre Baskerville and Outfit), the near-black, ivory, wine and gold palette, the layout, all copy, prices and claims are unchanged. Everything is in one CSS block at the end of the first `<style>`, headed "premium pass".
+* Depth: zero-offset gold halos replaced with offset, soft shadows; hairline highlights on cards and product images; blurred translucent header and sticky bar.
+* Motion: one easing curve (`--ease`), press feedback on buttons, modals and drawer ease in, hover effects off on touch devices. Scroll reveals now rise and sharpen, then hand the element back to its own hover states.
+* New statement section: the existing "Discipline is what you do when nobody is watching..." line moved out of the "Who you become" section into its own full-width moment. Words light up one at a time as they cross a trigger line (IntersectionObserver, no scroll listener). Reduced motion shows it fully lit.
+* Hero on desktop: price and countdown sit side by side so the main button is in the first screen at 1280x800.
+* Details: themed text selection, caret, scrollbar, input focus ring; wine focus ring on ivory surfaces.
+
+## 11. Persona sections, blended order section, GSAP, rotating bar (local copy)
+
+- **Removed:** the "mirror test" section, the buyer-review block inside the buy box, the separate "In your order" section and the separate "Your price" section.
+- **Added after the offer and product sections, before "Who you become":** three persona sections ("The man in the room", "What he carries", and three scroll-lit lines with a CTA, `data-ev="mid1"`). The copy is attitude copy only and makes no outcome claims. It does not name any actor or film. **Owner must approve this copy.**
+- **Blended section `#buy`:** one section with the savings progress bar (3 segments, fills in sequence, re-animates on each unlock, `window.karnProg`) and one ivory card holding products, "In your order", "How your price builds" (the JS ledger), total, add-to-bag button, guarantee and single-product list. `#offer` is now an anchor on the left column of this section. The old `.osum` order summary and `.unlock` gold panel were dropped because the ledger rows already carry the same buttons and numbers.
+- **GSAP 3.12.5 + ScrollTrigger** load from jsDelivr just before the main script. If they fail to load, or the visitor prefers reduced motion, the old CSS/IntersectionObserver reveals run instead and nothing stays hidden (tested with the files blocked). Developer: self-host the two files if you want no third-party request.
+- **Top bar:** now rotates 7 short messages every 3.8 s (39% off MRP, countdown, free ebook, free shipping, cash on delivery, free tracker and Big Day plan, free replacement), with arrows at both corners. Pauses on hover/focus and when the tab is hidden. With reduced motion it stays on the first message and the arrows still work. Edit the messages in the `#bar` markup.
+- Not tested: reduced-motion emulation, real phone, the 3-minute register-popup repeat, game win animation end to end.
+
+## 12. Slimmer order card and mobile trims
+
+- "Your order" card now shows: the three products with their prices (₹499, ₹549, ₹599), the bundle price ₹1,299 (21% off MRP ₹1,647), a large "Free shipping across India" banner, three large free-gift tiles (ebook, 42-day tracker, Big Day plan), then "Unlock more savings" (card game, register, pay online, your price), the add-to-bag button, and cash on delivery and free replacement at the bottom.
+- Card game and register rows lost their dashed outline; they are soft tinted rows with a small button.
+- On screens up to 600 px wide: smaller section padding, the ebook chapter preview and the small captions under the four free items are hidden, only two buyer quotes show, and the portrait is square.
