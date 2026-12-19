@@ -1009,6 +1009,11 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   .tcard{flex:0 0 66%;aspect-ratio:3/4;scroll-snap-align:center}
   .tcard img{object-position:50% 20%}
 }
+/* What he carries: warm, matched portraits (tone is baked into img/tc-*.jpg) */
+.tcard{box-shadow:0 0 0 1px rgba(201,164,92,.24),0 34px 60px -34px rgba(0,0,0,.75);background:#120f0e}
+.tcard img{filter:none}
+.tcard::before{background:radial-gradient(110% 70% at 50% 0%,rgba(201,164,92,.12),transparent 62%);mix-blend-mode:normal;opacity:1}
+.tcard::after{background:linear-gradient(180deg,transparent 44%,rgba(10,9,9,.6) 72%,rgba(10,9,9,.95))}
 </style>
 </head>
 <body>
