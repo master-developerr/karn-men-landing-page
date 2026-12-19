@@ -751,6 +751,33 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   .trait{padding-block:22px}
   .beat{margin-bottom:44px}
 }
+
+/* ===== shorter persona block: image cards, bridge line, how-we-build row ===== */
+.tcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,22px);max-width:960px;margin:clamp(32px,5vw,52px) auto 0;text-align:left}
+.tcard{position:relative;margin:0;aspect-ratio:3/4;overflow:hidden;border-radius:var(--r-box);background:var(--ink);box-shadow:0 30px 60px -36px rgba(28,25,23,.6)}
+.tcard img{width:100%;height:100%;object-fit:cover}
+.tcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,rgba(10,9,9,.92));pointer-events:none}
+.tcard figcaption{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:clamp(14px,2vw,22px);font-size:.875rem;line-height:1.45;color:rgba(233,228,221,.85)}
+.tcard b{display:block;margin-bottom:6px;font:400 clamp(1.3rem,2.4vw,1.8rem)/1.15 "Libre Baskerville",Georgia,serif;color:var(--t)}
+.bridge{max-width:24ch;margin:clamp(40px,6vw,64px) auto 0;font:400 clamp(1.35rem,2.8vw,1.95rem)/1.3 "Libre Baskerville",Georgia,serif;letter-spacing:-.02em;color:var(--pt)}
+.traits .mid{margin-top:28px}
+.build{max-width:820px;margin:clamp(48px,7vw,72px) auto 0;text-align:left}
+.build h3{max-width:22ch;margin:0 auto 26px;text-align:center;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.bsteps{counter-reset:b;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.bsteps li{counter-increment:b;padding:20px 18px 4px 0}
+.bsteps li+li{padding-left:18px;border-left:1px solid var(--line)}
+.bsteps b{display:block;margin-bottom:6px;font:500 .78rem Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.bsteps b::before{content:"0" counter(b) "  "}
+.bsteps span{font-size:.9375rem;line-height:1.5;color:var(--t2)}
+@media(max-width:700px){
+  .tcards{grid-template-columns:minmax(0,1fr);gap:10px;max-width:440px}
+  .tcard{aspect-ratio:16/11}.tcard img{object-position:50% 28%}
+  .tcard figcaption{padding:14px 16px}
+  .bsteps{grid-template-columns:minmax(0,1fr)}
+  .bsteps li,.bsteps li+li{padding:14px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .arch-fig{aspect-ratio:4/4.4}
+  .arch .lede:first-of-type{margin-bottom:.4em}
+}
 </style>
 </head>
 <body>
@@ -760,7 +787,7 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   <div class="bview">
     <a class="bslide on" href="#buy" data-ev="bar"><b>39% off MRP</b> this Christmas</a>
     <a class="bslide" href="#buy" data-ev="bar">Offer ends in <span class="num" data-cd>…</span></a>
-    <a class="bslide" href="#buy" data-ev="bar"><b>Free ebook</b> with your order</a>
+    <a class="bslide" href="#buy" data-ev="bar"><b>Free looksmaxxing ebook</b></a>
     <a class="bslide" href="#buy" data-ev="bar"><b>Free shipping</b> across India</a>
     <a class="bslide" href="#buy" data-ev="bar"><b>Cash on delivery</b> available</a>
     <a class="bslide" href="#buy" data-ev="bar">Free <b>42-day tracker</b> and Big Day plan</a>
@@ -780,7 +807,7 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   <div class="wrap">
     <div class="ha"><div class="hrate"><span class="stars" aria-hidden="true">★★★★★</span> 4.92 from 26 reviews on karnmen.com</div>
     <h1 id="h1">Look sharper in six weeks. Pay 39% less today.</h1>
-    <p class="h1sub">And the men's skincare playbook is yours, free.</p>
+    <p class="h1sub">And the looksmaxxing playbook is yours, free.</p>
     <p class="lede" id="sub" hidden></p></div>
     <div class="himg"><img src="img/hero.webp" alt="A well-groomed man in a dark shirt" width="1600" height="900"><span class="htag"><b>39%</b>OFF MRP</span></div>
     <div class="hb">
@@ -802,25 +829,26 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   <div class="big39"><span data-count="39">39</span>% off<small>MRP ₹1,647, you pay ₹999</small></div>
   
   <div class="free4">
-    <div><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg><b>Free ebook</b><span>The 60-Second Routine Playbook</span></div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg><b>Free ebook</b><span>Your looksmaxxing playbook: The 60-Second Routine</span></div>
     <div><svg viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><b>Free shipping</b><span>Anywhere in India, dispatched in 1 to 2 days</span></div>
     <div><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="1"/><path d="M8 2v4M16 2v4M4 9h16M8 13l2 2 4-4"/></svg><b>Free 42-day tracker</b><span>A printable mirror chart to tick off every morning and night</span></div>
     <div><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><b>Free Big Day plan</b><span>Seven days to look your sharpest for a wedding, interview or date</span></div>
   </div>
   <div class="ebwrap" id="ebook"><div class="ebook">
-    <div class="cover"><span class="tagfree">FREE</span><div class="bk"><div><small>KARN Men Playbook</small><strong>The 60-Second Routine</strong><em>The men's skincare guide for Indian skin and Indian weather</em></div><small style="color:#d9c9b8">KARN MEN</small></div></div>
+    <div class="cover"><span class="tagfree">FREE</span><div class="bk"><div><small>KARN Men Playbook</small><strong>The 60-Second Routine</strong><em>A looksmaxxing guide for Indian men: skin, habits and presence</em></div><small style="color:#d9c9b8">KARN MEN</small></div></div>
     <div>
       <div class="kick" style="margin-bottom:10px">Free with your Christmas offer</div>
       <h3 style="font-size:clamp(1.5rem,2.6vw,2rem)">The 60-Second Routine Playbook</h3>
       
-      <div class="ebfacts"><span><b>6</b> chapters</span><span><b>10</b> minute read</span><span>Written for <b>Indian skin</b> and weather</span><span><b>₹0</b> with this offer</span></div>
-      <div class="sample"><small>Free preview, chapter 1</small><h4>Know your skin in ten seconds</h4><p>Wash your face, wait an hour, then press a clean tissue on your forehead, nose and cheeks. Oil everywhere means oily skin. Oil only on the forehead and nose means combination skin. No oil and a tight feeling means dry skin.</p><p>Most Indian men are oily or combination, which is why the right cleanser matters more than anything else you</p><span class="lock">Register to read all six chapters</span></div>
+      <div class="ebfacts"><span><b>7</b> chapters</span><span>Skin, habits and <b>presence</b></span><span>Written for <b>Indian skin</b> and weather</span><span><b>₹0</b> with this offer</span></div>
+      <div class="sample"><small>Free preview, chapter 1</small><h4>Looksmaxxing starts with your skin</h4><p>Looksmaxxing is making the most of how you look, and for most men it starts with skin. Know yours first. Wash your face, wait an hour, then press a clean tissue on your forehead, nose and cheeks. Oil everywhere means oily skin. Oil only on the forehead and nose means combination skin. No oil and a tight feeling means dry skin.</p><p>Most Indian men are oily or combination, which is why the right cleanser matters more than anything else you</p><span class="lock">Register to read all seven chapters</span></div>
       <ol class="toc">
-        <li><span><b>Know your skin in ten seconds</b>The tissue test for oily, dry or combination skin</span></li>
+        <li><span><b>Looksmaxxing starts with your skin</b>The tissue test for oily, dry or combination skin</span></li>
         <li><span><b>The morning minute</b>Wash, dry and the two-finger sunscreen rule</span></li>
         <li><span><b>The night minute</b>What to take off and what to put on before sleep</span></li>
         <li><span><b>Five mistakes most men make</b>And the simple fix for each</span></li>
         <li><span><b>Gym, beard and bike</b>Sweat, helmets and the places men forget</span></li>
+        <li><span><b>Beyond skin: habits and presence</b>Sleep, grooming, posture and how you carry yourself</span></li>
         <li><span><b>Your six-week tracker</b>How to see your progress week by week</span></li>
       </ol>
       <button class="btn shine" type="button" data-reg>Unlock my free ebook and 10% off</button>
@@ -843,11 +871,11 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
 
 <section class="sec arch" id="man"><div class="wrap">
   <div class="arch-grid">
-    <figure class="arch-fig"><img src="img/model.webp" alt="A composed man in a dark robe, looking away from the camera" width="900" height="900" loading="lazy"><span class="atag t1">Unbothered</span><span class="atag t2">Magnetic</span><span class="atag t3">An edge</span></figure>
+    <figure class="arch-fig"><img src="img/presence-jacket.jpg" alt="A man in a dark denim jacket, one hand on his collar, looking down with a calm, serious expression" width="1000" height="1400" loading="lazy"></figure>
     <div class="arch-copy">
       <div class="kick">The man in the room</div>
       <h2>You know the type. He walks in and the room adjusts.</h2>
-      <p class="lede">He is not the loudest man there. He does not need to be. He has a stillness and a weight, and people feel it before he says a word.</p>
+      <p class="lede">Calm, magnetic, a little dangerous. People feel him before he says a word.</p>
       <p class="lede">Part of you has always wanted to be him.</p>
     </div>
   </div>
@@ -855,24 +883,14 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
 
 <section class="sec paper traits"><div class="wrap">
   <div class="kick">What he carries</div>
-  <h2>Five things that make a man hard to ignore.</h2>
-  <ol class="tr">
-    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">01</span><h3>Unbothered</h3><p>Praise does not inflate him. Pressure does not shrink him.</p></li>
-    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">02</span><h3>Magnetic</h3><p>Eyes find him first. He lets them, and he never looks back to check.</p></li>
-    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">03</span><h3>An edge</h3><p>A little dangerous, never careless. Warm with the people he chooses, hard to read for everyone else.</p></li>
-    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">04</span><h3>Self-owned</h3><p>He does not wait to be picked. He decides what he wants and walks toward it.</p></li>
-    <li class="trait"><span class="tl" aria-hidden="true"></span><span class="tn">05</span><h3>Well kept</h3><p>Clear skin, clean lines, a routine he never skips. The small details most men ignore are what he is known for.</p></li>
-  </ol>
-</div></section>
-
-<section class="sec beats"><div class="wrap">
-  <p class="beat">You remember him.</p>
-  <p class="beat">Not because he was loud, rich or lucky.</p>
-  <p class="beat">Because he looked like a man who had already decided who he was.</p>
-  <div class="beat-end">
-    <p class="lede">That decision starts at the mirror, with your face.</p>
-    <div class="mid"><a class="btn wide shine" href="#buy" data-ev="mid1">Start becoming him</a><p class="small dim">Free shipping across India. Cash on delivery available.</p></div>
+  <h2>Three things that make a man hard to ignore.</h2>
+  <div class="tcards">
+    <figure class="tcard"><img src="img/shadow-profile.jpg" alt="Profile of a man in a black t-shirt, lit from one side against a dark background" width="800" height="1000" loading="lazy"><figcaption><b>Unbothered</b>Praise does not inflate him. Pressure does not shrink him.</figcaption></figure>
+    <figure class="tcard"><img src="img/half-light.jpg" alt="A man with a beard, half of his face in shadow, one hand at his chin, looking straight at the camera" width="800" height="943" loading="lazy"><figcaption><b>An edge</b>A little dangerous, never careless. Hard to read for everyone but the few he chooses.</figcaption></figure>
+    <figure class="tcard"><img src="img/low-key-face.jpg" alt="Close portrait of a young man in a dark shirt, half of his face lit, against a black background" width="800" height="1200" loading="lazy"><figcaption><b>Magnetic</b>Eyes find him first. He lets them, and never looks back to check.</figcaption></figure>
   </div>
+  <p class="bridge">Looksmaxxing is the daily work behind that presence, and it starts with your face.</p>
+  <div class="mid"><a class="btn wide shine" href="#buy" data-ev="mid1">Start becoming him</a><p class="small dim">Free shipping across India. Cash on delivery available.</p></div>
 </div></section>
 
 <section class="sec become"><div class="wrap">
@@ -887,6 +905,14 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
       <tr><td>Your resolutions are gone by 10 January</td><td>You keep a promise of sixty seconds, twice a day</td></tr>
     </tbody>
   </table>
+  <div class="build">
+    <h3>How KARN builds him: looksmaxxing, sixty seconds at a time.</h3>
+    <ol class="bsteps">
+      <li><b>Skin</b><span>The 60-second routine, morning and night: facewash, serum, SPF 50.</span></li>
+      <li><b>Habits</b><span>Your free looksmaxxing playbook: skin, grooming, sleep and posture.</span></li>
+      <li><b>Proof</b><span>The 42-day tracker: one photo every Sunday, same light.</span></li>
+    </ol>
+  </div>
 </div></section>
 
 <section class="sec statement"><div class="wrap">
@@ -1067,8 +1093,8 @@ const GIFTS=[];                             // real extra gifts only, for exampl
 const DEMO_MODE=!/[?&]demo=0/.test(location.search);   // PROTOTYPE: sample data on. Developer: set to false once the real feeds below exist.
 const STOCK_LEFT=DEMO_MODE?23:null, STOCK_TOTAL=DEMO_MODE?300:null;    // DEVELOPER: feed these from live Shopify inventory. Demo numbers show while DEMO_MODE is true.
 const RECENT_ORDERS=DEMO_MODE?[{n:'Rahul',c:'Pune',at:new Date(Date.now()-20*6e4).toISOString()},{n:'Arjun',c:'Bengaluru',at:new Date(Date.now()-47*6e4).toISOString()},{n:'Imran',c:'Hyderabad',at:new Date(Date.now()-3*36e5).toISOString()}]:[];                     // DEVELOPER: feed from the Shopify orders API as {n:first name,c:city,at:ISO time}. Sample orders show while DEMO_MODE is true.
-const GAME_DELAY=30000;                     // card game pop-up 30 s after the visitor lands
-const REG_FIRST=20000,REG_REPEAT=180000;     // register pop-up 20 s after the game closes, then every 3 min, three times at most, then only on exit intent or 60% scroll
+const GAME_DELAY=5000;                      // card game pop-up 5 s after the visitor lands: the first pop-up
+const REG_AT=30000,REG_REPEAT=180000;        // register pop-up (10% off + free ebook) 30 s after the visitor lands, then every 3 min, three times at most, then only on exit intent or 60% scroll
 const P={
   fw:{n:'Alpha Clear Anti-Acne Facewash',sh:'Alpha Clear',s:'100 ml, cleanse',p:499,v:'45800770666687',img:'img/fw.webp',step:'Step 1, cleanse'},
   se:{n:'Derma Bright Serum',sh:'Derma Bright',s:'30 ml, treat',p:549,v:'45800770699455',img:'img/se.webp',step:'Step 2, treat'},
@@ -1212,7 +1238,7 @@ new IntersectionObserver(es=>{buyIn=es[es.length-1].isIntersecting;syncBar()},{r
 /* ---------- modal helpers ---------- */
 let lastFocus=null;
 const openM=s=>{lastFocus=document.activeElement;s.classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>{const f=s.querySelector('.card:not(:disabled),input,.btn');f&&f.focus()},60)};
-const closeM=s=>{if(!s.classList.contains('on'))return;s.classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus&&lastFocus.focus();if(s.id==='gameS'){ses.set('gameClosed');scheduleReg(REG_FIRST)}if(s.id==='regS'&&!st.reg)scheduleReg(REG_REPEAT)};
+const closeM=s=>{if(!s.classList.contains('on'))return;s.classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus&&lastFocus.focus();if(s.id==='gameS'){ses.set('gameClosed');scheduleReg(Math.max(3000,REG_AT-performance.now()))}if(s.id==='regS'&&!st.reg)scheduleReg(REG_REPEAT)};
 $$('.scrim').forEach(s=>s.addEventListener('click',e=>{if(e.target===s||e.target.closest('[data-close]'))closeM(s)}));
 addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.scrim.on').forEach(closeM);closeCart()}});
 const FLAKE='<svg viewBox="0 0 100 100" fill="none" stroke="#c9a45c" stroke-width="3" stroke-linecap="round">'+[0,60,120,180,240,300].map(a=>`<g transform="rotate(${a} 50 50)"><path d="M50 50V10M50 24l-9-9M50 24l9-9M50 36l-7-7M50 36l7-7"/></g>`).join('')+'<circle cx="50" cy="50" r="6" fill="#c9a45c" stroke="none"/></svg>';
@@ -1272,12 +1298,13 @@ function regForm(){
   };
 }
 const PLAYBOOK=`<details class="pb" open><summary>Read your free ebook: The 60-Second Routine Playbook</summary>
-<h4>1. Know your skin in ten seconds</h4><p>Wash your face, wait an hour, then press a clean tissue on your forehead, nose and cheeks. Oil everywhere means oily skin. Oil only on the forehead and nose means combination skin. No oil and a tight feeling means dry skin. Most Indian men are oily or combination.</p>
+<h4>1. Looksmaxxing starts with your skin</h4><p>Wash your face, wait an hour, then press a clean tissue on your forehead, nose and cheeks. Oil everywhere means oily skin. Oil only on the forehead and nose means combination skin. No oil and a tight feeling means dry skin. Most Indian men are oily or combination.</p>
 <h4>2. The morning minute</h4><p>Wash with a salicylic acid facewash for about 20 seconds and pat dry. Then squeeze sunscreen along two fingers and spread it over your face, ears and the back of your neck. If you are outdoors for long, apply again after three to four hours.</p>
 <h4>3. The night minute</h4><p>Wash again to take off the day's oil, sweat, pollution and sunscreen. Then press 3 to 4 drops of serum into your skin and let it absorb before you sleep.</p>
 <h4>4. Five mistakes most men make</h4><p>Using bathing soap on the face. Scrubbing hard. Skipping sunscreen on cloudy days or short rides. Switching products every week. Not washing after the gym or a sweaty ride.</p>
 <h4>5. Gym, beard and bike</h4><p>Wash within an hour of a workout. Under a beard, work the facewash into the skin, not just the hair. On a bike, the forehead line under the helmet and the back of the neck take the most sun, so cover them with sunscreen.</p>
-<h4>6. Your six-week tracker</h4><p>Take one photo every Sunday in the same light. Around weeks 1 to 2, look for less oil. Around weeks 4 to 6, look for lighter marks. Results vary from man to man, so compare yourself only with last week's photo.</p></details>`;
+<h4>6. Beyond skin: habits and presence</h4><p>Skin is the part of looksmaxxing that shows fastest. The rest is habits you repeat. Sleep and wake at the same time. Drink water through the day. Train a few days a week. Keep your hair and beard on a trim schedule. Wear clothes that fit. Stand tall, slow down when you speak and hold eye contact. None of it is dramatic. Together it is what people mean by a man who looks put together. Pick one habit this week and tick it off on your tracker.</p>
+<h4>7. Your six-week tracker</h4><p>Take one photo every Sunday in the same light. Around weeks 1 to 2, look for less oil. Around weeks 4 to 6, look for lighter marks. Results vary from man to man, so compare yourself only with last week's photo.</p></details>`;
 function regDone(){
   rM.innerHTML=`${CLOSE}<div class="mpad"><div class="kick">Registered, ${esc(st.name)}</div><h2 id="regT">Your extra 10% off, free ebook and two bonus guides are unlocked.</h2><p class="lede">The Routine is now <b>${pc(FULL-price())} off MRP</b> (${inr(price())}), or <b>${pc(FULL-price()+OFF.prepaid)} off</b> (${inr(price()-OFF.prepaid)}) when you pay online. Code ${code()} is added to your checkout automatically.</p>
   <button class="btn" type="button" data-add="routine" data-close style="width:100%;margin-top:22px">Add The Routine to my bag</button>${st.won?'':`<button class="skip" type="button" data-game data-close>Play the card game for ${pc(OFF.game)} more</button>`}<div class="bonus"><a href="tracker.html" target="_blank" rel="noopener"><b>Open your 42-day tracker</b><span>Printable, for your mirror</span></a><a href="bigday.html" target="_blank" rel="noopener"><b>Open your Big Day plan</b><span>Seven days to look your sharpest</span></a></div>${PLAYBOOK}</div>`;
@@ -1292,7 +1319,7 @@ function sendLead(lead){
 function showReg(why){regForm();openM(rS);track('PopupShown',{popup:'register',trigger:why})}
 let regT=0,regN=0;
 function scheduleReg(ms){clearTimeout(regT);if(st.reg)return;regT=setTimeout(()=>{if(st.reg)return;if($('.scrim.on')||drawer.classList.contains('on'))return scheduleReg(5000);if(++regN>3)return;showReg('timer')},ms)}
-if(st.won&&!st.reg)scheduleReg(REG_FIRST);
+if(!st.reg)scheduleReg(REG_AT);
 
 /* one last register offer per session: exit intent on desktop, 60% scroll on any device */
 {let fired=!!ses.get('exit');const fire=why=>{if(fired||st.reg||$('.scrim.on')||drawer.classList.contains('on'))return;fired=true;ses.set('exit');showReg(why)};
@@ -1371,7 +1398,7 @@ splitH1();
 /* reveal on scroll */
 /* with GSAP loaded, the GSAP layer below owns scroll reveals; this CSS and IntersectionObserver layer is the fallback */
 if(!RM&&!(window.gsap&&window.ScrollTrigger)&&'IntersectionObserver' in window){
-  const sel='.sec h2,.sec .lede,.routine>div,.vs,.quote,.line3>div,.bas>div,.vgrid,.labt,.ledger,.incl>div,.cost>div,.faqs,.sprig,.ps,.yr2,.cd4,.trait,.arch-fig';
+  const sel='.sec h2,.sec .lede,.routine>div,.vs,.quote,.line3>div,.bas>div,.vgrid,.labt,.ledger,.incl>div,.cost>div,.faqs,.sprig,.ps,.yr2,.cd4,.tcard,.build h3,.bsteps li,.arch-fig';
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);
     /* once revealed, give the element back its own hover transitions and drop the stagger delay */
     if(!t.matches('.yr2')){const done=ev=>{if(ev.target!==t)return;t.removeEventListener('transitionend',done);t.classList.remove('rv','in');t.style.transitionDelay=''};t.addEventListener('transitionend',done)}}}),{rootMargin:'0px 0px -8% 0px'});
@@ -1442,7 +1469,7 @@ mm.add('(prefers-reduced-motion: no-preference)',()=>{
   const cnt=$('[data-count]');
   try{
     /* 1. generic reveals, batched so items that enter together stagger together */
-    const sel='.sec h2,.sec .kick,.sec .lede,.sprig,.routine>div,.ampm>div,.free4>div,.big39,.ebook,.vs thead,.vs tbody tr,.line3>div,.bas>div,.vgrid,.labt,.bq2 figure,.cost>div,.faqs,.ps,.prog,.claimcard,.cd4';
+    const sel='.sec h2,.sec .kick,.sec .lede,.sprig,.routine>div,.ampm>div,.free4>div,.big39,.ebook,.vs thead,.vs tbody tr,.line3>div,.bas>div,.vgrid,.labt,.bq2 figure,.cost>div,.faqs,.ps,.prog,.claimcard,.cd4,.tcard,.bridge,.build h3,.bsteps li';
     const reveal=$$(sel).filter(el=>!el.closest('.hero,.scrim,.drawer'));
     gsap.set(reveal,{autoAlpha:0,y:34});hidden.push(...reveal);
     ScrollTrigger.batch(reveal,{start:'top 90%',once:true,
@@ -1451,15 +1478,14 @@ mm.add('(prefers-reduced-motion: no-preference)',()=>{
     /* 2. the man in the room: portrait unmasks, tags float, image drifts */
     const fig=$('.arch-fig');
     if(fig){
-      const img=$('img',fig),tags=$$('.atag',fig);
+      const img=$('img',fig);
       gsap.set(fig,{autoAlpha:0,y:46,clipPath:'inset(12% 12% 12% 12%)'});hidden.push(fig);
       gsap.to(fig,{autoAlpha:1,y:0,clipPath:'inset(0% 0% 0% 0%)',duration:1.5,scrollTrigger:{trigger:fig,start:'top 88%',once:true},clearProps:'clipPath,transform,opacity,visibility'});
-      gsap.set(tags,{autoAlpha:0});hidden.push(...tags);
-      gsap.to(tags,{autoAlpha:1,duration:.9,stagger:.22,delay:.7,scrollTrigger:{trigger:fig,start:'top 78%',once:true}});
+
       gsap.fromTo(img,{scale:1.14,yPercent:-5},{scale:1.14,yPercent:5,ease:'none',scrollTrigger:{trigger:fig,start:'top bottom',end:'bottom top',scrub:true}});
-      tags.forEach((t,i)=>gsap.to(t,{yPercent:i%2?-32:32,duration:2.6+i*.5,ease:'sine.inOut',repeat:-1,yoyo:true,scrollTrigger:{trigger:fig,toggleActions:'play pause resume pause'}}));
     }
 
+    $$('.tcard').forEach(c=>gsap.fromTo($('img',c),{scale:1.14},{scale:1,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'bottom 35%',scrub:true}}));
     /* 3. the five traits: hairline draws, then number, name and line rise */
     $$('.trait').forEach(t=>{
       const ln=$('.tl',t),parts=[$('.tn',t),$('h3',t),$('p',t)];

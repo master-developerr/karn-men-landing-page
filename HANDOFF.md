@@ -102,3 +102,11 @@ Refinement, not a redesign. Fonts (Libre Baskerville and Outfit), the near-black
 - "Your order" card now shows: the three products with their prices (₹499, ₹549, ₹599), the bundle price ₹1,299 (21% off MRP ₹1,647), a large "Free shipping across India" banner, three large free-gift tiles (ebook, 42-day tracker, Big Day plan), then "Unlock more savings" (card game, register, pay online, your price), the add-to-bag button, and cash on delivery and free replacement at the bottom.
 - Card game and register rows lost their dashed outline; they are soft tinted rows with a small button.
 - On screens up to 600 px wide: smaller section padding, the ebook chapter preview and the small captions under the four free items are hidden, only two buyer quotes show, and the portrait is square.
+
+## 13. Popup order, persona photos, looksmaxxing (19 Dec 2026)
+
+- **Pop-up order.** Card game opens 5 s after load (`GAME_DELAY`). The register pop-up (10% off + free ebook, name and email) opens at 30 s after load (`REG_AT`), or 3 s after the game closes if that is later. It then repeats every 3 min, three times at most. Verified in the browser: game at 5.4 s, register at 30.0 s.
+- **Photos (need owner sign-off).** Four free-to-use Pexels stock portraits (Pexels licence, no attribution required): `img/presence-jacket.jpg` (Pexels 6901852), `img/shadow-profile.jpg` (5335129), `img/half-light.jpg` (7587142), `img/low-key-face.jpg` (7189839). They are stock photos of models, not KARN customers, so do not caption them as customers. Swap for a KARN shoot when one exists.
+- **Persona block is shorter.** Two sections now: "The man in the room" (one photo plus two lines) and "What he carries" (three photo cards: Unbothered, An edge, Magnetic), one bridge line, one CTA. The old five traits and three big beats are gone.
+- **Who you become** gained a "How KARN builds him: looksmaxxing" row (Skin, Habits, Proof).
+- **Ebook is now a looksmaxxing playbook**: 7 chapters (new chapter 6, "Beyond skin: habits and presence"). The sleep, hydration, training, grooming and posture advice in it is general lifestyle guidance. Have the owner approve it, and add a "not medical advice" line if they want one.
