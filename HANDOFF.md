@@ -172,6 +172,6 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 
 ## 21. Card and portrait photo swap (19 Dec 2026, latest)
 - **Magnetic portrait replaced** with a sharper free photo (Pexels 17043220, Ben Khatry), graded with the same chain and brightness as Unbothered and An edge. `low-key-face.jpg` is no longer used by the page (kept in `img/`).
-- **Free extras cards:** the ebook card uses the ebook cover photo (`the-man.jpg`, graded copy `img/ex-ebook.jpg`) with a gold frame like the book cover; the tracker card is now **"Daily routine checklist"** with a checklist photo (Pexels 33266833, `img/ex-checklist.jpg`); the Big Day plan card uses a man adjusting his tie at a mirror (Pexels 9210390, `img/ex-tie.jpg`). Text sits at the bottom of each card on a dark fade so the photo shows. The earlier mirror and cufflink photos were removed.
+- **Free extras cards:** the ebook card shows a small 3D mockup of the ebook itself (same `.cover` markup as the ebook section, on a wine-tinted dark background; no photo file); the tracker card is now **"Daily routine checklist"** with a checklist photo (Pexels 33266833, `img/ex-checklist.jpg`); the Big Day plan card uses a man adjusting his tie at a mirror (Pexels 9210390, `img/ex-tie.jpg`). Text sits at the bottom of each card on a dark fade so the photo shows. The earlier mirror and cufflink photos were removed.
 - Pexels licence: free to use, no attribution needed. Stock models, not customers; owner to sign off.
 
