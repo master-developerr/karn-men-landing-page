@@ -121,3 +121,8 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **Ebook cover** redesigned (portrait, gold "Looksmaxxing guide" tag, title, tagline). Chapter 6 is now "How to be noticed" and is also the free preview. Check the wording with the owner before launch: it covers grooming, posture, eye contact and starting a conversation.
 - **Claim section:** headline "Start becoming him." plus a value stack (MRP 1,647, you pay 999, you save 648, what is included).
 - **Images:** removed `loading="lazy"` everywhere (it left the order-card thumbnails blank in some browsers when GSAP hid the card). Replaced with `decoding="async"`.
+
+## 15. Centred layout pass
+- The three-tile product bundle on the hero is back (the single combined image was dropped at the owner's request).
+- Text is centred in the hero, ebook, "man in the room", routine, build row and claim sections. "Man in the room" is now a single centred column with the portrait below the copy. The rules live in one block at the end of the stylesheet, commented "centred layout pass".
+- Left on purpose: the savings bar row, FAQ answers, the ebook sample preview, the wins checklist and the Today / Six weeks table, because they read as lists or UI.
