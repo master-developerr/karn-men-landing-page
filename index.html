@@ -780,16 +780,13 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
 }
 
 /* ===== story flow v2: hero bundle, tinted portraits, three-across routine, new cover, value stack ===== */
-.hbundle{position:absolute;z-index:2;left:4%;right:4%;bottom:5%;display:flex;justify-content:center;align-items:flex-end;pointer-events:none;animation:hbIn 1s .5s cubic-bezier(.22,1,.36,1) both}
-.hbundle img{width:33%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid rgba(201,164,92,.6);background:#0d0b0b;box-shadow:0 24px 40px -14px rgba(0,0,0,.9)}
-.hbundle img:nth-child(1){transform:rotate(-4deg) translateX(10%)}
-.hbundle img:nth-child(2){position:relative;z-index:1;width:38%;margin:0 -2%;transform:translateY(-7%);box-shadow:0 30px 50px -14px rgba(0,0,0,.95),0 0 0 3px rgba(10,9,9,.55)}
-.hbundle img:nth-child(3){transform:rotate(4deg) translateX(-10%)}
+.hbundle{position:absolute;z-index:2;left:4%;bottom:5%;width:53%;pointer-events:none;animation:hbIn 1s .5s cubic-bezier(.22,1,.36,1) both}
+.hbundle img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid rgba(201,164,92,.6);background:#0d0b0b;transform:rotate(-2.5deg);box-shadow:0 30px 50px -16px rgba(0,0,0,.95),0 0 0 4px rgba(10,9,9,.5)}
 @keyframes hbIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 .himg::after{background:linear-gradient(180deg,transparent 40%,rgba(10,9,9,.82))}
 @media(max-width:959px){.himg{aspect-ratio:1/1}.himg img.hero-ph,.himg>img{object-position:70% 16%}}
 @media(prefers-reduced-motion:reduce){.hbundle{animation:none}}
-@media(min-width:960px){.himg{aspect-ratio:1/1.02;max-height:calc(100vh - 150px)}.hbundle{bottom:6%}}
+@media(min-width:960px){.himg{aspect-ratio:1/1.02;max-height:calc(100vh - 150px)}.hbundle{bottom:6%;width:45%}}
 .arch-fig img,.tcard img{filter:grayscale(1) contrast(1.06) brightness(.97)}
 .arch-fig::before,.tcard::before{content:"";position:absolute;inset:0;background:#993e51;mix-blend-mode:color;opacity:.5;pointer-events:none}
 .arch-fig img{object-position:46% 4%}
@@ -856,7 +853,7 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
     <p class="h1sub">Look sharper in six weeks, and the looksmaxxing playbook is yours, free.</p>
     <p class="lede" id="sub" hidden></p></div>
     <div class="himg"><img src="img/hero.webp" alt="A well-groomed man in a dark shirt" width="1600" height="900"><span class="htag"><b>39%</b>OFF MRP</span>
-      <div class="hbundle" role="img" aria-label="The Routine bundle: Alpha Clear facewash, Derma Bright serum and SunDefy sunscreen"><img src="img/b-fw.webp" alt="" width="520" height="520"><img src="img/b-se.webp" alt="" width="520" height="520"><img src="img/b-ss.webp" alt="" width="520" height="520"></div></div>
+      <div class="hbundle"><img src="img/bundle.webp" alt="The Routine: Alpha Clear facewash, SunDefy sunscreen and Derma Bright serum" width="760" height="859"></div></div>
     <div class="hb">
     
     <div class="xmas"><div class="xt">Christmas offer</div><div class="xp"><s>₹1,647</s><b>₹999</b></div><div class="xcd"><span>Offer ends in</span><div class="cd4" aria-label="Time left on the Christmas offer"><div><b data-d>00</b><span>Days</span></div><div><b data-h>00</b><span>Hrs</span></div><div><b data-m>00</b><span>Min</span></div><div><b data-s>00</b><span>Sec</span></div></div></div><a class="xl" href="#offer">See how to unlock it</a></div>
