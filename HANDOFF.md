@@ -17,7 +17,7 @@ Front-end-only landing page for Meta ads to karnmen.com (men's skincare, India).
 - Savings stack, each as a share of MRP: bundle 21% (Rs 348), card game 5% (Rs 84), register 10% (Rs 167), pay online 3% (Rs 49 taken off at Razorpay).
 - Shopify discount codes (fixed amounts, minimum order Rs 1,299): KARNXMAS5 = Rs 84, KARNXMAS10 = Rs 167, KARNXMAS15 = Rs 251. Razorpay prepaid discount Rs 49.
 - Order bump: spare SunDefy for Rs 599. COD: pay Rs 99 online to confirm, rest at the door.
-- Freebies must cost nothing (digital only): ebook "The 60-Second Routine Playbook" (6 chapters, chapter 1 previewed), 42-day tracker, Big Day plan. No towel. Do not advertise a handwritten note.
+- Freebies must cost nothing (digital only): ebook "The Looksmaxxing Blueprint" (6 chapters, chapter 1 previewed), 42-day tracker, Big Day plan. No towel. Do not advertise a handwritten note.
 - Prices never end in 3; prefer 7/9 or round numbers.
 - Purchase happens from the landing page: the bag hands off to karnmen.com checkout with a cart link plus the discount code. Not via the product page.
 - Countdown is to a real deadline: 5 Jan 2027 23:59 IST (constant END in the script settings).
@@ -159,4 +159,9 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **Form hardening:** register name and email have length limits, mobile keyboard hints, inline errors with `aria-invalid` and focus on the first bad field; email is lower-cased before it is sent.
 - **Ebook unlock moment:** after registering, the ebook cover shows UNLOCKED with a small burst (also shown on later visits without the burst).
 - **Left on purpose:** section kickers above headings (owner asked to keep them), so the design hook still reports "kicker-above-heading".
+
+## 19. First-screen fit and free-extras cards (19 Dec 2026, later)
+- **Ebook renamed** from "The 60-Second Routine Playbook" to **"The Looksmaxxing Blueprint"** everywhere (cover, popups, order card, consent line, playbook reader). The skin chapter line "The 60-second routine, morning and night" describes the routine itself and was left. Owner to confirm the new title.
+- **Arrival screen:** headline, offer card, button, the three trust ticks and the gold ticker band show without scrolling. Phones scale by screen height (`svh`): under 780 px tall the sub line is dropped, under 620 px the product row is dropped. Desktop under 690 px tall drops the sub line; under 570 px also the rating chip. Checked at 390x700, 390x660, 360x600, 430x932, 1280x560, 1366x600, 1440x900.
+- **Free extras (#deal)** is now three centred square cards (type only: Ebook, 42 days, 7 days), no pictures or miniatures. The ebook block below keeps its cover.
 
