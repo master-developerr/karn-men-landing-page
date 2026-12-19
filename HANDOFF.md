@@ -165,3 +165,8 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **Arrival screen:** headline, offer card, button, the three trust ticks and the gold ticker band show without scrolling. Phones scale by screen height (`svh`): under 780 px tall the sub line is dropped, under 620 px the product row is dropped. Desktop under 690 px tall drops the sub line; under 570 px also the rating chip. Checked at 390x700, 390x660, 360x600, 430x932, 1280x560, 1366x600, 1440x900.
 - **Free extras (#deal)** is now three centred square cards (type only: Ebook, 42 days, 7 days), no pictures or miniatures. The ebook block below keeps its cover.
 
+## 20. Card photos and one colour grade (19 Dec 2026, later)
+- **Free extras cards now have photo backgrounds** under a dark gradient: `img/ex-ebook.jpg` (the ebook cover photo, from `the-man.jpg`), `img/ex-mirror.jpg` (man shaving at a mirror, Pexels 19535224, Markofit Production) and `img/ex-bigday.jpg` (groom fixing his cuffs, Pexels 11213033). Pexels licence: free to use, no attribution required. They are stock models, not KARN customers, so do not caption them as customers. Owner to sign off.
+- **One grade for every photo:** all six images (the three "What he carries" portraits and the three card photos) were rebuilt from their originals with the same chain: grayscale, brightness matched to a common target, same black lift, vignette, film grain, warm sepia tone. The portraits now share one look; before, Magnetic was graded differently.
+- **Known limit:** the Magnetic source photo (`low-key-face.jpg`) is low resolution and blocky, so jagged hair edges remain at card size. A better source photo is the only real fix.
+
