@@ -778,6 +778,52 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   .arch-fig{aspect-ratio:4/4.4}
   .arch .lede:first-of-type{margin-bottom:.4em}
 }
+
+/* ===== story flow v2: hero bundle, tinted portraits, three-across routine, new cover, value stack ===== */
+.hbundle{position:absolute;z-index:2;left:4%;right:4%;bottom:5%;display:flex;justify-content:center;align-items:flex-end;pointer-events:none;animation:hbIn 1s .5s cubic-bezier(.22,1,.36,1) both}
+.hbundle img{width:33%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid rgba(201,164,92,.6);background:#0d0b0b;box-shadow:0 24px 40px -14px rgba(0,0,0,.9)}
+.hbundle img:nth-child(1){transform:rotate(-4deg) translateX(10%)}
+.hbundle img:nth-child(2){position:relative;z-index:1;width:38%;margin:0 -2%;transform:translateY(-7%);box-shadow:0 30px 50px -14px rgba(0,0,0,.95),0 0 0 3px rgba(10,9,9,.55)}
+.hbundle img:nth-child(3){transform:rotate(4deg) translateX(-10%)}
+@keyframes hbIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.himg::after{background:linear-gradient(180deg,transparent 40%,rgba(10,9,9,.82))}
+@media(max-width:959px){.himg{aspect-ratio:1/1}.himg img.hero-ph,.himg>img{object-position:70% 16%}}
+@media(prefers-reduced-motion:reduce){.hbundle{animation:none}}
+@media(min-width:960px){.himg{aspect-ratio:1/1.02;max-height:calc(100vh - 150px)}.hbundle{bottom:6%}}
+.arch-fig img,.tcard img{filter:grayscale(1) contrast(1.06) brightness(.97)}
+.arch-fig::before,.tcard::before{content:"";position:absolute;inset:0;background:#993e51;mix-blend-mode:color;opacity:.5;pointer-events:none}
+.arch-fig img{object-position:46% 4%}
+.cover .bk{background:linear-gradient(180deg,rgba(70,20,32,.35) 0%,rgba(10,9,9,.45) 42%,rgba(10,9,9,.97) 100%),url(img/the-man.jpg) 50% 8%/cover #1a0b10;justify-content:space-between}
+.cover .cvk{align-self:flex-start;padding:5px 9px;border:1px solid rgba(201,164,92,.7);border-radius:2px;background:rgba(10,9,9,.55);color:var(--gold)}
+.cover .cvb strong{font-size:1.5rem;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.cover .cvb em{color:#eadcc9}
+.cover .cvn{display:block;margin-top:14px;color:#d9c9b8;font-size:.58rem}
+.ebsub{margin:10px 0 0;font-size:1rem;line-height:1.5;color:var(--pt2,#5b524a)}
+.worth{margin:26px 0 4px}
+.wp{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+.wp s{font-size:1.15rem;color:var(--t2);text-decoration-color:rgba(233,228,221,.5)}
+.wp b{font:400 clamp(2.9rem,6vw,4rem)/1 "Libre Baskerville",Georgia,serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.wp span{flex-basis:100%;font-size:.9rem;color:var(--t)}
+.wins{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:9px 28px;font-size:.9375rem;color:var(--t)}
+.wins li{display:flex;align-items:center;gap:10px}
+.wins li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+@media(max-width:820px){
+  .routine{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:none;margin-top:40px}
+  .routine>div{padding:8px 8px 16px}
+  .routine img{aspect-ratio:1}
+  .routine .n{padding:12px 0 8px;margin-bottom:10px;font-size:.66rem;letter-spacing:.1em}
+  .routine h3{font-size:1rem;line-height:1.25}
+}
+@media(max-width:600px){
+  .routine{gap:7px}
+  .routine>div{padding:6px 6px 14px;border-radius:12px}
+  .routine img{border-radius:8px}
+  .routine .n{padding:10px 0 6px;margin-bottom:8px;font-size:.56rem;letter-spacing:.06em}
+  .routine .n span:last-child,.routine p{display:none}
+  .routine h3{font-size:.78rem;margin:0}
+  .wins{grid-template-columns:minmax(0,1fr);gap:7px}
+  .wp b{font-size:3rem}
+}
 </style>
 </head>
 <body>
@@ -806,10 +852,11 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   <svg class="garland" viewBox="0 0 1400 150" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
   <div class="wrap">
     <div class="ha"><div class="hrate"><span class="stars" aria-hidden="true">★★★★★</span> 4.92 from 26 reviews on karnmen.com</div>
-    <h1 id="h1">Look sharper in six weeks. Pay 39% less today.</h1>
-    <p class="h1sub">And the looksmaxxing playbook is yours, free.</p>
+    <h1 id="h1">Become the man she notices first. Pay 39% less today.</h1>
+    <p class="h1sub">Look sharper in six weeks, and the looksmaxxing playbook is yours, free.</p>
     <p class="lede" id="sub" hidden></p></div>
-    <div class="himg"><img src="img/hero.webp" alt="A well-groomed man in a dark shirt" width="1600" height="900"><span class="htag"><b>39%</b>OFF MRP</span></div>
+    <div class="himg"><img src="img/hero.webp" alt="A well-groomed man in a dark shirt" width="1600" height="900"><span class="htag"><b>39%</b>OFF MRP</span>
+      <div class="hbundle" role="img" aria-label="The Routine bundle: Alpha Clear facewash, Derma Bright serum and SunDefy sunscreen"><img src="img/b-fw.webp" alt="" width="520" height="520"><img src="img/b-se.webp" alt="" width="520" height="520"><img src="img/b-ss.webp" alt="" width="520" height="520"></div></div>
     <div class="hb">
     
     <div class="xmas"><div class="xt">Christmas offer</div><div class="xp"><s>₹1,647</s><b>₹999</b></div><div class="xcd"><span>Offer ends in</span><div class="cd4" aria-label="Time left on the Christmas offer"><div><b data-d>00</b><span>Days</span></div><div><b data-h>00</b><span>Hrs</span></div><div><b data-m>00</b><span>Min</span></div><div><b data-s>00</b><span>Sec</span></div></div></div><a class="xl" href="#offer">See how to unlock it</a></div>
@@ -835,20 +882,21 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
     <div><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><b>Free Big Day plan</b><span>Seven days to look your sharpest for a wedding, interview or date</span></div>
   </div>
   <div class="ebwrap" id="ebook"><div class="ebook">
-    <div class="cover"><span class="tagfree">FREE</span><div class="bk"><div><small>KARN Men Playbook</small><strong>The 60-Second Routine</strong><em>A looksmaxxing guide for Indian men: skin, habits and presence</em></div><small style="color:#d9c9b8">KARN MEN</small></div></div>
+    <div class="cover"><span class="tagfree">FREE</span><div class="bk"><small class="cvk">Looksmaxxing guide</small><div class="cvb"><strong>The 60-Second Routine Playbook</strong><em>Look sharper. Carry yourself. Get noticed.</em><small class="cvn">KARN MEN &middot; 7 chapters</small></div></div></div>
     <div>
       <div class="kick" style="margin-bottom:10px">Free with your Christmas offer</div>
       <h3 style="font-size:clamp(1.5rem,2.6vw,2rem)">The 60-Second Routine Playbook</h3>
+      <p class="ebsub">The looksmaxxing guide for Indian men: look sharper, carry yourself and get noticed.</p>
       
-      <div class="ebfacts"><span><b>7</b> chapters</span><span>Skin, habits and <b>presence</b></span><span>Written for <b>Indian skin</b> and weather</span><span><b>₹0</b> with this offer</span></div>
-      <div class="sample"><small>Free preview, chapter 1</small><h4>Looksmaxxing starts with your skin</h4><p>Looksmaxxing is making the most of how you look, and for most men it starts with skin. Know yours first. Wash your face, wait an hour, then press a clean tissue on your forehead, nose and cheeks. Oil everywhere means oily skin. Oil only on the forehead and nose means combination skin. No oil and a tight feeling means dry skin.</p><p>Most Indian men are oily or combination, which is why the right cleanser matters more than anything else you</p><span class="lock">Register to read all seven chapters</span></div>
+      <div class="ebfacts"><span><b>7</b> chapters</span><span>Skin, grooming and <b>first impressions</b></span><span>Written for <b>Indian skin</b> and weather</span><span><b>₹0</b> with this offer</span></div>
+      <div class="sample"><small>Free preview, chapter 6</small><h4>How to be noticed</h4><p>People read you in the first few seconds, and most of it is what they can see. Clear skin, a haircut that suits your face, a trimmed beard, clothes that fit and a calm way of standing. None of it is about pretending to be someone else. It is about removing the small things that make you look like you are in a hurry.</p><p>Then comes the part you can practise. Slow down when you speak. Hold eye contact a beat longer than feels natural. Ask one real question about the other person and listen to the answer. Most men skip this, which is exactly why it works, and why the</p><span class="lock">Register to read all seven chapters</span></div>
       <ol class="toc">
         <li><span><b>Looksmaxxing starts with your skin</b>The tissue test for oily, dry or combination skin</span></li>
         <li><span><b>The morning minute</b>Wash, dry and the two-finger sunscreen rule</span></li>
         <li><span><b>The night minute</b>What to take off and what to put on before sleep</span></li>
         <li><span><b>Five mistakes most men make</b>And the simple fix for each</span></li>
         <li><span><b>Gym, beard and bike</b>Sweat, helmets and the places men forget</span></li>
-        <li><span><b>Beyond skin: habits and presence</b>Sleep, grooming, posture and how you carry yourself</span></li>
+        <li><span><b>How to be noticed</b>Grooming, posture, eye contact and starting a conversation</span></li>
         <li><span><b>Your six-week tracker</b>How to see your progress week by week</span></li>
       </ol>
       <button class="btn shine" type="button" data-reg>Unlock my free ebook and 10% off</button>
@@ -856,22 +904,9 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   </div></div>
 </div></section>
 
-<section class="sec" id="how"><div class="wrap">
-  <svg class="sprig" viewBox="0 0 150 56" aria-hidden="true"></svg>
-  <div class="kick">The routine from the ad</div>
-  <h2>Three formulas built to run together, sixty seconds, twice a day.</h2>
-  
-  <div class="routine">
-    <div><img src="img/fw2.webp" alt="Alpha Clear facewash" width="900" height="900" loading="lazy"><div class="n"><span>Step 1, cleanse</span><span>AM and PM</span></div><h3>Alpha Clear Facewash</h3><p>Salicylic Acid 2% clears oil and breakouts without drying.</p></div>
-    <div><img src="img/se2.webp" alt="Derma Bright serum" width="900" height="900" loading="lazy"><div class="n"><span>Step 2, treat</span><span>PM</span></div><h3>Derma Bright Serum</h3><p>Fades dark spots and uneven tone overnight.</p></div>
-    <div><img src="img/ss.webp" alt="SunDefy sunscreen" width="900" height="900" loading="lazy"><div class="n"><span>Step 3, protect</span><span>AM</span></div><h3>SunDefy SPF 50 PA+++</h3><p>Matte SPF 50 with no white cast.</p></div>
-  </div>
-  <div class="ampm"><div><b>Morning</b>Facewash, then sunscreen</div><div><b>Night</b>Facewash, then serum</div></div>
-</div></section>
-
 <section class="sec arch" id="man"><div class="wrap">
   <div class="arch-grid">
-    <figure class="arch-fig"><img src="img/presence-jacket.jpg" alt="A man in a dark denim jacket, one hand on his collar, looking down with a calm, serious expression" width="1000" height="1400" loading="lazy"></figure>
+    <figure class="arch-fig"><img src="img/the-man.jpg" alt="Black and white portrait of a man with tousled hair, half of his face in shadow, in an open shirt" width="1000" height="1493"></figure>
     <div class="arch-copy">
       <div class="kick">The man in the room</div>
       <h2>You know the type. He walks in and the room adjusts.</h2>
@@ -885,11 +920,25 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   <div class="kick">What he carries</div>
   <h2>Three things that make a man hard to ignore.</h2>
   <div class="tcards">
-    <figure class="tcard"><img src="img/shadow-profile.jpg" alt="Profile of a man in a black t-shirt, lit from one side against a dark background" width="800" height="1000" loading="lazy"><figcaption><b>Unbothered</b>Praise does not inflate him. Pressure does not shrink him.</figcaption></figure>
-    <figure class="tcard"><img src="img/half-light.jpg" alt="A man with a beard, half of his face in shadow, one hand at his chin, looking straight at the camera" width="800" height="943" loading="lazy"><figcaption><b>An edge</b>A little dangerous, never careless. Hard to read for everyone but the few he chooses.</figcaption></figure>
-    <figure class="tcard"><img src="img/low-key-face.jpg" alt="Close portrait of a young man in a dark shirt, half of his face lit, against a black background" width="800" height="1200" loading="lazy"><figcaption><b>Magnetic</b>Eyes find him first. He lets them, and never looks back to check.</figcaption></figure>
+    <figure class="tcard"><img src="img/shadow-profile.jpg" alt="Profile of a man in a black t-shirt, lit from one side against a dark background" width="800" height="1000" decoding="async"><figcaption><b>Unbothered</b>Praise does not inflate him. Pressure does not shrink him.</figcaption></figure>
+    <figure class="tcard"><img src="img/half-light.jpg" alt="A man with a beard, half of his face in shadow, one hand at his chin, looking straight at the camera" width="800" height="943" decoding="async"><figcaption><b>An edge</b>A little dangerous, never careless. Hard to read for everyone but the few he chooses.</figcaption></figure>
+    <figure class="tcard"><img src="img/low-key-face.jpg" alt="Close portrait of a young man in a dark shirt, half of his face lit, against a black background" width="800" height="1200" decoding="async"><figcaption><b>Magnetic</b>Eyes find him first. He lets them, and never looks back to check.</figcaption></figure>
   </div>
-  <p class="bridge">Looksmaxxing is the daily work behind that presence, and it starts with your face.</p>
+  <p class="bridge">Looksmaxxing is the daily work behind that presence. It starts with your face, and with three formulas.</p>
+</div></section>
+
+<section class="sec" id="how"><div class="wrap">
+  <svg class="sprig" viewBox="0 0 150 56" aria-hidden="true"></svg>
+  <div class="kick">The routine from the ad</div>
+  <h2>This is how the change happens.</h2>
+  <p class="lede">Three formulas built to run together, sixty seconds, twice a day.</p>
+  
+  <div class="routine">
+    <div><img src="img/fw2.webp" alt="Alpha Clear facewash" width="900" height="900"><div class="n"><span>Step 1, cleanse</span><span>AM and PM</span></div><h3>Alpha Clear Facewash</h3><p>Salicylic Acid 2% clears oil and breakouts without drying.</p></div>
+    <div><img src="img/se2.webp" alt="Derma Bright serum" width="900" height="900"><div class="n"><span>Step 2, treat</span><span>PM</span></div><h3>Derma Bright Serum</h3><p>Fades dark spots and uneven tone overnight.</p></div>
+    <div><img src="img/ss.webp" alt="SunDefy sunscreen" width="900" height="900"><div class="n"><span>Step 3, protect</span><span>AM</span></div><h3>SunDefy SPF 50 PA+++</h3><p>Matte SPF 50 with no white cast.</p></div>
+  </div>
+  <div class="ampm"><div><b>Morning</b>Facewash, then sunscreen</div><div><b>Night</b>Facewash, then serum</div></div>
   <div class="mid"><a class="btn wide shine" href="#buy" data-ev="mid1">Start becoming him</a><p class="small dim">Free shipping across India. Cash on delivery available.</p></div>
 </div></section>
 
@@ -937,8 +986,8 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
   <h2>The founders tested it on their own faces first.</h2>
   <p class="lede" style="margin-top:20px">Drag the line to compare.</p>
   <div class="bas">
-    <div><div class="ba"><img src="img/before-surjith.webp" alt="Surjith before" width="700" height="875" loading="lazy"><img class="af" src="img/after-surjith.webp" alt="Surjith after" width="700" height="875" loading="lazy"><div class="hd"></div><span class="lb b">Before</span><span class="lb a">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare Surjith before and after"></div><div class="who"><b>Surjith</b>Founder, KARN Men</div></div>
-    <div><div class="ba"><img src="img/before-navdeep.webp" alt="Navdeep before" width="700" height="875" loading="lazy"><img class="af" src="img/after-navdeep.webp" alt="Navdeep after" width="700" height="875" loading="lazy"><div class="hd"></div><span class="lb b">Before</span><span class="lb a">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare Navdeep before and after"></div><div class="who"><b>Navdeep</b>Chief Formulation Officer, KARN Men</div></div>
+    <div><div class="ba"><img src="img/before-surjith.webp" alt="Surjith before" width="700" height="875" decoding="async"><img class="af" src="img/after-surjith.webp" alt="Surjith after" width="700" height="875" decoding="async"><div class="hd"></div><span class="lb b">Before</span><span class="lb a">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare Surjith before and after"></div><div class="who"><b>Surjith</b>Founder, KARN Men</div></div>
+    <div><div class="ba"><img src="img/before-navdeep.webp" alt="Navdeep before" width="700" height="875" decoding="async"><img class="af" src="img/after-navdeep.webp" alt="Navdeep after" width="700" height="875" decoding="async"><div class="hd"></div><span class="lb b">Before</span><span class="lb a">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare Navdeep before and after"></div><div class="who"><b>Navdeep</b>Chief Formulation Officer, KARN Men</div></div>
   </div>
   <div class="sep"></div>
   <h2>What buyers say.</h2>
@@ -968,8 +1017,9 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
     <div class="claim-l" id="offer">
       <svg class="sprig" viewBox="0 0 150 56" aria-hidden="true"></svg>
       <div class="kick">The Christmas price</div>
-      <h2>Claim The Routine.</h2>
+      <h2>Start becoming him.</h2>
       <p class="lede" style="margin-top:18px">Up to 39% off MRP. Ends in <span class="num" data-cd>…</span></p>
+      <div class="worth"><div class="wp"><s>&#8377;1,647</s><b>&#8377;999</b><span>You save &#8377;648 with every reward</span></div><ul class="wins"><li>All 3 products</li><li>Free shipping across India</li><li>Free looksmaxxing ebook</li><li>Free 42-day tracker</li><li>Free Big Day plan</li><li>Cash on delivery</li></ul></div>
       <div class="prog" id="prog">
         <div class="ph"><strong class="pt" aria-live="polite">1 of 3 savings unlocked</strong><span class="pp"><span data-pp>21</span>% off MRP</span></div>
         <div class="segs">
@@ -985,9 +1035,9 @@ header{background:rgba(10,9,9,.74);-webkit-backdrop-filter:blur(14px) saturate(1
         <svg class="bow" viewBox="0 0 110 90" aria-hidden="true"></svg>
         <h3>Your order</h3>
         <div class="prods">
-          <div><img src="img/fw.webp" alt="" width="96" height="96" loading="lazy"><span><b>Alpha Clear Facewash</b>100 ml</span><em>₹499</em></div>
-          <div><img src="img/se.webp" alt="" width="96" height="96" loading="lazy"><span><b>Derma Bright Serum</b>30 ml</span><em>₹549</em></div>
-          <div><img src="img/ss2.webp" alt="" width="96" height="96" loading="lazy"><span><b>SunDefy SPF 50 Sunscreen</b>50 ml</span><em>₹599</em></div>
+          <div><img src="img/fw.webp" alt="" width="96" height="96" decoding="async"><span><b>Alpha Clear Facewash</b>100 ml</span><em>₹499</em></div>
+          <div><img src="img/se.webp" alt="" width="96" height="96" decoding="async"><span><b>Derma Bright Serum</b>30 ml</span><em>₹549</em></div>
+          <div><img src="img/ss2.webp" alt="" width="96" height="96" decoding="async"><span><b>SunDefy SPF 50 Sunscreen</b>50 ml</span><em>₹599</em></div>
           <div class="bund"><span><b>Routine bundle, 21% off</b>MRP <s>₹1,647</s></span><em>₹1,299</em></div>
         </div>
         <div class="perks">
@@ -1171,7 +1221,7 @@ function paint(){
 }
 
 if(GIFTS.length){$('#gifts').outerHTML=GIFTS.map(([t,d,v])=>`<div><span><b>${esc(t)}</b>${esc(d)}</span><span class="v">${esc(v)}</span></div>`).join('')}
-$('#sgl').innerHTML=Object.entries(P).map(([k,x])=>`<div><img src="${x.img}" alt="" width="52" height="52" loading="lazy"><span>${x.n}<br><small>${x.s}</small></span><button type="button" data-add="${k}">Add, ${inr(x.p)}</button></div>`).join('');
+$('#sgl').innerHTML=Object.entries(P).map(([k,x])=>`<div><img src="${x.img}" alt="" width="52" height="52" decoding="async"><span>${x.n}<br><small>${x.s}</small></span><button type="button" data-add="${k}">Add, ${inr(x.p)}</button></div>`).join('');
 $$('.ba input').forEach(r=>r.addEventListener('input',()=>r.parentElement.style.setProperty('--x',r.value+'%')));
 
 /* ---------- videos ---------- */
@@ -1303,7 +1353,7 @@ const PLAYBOOK=`<details class="pb" open><summary>Read your free ebook: The 60-S
 <h4>3. The night minute</h4><p>Wash again to take off the day's oil, sweat, pollution and sunscreen. Then press 3 to 4 drops of serum into your skin and let it absorb before you sleep.</p>
 <h4>4. Five mistakes most men make</h4><p>Using bathing soap on the face. Scrubbing hard. Skipping sunscreen on cloudy days or short rides. Switching products every week. Not washing after the gym or a sweaty ride.</p>
 <h4>5. Gym, beard and bike</h4><p>Wash within an hour of a workout. Under a beard, work the facewash into the skin, not just the hair. On a bike, the forehead line under the helmet and the back of the neck take the most sun, so cover them with sunscreen.</p>
-<h4>6. Beyond skin: habits and presence</h4><p>Skin is the part of looksmaxxing that shows fastest. The rest is habits you repeat. Sleep and wake at the same time. Drink water through the day. Train a few days a week. Keep your hair and beard on a trim schedule. Wear clothes that fit. Stand tall, slow down when you speak and hold eye contact. None of it is dramatic. Together it is what people mean by a man who looks put together. Pick one habit this week and tick it off on your tracker.</p>
+<h4>6. How to be noticed</h4><p>Skin shows fastest, but the rest of looksmaxxing is habits you repeat. Sleep and wake at the same time. Drink water through the day. Train a few days a week. Keep your hair and beard on a trim schedule and wear clothes that fit you. Then the part people feel: stand tall, slow down when you speak, hold eye contact a beat longer than feels natural, and ask one real question and listen to the answer. Be warm, be direct and never play games. Pick one habit this week and tick it off on your tracker.</p>
 <h4>7. Your six-week tracker</h4><p>Take one photo every Sunday in the same light. Around weeks 1 to 2, look for less oil. Around weeks 4 to 6, look for lighter marks. Results vary from man to man, so compare yourself only with last week's photo.</p></details>`;
 function regDone(){
   rM.innerHTML=`${CLOSE}<div class="mpad"><div class="kick">Registered, ${esc(st.name)}</div><h2 id="regT">Your extra 10% off, free ebook and two bonus guides are unlocked.</h2><p class="lede">The Routine is now <b>${pc(FULL-price())} off MRP</b> (${inr(price())}), or <b>${pc(FULL-price()+OFF.prepaid)} off</b> (${inr(price()-OFF.prepaid)}) when you pay online. Code ${code()} is added to your checkout automatically.</p>

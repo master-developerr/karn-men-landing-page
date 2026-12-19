@@ -106,7 +106,18 @@ Refinement, not a redesign. Fonts (Libre Baskerville and Outfit), the near-black
 ## 13. Popup order, persona photos, looksmaxxing (19 Dec 2026)
 
 - **Pop-up order.** Card game opens 5 s after load (`GAME_DELAY`). The register pop-up (10% off + free ebook, name and email) opens at 30 s after load (`REG_AT`), or 3 s after the game closes if that is later. It then repeats every 3 min, three times at most. Verified in the browser: game at 5.4 s, register at 30.0 s.
-- **Photos (need owner sign-off).** Four free-to-use Pexels stock portraits (Pexels licence, no attribution required): `img/presence-jacket.jpg` (Pexels 6901852), `img/shadow-profile.jpg` (5335129), `img/half-light.jpg` (7587142), `img/low-key-face.jpg` (7189839). They are stock photos of models, not KARN customers, so do not caption them as customers. Swap for a KARN shoot when one exists.
+- **Photos (need owner sign-off).** Four free-to-use Pexels stock portraits (Pexels licence, no attribution required): `img/the-man.jpg` (Pexels 12585396, replaced presence-jacket.jpg in section 14), `img/shadow-profile.jpg` (5335129), `img/half-light.jpg` (7587142), `img/low-key-face.jpg` (7189839). They are stock photos of models, not KARN customers, so do not caption them as customers. Swap for a KARN shoot when one exists.
 - **Persona block is shorter.** Two sections now: "The man in the room" (one photo plus two lines) and "What he carries" (three photo cards: Unbothered, An edge, Magnetic), one bridge line, one CTA. The old five traits and three big beats are gone.
 - **Who you become** gained a "How KARN builds him: looksmaxxing" row (Skin, Habits, Proof).
 - **Ebook is now a looksmaxxing playbook**: 7 chapters (new chapter 6, "Beyond skin: habits and presence"). The sleep, hydration, training, grooming and posture advice in it is general lifestyle guidance. Have the owner approve it, and add a "not medical advice" line if they want one.
+
+## 14. Story-flow pass (19 Dec 2026)
+
+Scroll story: hero (become the man she notices first, 39% off, six weeks) -> offer and free looksmaxxing ebook -> the man in the room and what he carries -> "This is how the change happens" (the three products) -> who you become -> proof -> claim.
+
+- **Hero:** H1 is now "Become the man she notices first. Pay 39% less today." The old claim "Look sharper in six weeks" moved to the sub line. The three product photos from karnmen.com (`img/b-fw.webp`, `b-se.webp`, `b-ss.webp`, 520 px copies of the product images on https://karnmen.com/pages/the-routine) sit as a bundle over the lower part of the hero photo.
+- **Products block** moved after the persona sections. It stays three across on phones (descriptions hidden below 600 px).
+- **Man in the room:** now a black and white portrait (`img/the-man.jpg`, Pexels stock) with a wine duotone overlay. The three "What he carries" cards get the same overlay so all four photos match the palette.
+- **Ebook cover** redesigned (portrait, gold "Looksmaxxing guide" tag, title, tagline). Chapter 6 is now "How to be noticed" and is also the free preview. Check the wording with the owner before launch: it covers grooming, posture, eye contact and starting a conversation.
+- **Claim section:** headline "Start becoming him." plus a value stack (MRP 1,647, you pay 999, you save 648, what is included).
+- **Images:** removed `loading="lazy"` everywhere (it left the order-card thumbnails blank in some browsers when GSAP hid the card). Replaced with `decoding="async"`.
