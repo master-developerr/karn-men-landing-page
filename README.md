@@ -1,6 +1,6 @@
 # KARN Men landing page
 
-Single-file static landing page for the KARN Men Christmas offer ("The Routine"). No build step.
+Single-file static landing page for the KARN Men New Year offer (ends 5 Jan 2027) ("The Routine"). No build step.
 
 - `index.html`: the page (HTML, CSS and JS in one file). GSAP and ScrollTrigger load from the jsDelivr CDN and the page works without them.
 - `tracker.html`, `bigday.html`: the free 42-day tracker and Big Day plan.

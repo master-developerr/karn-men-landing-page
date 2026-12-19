@@ -20,12 +20,12 @@ Front-end-only landing page for Meta ads to karnmen.com (men's skincare, India).
 - Freebies must cost nothing (digital only): ebook "The 60-Second Routine Playbook" (6 chapters, chapter 1 previewed), 42-day tracker, Big Day plan. No towel. Do not advertise a handwritten note.
 - Prices never end in 3; prefer 7/9 or round numbers.
 - Purchase happens from the landing page: the bag hands off to karnmen.com checkout with a cart link plus the discount code. Not via the product page.
-- Countdown is to a real deadline: 1 Jan 2027 23:59 IST (constant END in the script settings).
+- Countdown is to a real deadline: 5 Jan 2027 23:59 IST (constant END in the script settings).
 - The original owner rule "no fake timers or fake purchase alerts" was relaxed by the owner for this prototype only (see section 4).
 
 ## 3. Page structure now (top to bottom)
 1. Top bar: offer + countdown. Sticky header (See the offer / logo / bag).
-2. HERO (redesigned today): rating chip (4.92 from 26 reviews on karnmen.com), H1 "Look sharper in six weeks. Pay 39% less today.", subline about the free playbook, hero photo with a gold "39% OFF MRP" badge, Christmas offer card (Rs 1,647 struck, big Rs 999, live countdown, "See how to unlock it" -> #offer), one main button "Claim my Christmas price" -> #buy, trust ticks (free shipping, cash on delivery, dermatologist-tested). Two columns on desktop (>= 960px), stacked on mobile. The ad-angle paragraph (#sub) is hidden but kept because ?angle= URLs write into it.
+2. HERO (redesigned today): rating chip (4.92 from 26 reviews on karnmen.com), H1 "Look sharper in six weeks. Pay 39% less today.", subline about the free playbook, hero photo with a gold "39% OFF MRP" badge, New Year offer card (Rs 1,647 struck, big Rs 999, live countdown, "See how to unlock it" -> #offer), one main button "Claim my New Year price" -> #buy, trust ticks (free shipping, cash on delivery, dermatologist-tested). Two columns on desktop (>= 960px), stacked on mobile. The ad-angle paragraph (#sub) is hidden but kept because ?angle= URLs write into it.
 3. #deal: "39% off plus three free guides", big 39%, four freebies, ebook block with chapter-1 preview and register button.
 4. #how: the three products as cards (one short line each), morning/night split.
 5. Mirror test (4 one-line problems) + mid-page button.
@@ -70,7 +70,7 @@ Front-end-only landing page for Meta ads to karnmen.com (men's skincare, India).
 
 ## 8. Technical notes for editing
 - Single index.html, no build step. Settings block near the top of the first <script>: SHOP, LEAD_ENDPOINT, END, FULL/ROUTINE, OFF, CODES, GIFTS, DEMO_MODE, STOCK_*, RECENT_ORDERS, GAME_DELAY, REG_FIRST/REG_REPEAT, products P (Shopify variant ids), ANGLES.
-- The CSS added in this session sits at the end of the <style> block under comments ("design pass", "locked rewards", "buyer reviews", "Christmas offer card", "hero redesign").
+- The CSS added in this session sits at the end of the <style> block under comments ("design pass", "locked rewards", "buyer reviews", "New Year offer card", "hero redesign").
 - Editing the live artifact: tool edit_version with base_version = current version, shared_live "public", artifact_title "KARN Men routine". The artifact is public, so every edit is immediately live.
 - Hero JS caveat: splitH1() splits the H1 text into animated word spans, so keep the H1 plain text (no inner tags).
 
@@ -126,3 +126,14 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - The three-tile product bundle on the hero is back (the single combined image was dropped at the owner's request).
 - Text is centred in the hero, ebook, "man in the room", routine, build row and claim sections. "Man in the room" is now a single centred column with the portrait below the copy. The rules live in one block at the end of the stylesheet, commented "centred layout pass".
 - Left on purpose: the savings bar row, FAQ answers, the ebook sample preview, the wins checklist and the Today / Six weeks table, because they read as lists or UI.
+
+## 16. New Year redesign (19 Dec 2026)
+- **Theme:** the offer is a New Year offer, not Christmas. It ends 5 Jan 2027, 11:59 pm IST (constant `END`; the FAQ and copy say "5 January 2027"). All "Christmas" wording is gone from the page. Ornaments changed to match: gold string lights with stars, sparkle dividers, a gold "2027 / New Year" seal on the order card, a gold star on the game card backs, fireworks only (no snow).
+- **Offer strip (#deal):** no repeated 39%. Heading is "Four free extras come with your New Year offer." with four cards, each tagged "Free": ebook (highlighted), shipping across India, 42-day tracker, Big Day plan. The ebook block keeps the contents list and the register button; the sample preview was removed.
+- **Merged section (#man):** "man in the room" and "what he carries" are now one section (copy, three cards, bridge line). The large portrait is no longer shown there; `img/the-man.jpg` is still used by the ebook cover, so keep it.
+- **Kept as before:** "Who you become" and "What to expect".
+- **Proof:** keeps the founders' before/after and "Clinically tested and lab-checked". The "What buyers say" quotes moved out.
+- **Reviews:** new section after the claim ("Start becoming him.") and before the regret section, same four quotes and the 4.92 from 26 reviews line.
+- **Regret section ("Before you close this page"):** rewritten around the resolution that gets dropped by 10 January. Three cost rows: Rs 648 saving lost at 11:59 pm on 5 January, six weeks (date filled by `[data-six]`), the same year with one more dropped resolution.
+- **Tracking tags renamed:** `newyear_lp`, `newyear_register`. JS state key `karn_xmas2` and CSS class `.xmas` keep their old names on purpose (internal only).
+- **Owner to-do:** the Shopify discount codes `KARNXMAS5`, `KARNXMAS10`, `KARNXMAS15` still carry the Christmas name. The page sends those exact codes, so either create them as they are or rename them in Shopify and in the `CODES` constant together. Confirm the 5 January end date. The regret copy is new and needs owner approval.
