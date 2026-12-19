@@ -26,7 +26,7 @@ Front-end-only landing page for Meta ads to karnmen.com (men's skincare, India).
 ## 3. Page structure now (top to bottom)
 1. Top bar: offer + countdown. Sticky header (See the offer / logo / bag).
 2. HERO (redesigned today): rating chip (4.92 from 26 reviews on karnmen.com), H1 "Look sharper in six weeks. Pay 39% less today.", subline about the free playbook, hero photo with a gold "39% OFF MRP" badge, New Year offer card (Rs 1,647 struck, big Rs 999, live countdown, "See how to unlock it" -> #offer), one main button "Claim my New Year price" -> #buy, trust ticks (free shipping, cash on delivery, dermatologist-tested). Two columns on desktop (>= 960px), stacked on mobile. The ad-angle paragraph (#sub) is hidden but kept because ?angle= URLs write into it.
-3. #deal: "39% off plus three free guides", big 39%, four freebies, ebook block with chapter-1 preview and register button.
+3. #deal: "Three free extras come with your New Year offer" (see section 18),  ebook block with chapter-1 preview and register button.
 4. #how: the three products as cards (one short line each), morning/night split.
 5. Mirror test (4 one-line problems) + mid-page button.
 6. Who you become (today vs six weeks table + quote).
@@ -146,4 +146,17 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **Portraits ("What he carries"):** `img/tc-unbothered.jpg`, `tc-edge.jpg` and `tc-magnetic.jpg` are tone-matched copies (lifted grey backdrop) of the three originals so Magnetic no longer looks darker. The originals stay in `img/`.
 - **Phone only (max-width 760px):** hidden are the big quote section, the ebook chapter list, the AM/PM split, the "How KARN builds him" steps, the divider ornaments, reviews 3 and 4, the third regret row, FAQ items 6 and up, and the free-extras subline. The three portraits become a swipe row. Page height at 390 px went from about 17,200 to about 14,000.
 - **Where to look:** all new CSS is in the last blocks of the stylesheet ("Celebration layer", "Hero: the portrait is the full background", "Phone only"); behaviour is in the script block commented "celebration layer: behaviour".
+
+## 18. Refinement pass (19 Dec 2026)
+- **Stars and sparkles are gone everywhere** (owner: they read as AI slop). Removed: hero and review star ratings (the text "4.92 from 26 reviews on karnmen.com" stays), hanging stars on the string lights (bulbs and swag line stay), the sparkle section dividers, the Big Day star icon (now a clock). Do not add star glyphs back.
+- **2027 watermark and the "39% OFF MRP" hero badge removed.** The "2027 / New Year" seal on the order card stays.
+- **First screen fits without scrolling:** hero plus the gold ticker are visible at 1440x900, 1366x768 and 1366x650, and on a 390x844 phone (phone browser toolbars can still push the ticker just below the fold). Sizes use vh-aware clamps; on laptops under 760 px tall the small "See how to unlock it" link is hidden.
+- **Hero product row:** the three product images are an even, non-overlapping row on every size.
+- **Free extras (#deal) redesigned as THREE extras** (ebook, 42-day tracker, Big Day plan). Shipping is no longer listed there (it is still stated in the trust row, claim card and mid CTA). Layout: heading on the left, hairline rows on the right, each with a small drawn miniature (book cover, 42-cell grid, seven-day bars), no icons, pills or glows. Markup `.free3`, CSS "free extras: three typographic rows".
+- **Savings tape section was built and then removed** at the owner's request. Nothing of it remains.
+- **Claim section (#buy):** the price block and dotted wins list are gone. It now reads: kicker, "Start becoming him.", "Up to 39% off MRP. Ends in ...", the "1 of 3 savings unlocked" progress, then the order card below, in one centered column.
+- **Portraits:** `img/tc-magnetic.jpg` re-rendered from `low-key-face.jpg` with heavy denoise, softening and film grain in the same warm mono as the other two (the source photo is low resolution, so do not enlarge it).
+- **Form hardening:** register name and email have length limits, mobile keyboard hints, inline errors with `aria-invalid` and focus on the first bad field; email is lower-cased before it is sent.
+- **Ebook unlock moment:** after registering, the ebook cover shows UNLOCKED with a small burst (also shown on later visits without the burst).
+- **Left on purpose:** section kickers above headings (owner asked to keep them), so the design hook still reports "kicker-above-heading".
 
