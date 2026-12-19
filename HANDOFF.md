@@ -170,3 +170,8 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **One grade for every photo:** all six images (the three "What he carries" portraits and the three card photos) were rebuilt from their originals with the same chain: grayscale, brightness matched to a common target, same black lift, vignette, film grain, warm sepia tone. The portraits now share one look; before, Magnetic was graded differently.
 - **Known limit:** the Magnetic source photo (`low-key-face.jpg`) is low resolution and blocky, so jagged hair edges remain at card size. A better source photo is the only real fix.
 
+## 21. Card and portrait photo swap (19 Dec 2026, latest)
+- **Magnetic portrait replaced** with a sharper free photo (Pexels 17043220, Ben Khatry), graded with the same chain and brightness as Unbothered and An edge. `low-key-face.jpg` is no longer used by the page (kept in `img/`).
+- **Free extras cards:** the ebook card uses the ebook cover photo (`the-man.jpg`, graded copy `img/ex-ebook.jpg`) with a gold frame like the book cover; the tracker card is now **"Daily routine checklist"** with a checklist photo (Pexels 33266833, `img/ex-checklist.jpg`); the Big Day plan card uses a man adjusting his tie at a mirror (Pexels 9210390, `img/ex-tie.jpg`). Text sits at the bottom of each card on a dark fade so the photo shows. The earlier mirror and cufflink photos were removed.
+- Pexels licence: free to use, no attribution needed. Stock models, not customers; owner to sign off.
+
