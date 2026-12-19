@@ -9,4 +9,4 @@ Single-file static landing page for the KARN Men New Year offer (ends 5 Jan 2027
 
 Preview locally: `python -m http.server 8000`, then open http://localhost:8000/index.html
 
-Demo data (stock count, sample orders) is on by default. Add `?demo=0` to turn it off. Do not send paid traffic to the demo-mode version.
+Sample data (a fixed stock count of 27 and three sample orders, 10, 15 and 40 minutes ago) is on by default and shows no "demo" label. Add `?demo=0` to turn it off. Do not send paid traffic to the demo-mode version.

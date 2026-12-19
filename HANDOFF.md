@@ -175,3 +175,9 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **Free extras cards:** the ebook card shows a small 3D mockup of the ebook itself (same `.cover` markup as the ebook section, on a wine-tinted dark background; no photo file); the tracker card is now **"Daily routine checklist"** with a checklist photo (Pexels 33266833, `img/ex-checklist.jpg`); the Big Day plan card uses a man adjusting his tie at a mirror (Pexels 9210390, `img/ex-tie.jpg`). Text sits at the bottom of each card on a dark fade so the photo shows. The earlier mirror and cufflink photos were removed.
 - Pexels licence: free to use, no attribution needed. Stock models, not customers; owner to sign off.
 
+## 22. Sample data wording, phone chapters, Magnetic, ebook book
+- The "demo data" tags are gone from the stock line and the order toast. The sample data itself stays on (DEMO_MODE, `?demo=0` still turns it off): stock is a constant "Only 27 Routines left." (no "in the first batch" in that line) and the toast shows Rahul from Pune 10 minutes ago, Arjun from Bengaluru 15 and Imran from Hyderabad 40 (fixed ages, never over an hour). Developer: feed real stock and orders before paid traffic; the dark-pattern warning in section 8 still applies. Two other lines still say "First batch, limited stock" (order card note and the small line under the price); not changed.
+- The ebook chapters list now shows on phones too (the phone rule that hid it was removed).
+- Magnetic photo replaced again with a soft dark portrait (Pexels 18535939) that matches Unbothered and An edge: same lifted dark-brown background, no hard black.
+- The ebook card in the free extras uses a rendered 3D book mockup as its full background image (`img/ex-ebook.jpg`, the real cover design with spine and shadow), with the "Ebook" text on top, like the other two cards.
+
