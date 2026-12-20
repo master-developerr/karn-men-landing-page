@@ -181,3 +181,10 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - Magnetic photo replaced again with a soft dark portrait (Pexels 18535939) that matches Unbothered and An edge: same lifted dark-brown background, no hard black.
 - The ebook card in the free extras uses a rendered 3D book mockup as its full background image (`img/ex-ebook.jpg`, the real cover design with spine and shadow), with the "Ebook" text on top, like the other two cards.
 
+
+## 23. Calmer first screen, black-and-white ebook card, big type band
+
+- **Ebook card** (`img/ex-ebook.jpg`): the 3D book is re-rendered on a neutral dark background and graded with the same chain as `ex-checklist.jpg` and `ex-tie.jpg` (warm black-and-white, grain, vignette, mean luma 58). No wine or pink is left in it. The `#ebook` section cover is neutral too.
+- **Removed**: the hero string lights (`.garland` markup, JS and CSS), hero glitter dots, the load-time confetti, the "See how to unlock it" button inside the hero offer card, the gold ticker band, and the 2027 seal on the order card. Confetti still fires on game win and register success.
+- **Added**: a big type band (`.bigband`: Unbothered, An edge, Magnetic) that slides sideways with scroll (static and wrapped under reduced motion); a soft light that follows the pointer on the hero portrait (fine pointers only); a thin gold reading-progress line at the top; on desktop, hovering one portrait card dims the other two.
+- No factual claims, prices, codes or the H1 were changed.
