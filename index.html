@@ -1231,6 +1231,13 @@ html{scroll-padding-top:76px}
   .wh{font-size:.6875rem;letter-spacing:.08em}
 }
 @media(prefers-reduced-motion:reduce){.wl.pre s::after{transform:scaleX(1);transition:none}}
+/* recent-order note: bottom right, above the sticky bar, never over the first screen */
+.toast{left:auto;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:min(300px,calc(100vw - 24px));padding:10px 12px;gap:10px;border:1px solid #3a2f2f;transform:translateX(18px)}
+.toast.on{transform:none}
+.sbar.on~.toast{bottom:calc(var(--sbh,72px) + 12px)}
+@media(min-width:900px){.toast{right:20px}}
+@media(max-width:640px){.toast{max-width:min(250px,calc(100vw - 24px));font-size:.8125rem}}
+@media(prefers-reduced-motion:reduce){.toast{transform:none}}
 /* calm pass: fewer effects, a few deliberate moves */
 .cover .bk{background:linear-gradient(180deg,rgba(40,38,36,.35) 0%,rgba(10,9,9,.45) 42%,rgba(10,9,9,.97) 100%),url(img/the-man.jpg) 50% 8%/cover #1a1717}
 .hero .spot{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle 400px at var(--sx,72%) var(--sy,34%),rgba(255,232,190,.12),transparent 72%);mix-blend-mode:screen}
@@ -1817,8 +1824,8 @@ if(STOCK_LEFT!=null){const w=STOCK_TOTAL?Math.max(4,Math.round(STOCK_LEFT/STOCK_
 {const t0=Date.now(),live=RECENT_ORDERS.map(o=>({...o,t:new Date(o.at).getTime()})).filter(o=>t0-o.t>0&&t0-o.t<72*36e5).sort((a,b)=>b.t-a.t).slice(0,6);
 if(live.length){const tt=document.createElement('div');tt.className='toast';tt.setAttribute('role','status');document.body.appendChild(tt);let i=0,off=false;
 const ago=ms=>{const m=Math.round(ms/6e4);return m<2?'just now':m<60?m+' minutes ago':m<120?'an hour ago':m<1440?Math.floor(m/60)+' hours ago':'yesterday'};
-const show=()=>{if(off||i>=live.length*2)return;if($('.scrim.on')||drawer.classList.contains('on'))return setTimeout(show,5000);const o=live[i++%live.length];tt.innerHTML=`<span><b>${esc(o.n)} from ${esc(o.c)}</b>ordered The Routine, ${o.m?o.m+' minutes ago':ago(Date.now()-o.t)}</span><button type="button" aria-label="Close">×</button>`;tt.querySelector('button').onclick=()=>{off=true;tt.classList.remove('on')};tt.classList.add('on');setTimeout(()=>tt.classList.remove('on'),6500);setTimeout(show,30000)};
-setTimeout(show,14000)}}
+const show=()=>{if(off||i>=live.length*2)return;const sb=$('.sbar');if($('.scrim.on')||drawer.classList.contains('on')||!(sb&&sb.classList.contains('on')))return setTimeout(show,4000);const o=live[i++%live.length];tt.innerHTML=`<span><b>${esc(o.n)} from ${esc(o.c)}</b>ordered The Routine, ${o.m?o.m+' minutes ago':ago(Date.now()-o.t)}</span><button type="button" aria-label="Close">×</button>`;tt.querySelector('button').onclick=()=>{off=true;tt.classList.remove('on')};tt.classList.add('on');setTimeout(()=>tt.classList.remove('on'),6500);setTimeout(show,30000)};
+setTimeout(show,14000);const sb0=$('.sbar');if(sb0&&window.ResizeObserver)new ResizeObserver(()=>document.documentElement.style.setProperty('--sbh',sb0.offsetHeight+'px')).observe(sb0)}}
 
 document.addEventListener('click',e=>{
   if(e.target.closest('[data-game]')){setTimeout(()=>{closeCart();if(!st.won&&!$('.scrim.on'))showGame('click')},0)}

@@ -205,3 +205,9 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - New section `#worth` ("What you get") right after the extras: a ledger of The Routine (worth ₹1,647, pay ₹999) and the three extras (worth above, pay ₹0), total worth ₹2,844 against ₹999, "You keep ₹1,845", plus a claim button (`data-ev="worth"`).
 - The ₹999 is the price with all three rewards; the footnote says so and gives ₹1,299 without them.
 - **Owner must confirm the three worth amounts.** They are the owner's call, not measured prices; change them in the three `.fw` blocks and the `.wrow` rows, and recompute the headline total (₹1,647 + the three) and the "You keep" line. Values are static text, not tied to the `CODES`/price constants.
+
+## 26. Recent-order note moved bottom right
+
+- The "Rahul from Pune ordered The Routine, 10 minutes ago" note (`.toast`) now sits bottom right, smaller (max 300px, 250px on phones), sliding in from the right.
+- It only appears once the sticky bottom bar is showing (the first screen stays clear), and it sits 12px above that bar (height read into `--sbh`). It still pauses behind pop-ups and the cart drawer, has a close button, and shows six times at most.
+- Still sample data while `DEMO_MODE` is on; same developer note as section 23 applies.
