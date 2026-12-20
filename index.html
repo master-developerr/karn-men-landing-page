@@ -1099,16 +1099,99 @@ input[aria-invalid="true"]{border-color:var(--wine);box-shadow:0 0 0 3px rgba(15
   .hrate{margin-bottom:6px}
 }
 
+
+/* ===== Navigation: solid and flat, no glass ===== */
+:root{--chrome:101px}
+.bar{min-height:36px;grid-template-columns:36px minmax(0,1fr) 36px;font-size:.8125rem;letter-spacing:.02em}
+.bview{min-height:36px}
+.bnav{width:36px;height:36px}
+.bnav svg{width:16px;height:16px}
+header{background:var(--ink);-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:1px solid rgba(244,240,234,.1)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;padding:0 max(5vw,20px)}
+.hd-logo{display:block;line-height:0}
+.logo{display:block;height:26px;width:auto}
+.hd-r{display:flex;align-items:center;gap:6px}
+.saved{padding:8px 16px;border:1px solid rgba(201,164,92,.55);border-radius:999px;font-size:.8125rem;font-weight:500;color:var(--gold);text-decoration:none;white-space:nowrap;transition:background .25s var(--ease),color .25s var(--ease)}
+.saved:hover{background:var(--gold);color:#1a1206}
+.bagbtn{margin-right:-8px}
+html{scroll-padding-top:76px}
+@media(max-width:640px){
+  :root{--chrome:93px}
+  .bar{grid-template-columns:minmax(0,1fr);padding:0 14px}
+  .bnav{display:none}
+  header .in{height:56px}
+  .logo{height:21px}
+  .saved{padding:7px 13px;font-size:.75rem}
+  html{scroll-padding-top:68px}
+}
+
+/* ===== First screen, rebuilt: one clear path from headline to offer to button ===== */
+.hx{position:relative;isolation:isolate;overflow:hidden;background:var(--ink);min-height:calc(100svh - var(--chrome));display:flex;flex-direction:column}
+.hx-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hx-bg img{display:block;width:100%;height:100%;object-fit:cover;object-position:72% 14%}
+.hx-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,9,9,.97) 0%,rgba(10,9,9,.88) 32%,rgba(10,9,9,.32) 60%,rgba(10,9,9,.06) 100%),linear-gradient(180deg,rgba(10,9,9,.35) 0%,rgba(10,9,9,0) 22%,rgba(10,9,9,0) 76%,rgba(10,9,9,.9) 100%)}
+.hx .spot{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle 400px at var(--sx,72%) var(--sy,34%),rgba(255,232,190,.1),transparent 72%);mix-blend-mode:screen}
+.hx-in{position:relative;z-index:2;flex:1;width:100%;max-width:1240px;margin:0 auto;padding:clamp(20px,4vh,52px) max(5vw,20px);display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);column-gap:clamp(32px,5vw,80px);align-items:center}
+.hx-prods{align-self:end;justify-self:center;display:flex;gap:clamp(10px,1.2vw,16px)}
+.hx-prods img{width:clamp(84px,8.6vw,124px);aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid rgba(201,164,92,.55);background:#0d0b0b;box-shadow:0 18px 30px -16px rgba(0,0,0,.9)}
+
+.hx-main{text-align:left}
+.hx-rate{display:inline-block;margin:0 0 clamp(12px,2.2vh,20px);padding:6px 14px;border:1px solid rgba(244,240,234,.14);border-radius:999px;background:rgba(10,9,9,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:.8125rem;color:var(--t2)}
+.hx h1{font-size:clamp(2.1rem,min(4.3vw,6.6vh),4.1rem);line-height:1.06;text-align:left}
+.hx-sub{margin:clamp(10px,1.8vh,16px) 0 0;max-width:34em;font:italic 400 clamp(1.02rem,min(1.5vw,2.6vh),1.35rem)/1.35 "Libre Baskerville",serif;color:var(--gold);text-wrap:pretty}
+
+.hx-offer{margin-top:clamp(16px,3vh,28px);max-width:560px;padding:clamp(14px,2.4vh,22px) clamp(16px,2vw,24px);border:1px solid rgba(201,164,92,.5);border-radius:12px;background:rgba(14,11,11,.74)}
+.hx-deal{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.hx-tag{display:block;margin:0 0 6px;font:600 .7rem Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.hx-price{display:flex;align-items:baseline;gap:12px}
+.hx-price b{font:400 clamp(2.5rem,min(4.4vw,7.2vh),3.8rem)/1 "Libre Baskerville",serif;color:var(--gold);font-variant-numeric:lining-nums}
+.hx-price s{color:var(--t2);font-size:1.05rem}
+.hx-time{text-align:right}
+.hx-time>span{display:block;margin-bottom:6px;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--t2)}
+.hx-offer .cd4{margin:0;gap:clamp(10px,1.4vw,18px)}
+.hx-offer .cd4>div{text-align:center}
+.hx-offer .cd4 b{font-size:clamp(1.3rem,min(2vw,3.4vh),1.7rem);color:var(--paper)}
+.hx-offer .cd4 span{font-size:.58rem}
+.hx-offer .hx-cta{display:flex;width:100%;margin:clamp(12px,2vh,18px) 0 0;min-height:clamp(50px,7vh,58px)}
+.hx-trust{list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin:clamp(10px,1.6vh,14px) 0 0;padding:0;font-size:.8125rem;color:var(--t2)}
+.hx-trust li::before{content:"\2713";color:var(--gold);margin-right:5px}
+
+.hx-copy>:not(h1),.hx-offer{animation:hxIn .7s var(--ease) backwards}
+.hx-copy>.hx-rate{animation-delay:.05s}.hx-copy>.hx-sub{animation-delay:.5s}.hx-offer{animation-delay:.65s}
+@keyframes hxIn{from{opacity:0;transform:translateY(14px)}}
+@media(prefers-reduced-motion:reduce){.hx-copy>:not(h1),.hx-offer{animation:none}}
+
+@media(min-width:960px) and (max-height:640px){.hx-sub{display:none}}
+
+@media(max-width:959px){
+  .hx{--zone:clamp(230px,36svh,380px)}
+  .hx-bg{bottom:auto;height:calc(var(--zone) + 80px);max-height:100%;-webkit-mask-image:linear-gradient(180deg,#000 58%,transparent 100%);mask-image:linear-gradient(180deg,#000 58%,transparent 100%)}
+  .hx-bg img{object-position:73% 6%}
+  .hx-bg::after{background:linear-gradient(180deg,rgba(10,9,9,.45) 0%,rgba(10,9,9,0) 20%,rgba(10,9,9,.2) 48%,rgba(10,9,9,.82) 82%,var(--ink) 100%)}
+  .hx-in{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(var(--zone),1fr) auto;align-items:end;padding:0 max(5vw,18px) clamp(16px,2.4svh,28px)}
+  .hx-prods{order:-1;margin-bottom:6px}
+  .hx-prods img{width:clamp(56px,15vw,84px)}
+  .hx-main{width:100%;max-width:560px;margin:0 auto}
+  .hx h1{font-size:clamp(1.85rem,8.6vw,3rem)}
+  .hx-sub{font-size:clamp(.98rem,4vw,1.2rem)}
+  .hx-offer{max-width:none;margin-top:16px}
+  .hx-price b{font-size:clamp(2.3rem,12vw,3.2rem)}
+  .hx-trust{justify-content:space-between;gap:2px 8px;font-size:clamp(.64rem,2.75vw,.8125rem);flex-wrap:nowrap;white-space:nowrap}
+}
+@media(max-width:959px) and (max-height:760px){.hx-sub{display:none}}
+@media(max-width:959px) and (max-height:700px){.hx{--zone:130px}.hx-rate,.hx-prods{display:none}}
+@media(max-width:400px){
+  .hx-offer{padding:14px 12px}
+  .hx-deal{gap:10px}
+  .hx-offer .cd4{gap:8px}
+  .hx-offer .cd4 b{font-size:1.15rem}
+  .hx-offer .cd4 span{font-size:.5rem;letter-spacing:.12em}
+  .hx-time>span{font-size:.58rem;letter-spacing:.14em}
+}
+
 /* calm pass: fewer effects, a few deliberate moves */
 .cover .bk{background:linear-gradient(180deg,rgba(40,38,36,.35) 0%,rgba(10,9,9,.45) 42%,rgba(10,9,9,.97) 100%),url(img/the-man.jpg) 50% 8%/cover #1a1717}
 .hero .spot{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle 400px at var(--sx,72%) var(--sy,34%),rgba(255,232,190,.12),transparent 72%);mix-blend-mode:screen}
-.bigband{background:var(--ink);overflow:hidden;border-block:1px solid rgba(201,164,92,.2);padding-block:clamp(16px,2.6vw,34px)}
-.bbrow{display:flex;align-items:center;width:max-content;gap:clamp(24px,4vw,64px);padding-inline:max(5vw,20px);will-change:transform}
-.bbrow span{font:400 clamp(3rem,10.5vw,9.5rem)/1.05 "Libre Baskerville",Georgia,serif;color:#f4f0ea;white-space:nowrap;letter-spacing:-.01em}
-.bbrow span.ol{color:transparent;-webkit-text-stroke:1px rgba(244,240,234,.55)}
-.bbrow i{flex:none;width:clamp(28px,5vw,72px);height:1px;background:var(--gold);opacity:.7}
-.bigband.st .bbrow{width:auto;flex-wrap:wrap;justify-content:center;row-gap:6px}
-.bigband.st .bbrow i{display:none}
 .sprog{position:fixed;left:0;top:0;width:100%;height:2px;background:var(--gold);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:300;pointer-events:none}
 .tcard img{transition:transform 1.4s var(--ease)}
 @media(hover:hover) and (pointer:fine){
@@ -1135,34 +1218,36 @@ input[aria-invalid="true"]{border-color:var(--wine);box-shadow:0 0 0 3px rgba(15
   <button class="bnav next" type="button" aria-label="Next offer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
 </div>
 <header><div class="in">
-  <a class="saved" href="#offer" id="saved">See the offer</a>
-  <img class="logo" src="img/logo.svg" alt="KARN MEN" width="134" height="30">
-  <button class="bagbtn" type="button" id="bagbtn" aria-label="Open your bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="bagn"></i></button>
+  <a class="hd-logo" href="#top" aria-label="KARN MEN, back to top"><img class="logo" src="img/logo.svg" alt="KARN MEN" width="134" height="30"></a>
+  <div class="hd-r">
+    <a class="saved" href="#offer" id="saved">See the offer</a>
+    <button class="bagbtn" type="button" id="bagbtn" aria-label="Open your bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="bagn"></i></button>
+  </div>
 </div></header>
 
-<section class="hero">
-  <div class="hbg"><img src="img/hero.webp" alt="A well-groomed man in a dark shirt" width="1600" height="900" fetchpriority="high"></div>
+<section class="hx" id="top">
+  <div class="hx-bg"><img src="img/hero.webp" alt="A well-groomed man in a dark shirt" width="1600" height="900" fetchpriority="high"></div>
   <div class="spot" aria-hidden="true"></div>
-  <div class="wrap">
-    <div class="ha"><div class="hrate">4.92 from 26 reviews on karnmen.com</div>
-    <h1 id="h1">Become the man she notices first. Pay 39% less today.</h1>
-    <p class="h1sub">Make 2027 the year you look sharper in six weeks. The looksmaxxing playbook is yours, free.</p>
-    <p class="lede" id="sub" hidden></p></div>
-    <div class="himg">
-      <div class="hbundle" role="img" aria-label="The Routine bundle: Alpha Clear facewash, Derma Bright serum and SunDefy sunscreen"><img src="img/b-fw.webp" alt="" width="520" height="520"><img src="img/b-se.webp" alt="" width="520" height="520"><img src="img/b-ss.webp" alt="" width="520" height="520"></div></div>
-    <div class="hb">
-    
-    <div class="xmas"><div class="xt">New Year offer</div><div class="xp"><s>₹1,647</s><b>₹999</b></div><div class="xcd"><span>Offer ends in</span><div class="cd4" aria-label="Time left on the New Year offer"><div><b data-d>00</b><span>Days</span></div><div><b data-h>00</b><span>Hrs</span></div><div><b data-m>00</b><span>Min</span></div><div><b data-s>00</b><span>Sec</span></div></div></div></div>
-    
-    
-    <a class="btn wide shine hcta" href="#buy" data-ev="hero">Claim my New Year price</a>
-    <ul class="trust"><li>Free shipping</li><li>Cash on delivery</li><li>Dermatologist-tested</li></ul>
+  <div class="hx-in">
+    <div class="hx-main">
+      <div class="hx-copy">
+        <p class="hx-rate">4.90 from 26 reviews</p>
+        <h1 id="h1">Become the man she notices first. Pay 39% less today.</h1>
+        <p class="hx-sub">Make 2027 the year you look sharper in six weeks. The looksmaxxing playbook is yours, free.</p>
+        <p class="lede" id="sub" hidden></p>
+      </div>
+      <div class="hx-offer">
+        <div class="hx-deal">
+          <div class="hx-pr"><span class="hx-tag">New Year offer</span><div class="hx-price"><b>₹999</b><s>₹1,647</s></div></div>
+          <div class="hx-time"><span>Offer ends in</span><div class="cd4" aria-label="Time left on the New Year offer"><div><b data-d>00</b><span>Days</span></div><div><b data-h>00</b><span>Hrs</span></div><div><b data-m>00</b><span>Min</span></div><div><b data-s>00</b><span>Sec</span></div></div></div>
+        </div>
+        <a class="btn wide shine hx-cta" href="#buy" data-ev="hero">Claim my New Year price</a>
+        <ul class="hx-trust"><li>Free shipping</li><li>Cash on delivery</li><li>Dermatologist-tested</li></ul>
+      </div>
     </div>
+    <div class="hx-prods" role="img" aria-label="The Routine bundle: Alpha Clear facewash, Derma Bright serum and SunDefy sunscreen"><img src="img/b-fw.webp" alt="" width="520" height="520"><img src="img/b-se.webp" alt="" width="520" height="520"><img src="img/b-ss.webp" alt="" width="520" height="520"></div>
   </div>
-  
 </section>
-
-<div class="bigband" aria-hidden="true"><div class="bbrow"><span>Unbothered</span><i></i><span class="ol">An edge</span><i></i><span>Magnetic</span></div></div>
 
 <section class="sec paper extras" id="deal"><div class="wrap">
   <div class="xhead">
@@ -1341,7 +1426,7 @@ input[aria-invalid="true"]{border-color:var(--wine);box-shadow:0 0 0 3px rgba(15
 <section class="sec paper reviews"><div class="wrap">
   <div class="kick">Reviews</div>
   <h2>What buyers say.</h2>
-  <p class="rate">4.92 from 26 reviews on karnmen.com</p>
+  <p class="rate">4.90 from 26 reviews</p>
   <div class="bq bq2">
     <figure><blockquote>&ldquo;I used to get acne regularly, but ever since I started using this face wash, the breakouts have stopped. I&rsquo;m genuinely surprised by the results.&rdquo;</blockquote><figcaption>Suhaan K. <span>on Alpha Clear Facewash, verified buyer</span></figcaption></figure>
     <figure><blockquote>&ldquo;I&rsquo;ve been using for a month and the results are insane.&rdquo;</blockquote><figcaption>Gaurav N. <span>on Derma Bright Serum</span></figcaption></figure>
@@ -1567,7 +1652,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(
 const sbar=$('#sbar');
 let heroGone=false,buyIn=false;
 const syncBar=()=>sbar.classList.toggle('on',heroGone&&!buyIn);
-new IntersectionObserver(es=>{const en=es[es.length-1];heroGone=!en.isIntersecting&&en.boundingClientRect.top<0;syncBar()}).observe($('.hero'));
+new IntersectionObserver(es=>{const en=es[es.length-1];heroGone=!en.isIntersecting&&en.boundingClientRect.top<0;syncBar()}).observe($('.hx'));
 new IntersectionObserver(es=>{buyIn=es[es.length-1].isIntersecting;syncBar()},{rootMargin:'-120px 0px -120px 0px'}).observe($('#buy'));
 
 /* ---------- modal helpers ---------- */
@@ -1722,7 +1807,7 @@ if(!RM&&!(window.gsap&&window.ScrollTrigger)&&'IntersectionObserver' in window){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);
     /* once revealed, give the element back its own hover transitions and drop the stagger delay */
     if(!t.matches('.yr2')){const done=ev=>{if(ev.target!==t)return;t.removeEventListener('transitionend',done);t.classList.remove('rv','in');t.style.transitionDelay=''};t.addEventListener('transitionend',done)}}}),{rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll(sel).forEach((el,i)=>{if(el.closest('.hero'))return;el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].indexOf(el):0;el.style.transitionDelay=(Math.min(sib,4)*.08)+'s';io.observe(el)});
+  document.querySelectorAll(sel).forEach((el,i)=>{if(el.closest('.hx'))return;el.classList.add('rv');const sib=el.parentElement?[...el.parentElement.children].indexOf(el):0;el.style.transitionDelay=(Math.min(sib,4)*.08)+'s';io.observe(el)});
 }else if(RM||!(window.gsap&&window.ScrollTrigger))document.querySelectorAll('.yr2').forEach(e=>e.classList.add('in'));
 
 /* statement: split into words, light each one as it crosses the trigger line, in reading order */
@@ -1823,7 +1908,7 @@ mm.add('(prefers-reduced-motion: no-preference)',()=>{
   try{
     /* 1. generic reveals, batched so items that enter together stagger together */
     const sel='.sec h2,.sec .kick,.sec .lede,.routine>div,.ampm>div,.free3>li,.big39,.ebook,.vs thead,.vs tbody tr,.line3>div,.bas>div,.vgrid,.labt,.bq2 figure,.cost>div,.faqs,.ps,.prog,.claimcard,.cd4,.tcard,.bridge,.build h3,.bsteps li';
-    const reveal=$$(sel).filter(el=>!el.closest('.hero,.scrim,.drawer'));
+    const reveal=$$(sel).filter(el=>!el.closest('.hx,.scrim,.drawer'));
     gsap.set(reveal,{autoAlpha:0,y:34});hidden.push(...reveal);
     ScrollTrigger.batch(reveal,{start:'top 90%',once:true,
       onEnter:b=>gsap.to(b,{autoAlpha:1,y:0,duration:1.1,stagger:.09,overwrite:'auto',clearProps:'transform,opacity,visibility'})});
@@ -1922,30 +2007,30 @@ if(odo){
 }
 
 /* arrow island on the main buttons */
-$$('.hero .hcta,.regret .btn,.final .btn,.claim .btn.wide').forEach(b=>{if(b.querySelector('.ar'))return;b.insertAdjacentHTML('beforeend','<span class="ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>')});
+$$('.hx-cta,.regret .btn,.final .btn,.claim .btn.wide').forEach(b=>{if(b.querySelector('.ar'))return;b.insertAdjacentHTML('beforeend','<span class="ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>')});
 
 if(fine&&!RM){
   /* spotlight follows the pointer over cards */
   document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.reviews .bq figure');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
   /* main buttons lean toward the pointer */
-  $$('.hero .hcta,.regret .btn,.final .btn').forEach(b=>{
+  $$('.hx-cta,.regret .btn,.final .btn').forEach(b=>{
     b.classList.add('mag');
     b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${((e.clientX-r.left)/r.width-.5)*10}px,${((e.clientY-r.top)/r.height-.5)*8}px)`});
     b.addEventListener('pointerleave',()=>{b.style.transform=''});
   });
   /* a small burst when the main button is pressed */
-  $$('.hero .hcta,.regret .btn').forEach(b=>b.addEventListener('click',e=>window.karnConfetti&&karnConfetti({at:[e.clientX,e.clientY]})));
+  $$('.hx-cta,.regret .btn').forEach(b=>b.addEventListener('click',e=>window.karnConfetti&&karnConfetti({at:[e.clientX,e.clientY]})));
 }
 
 /* hero entrance and parallax with GSAP */
 if(!RM&&window.gsap){
   if(window.ScrollTrigger){
-    gsap.to('.hbundle',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.to('.hx-prods',{yPercent:-8,ease:'none',scrollTrigger:{trigger:'.hx',start:'top top',end:'bottom top',scrub:true}});
   }
 }
 
 /* hero light: a soft light on the portrait that follows the pointer (fine pointers only) */
-(function(){const h=document.querySelector('.hero'),sp=h&&h.querySelector('.spot');
+(function(){const h=document.querySelector('.hx'),sp=h&&h.querySelector('.spot');
   if(!sp||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
   let tx=72,ty=34,x=72,y=34,run=false;
   const step=()=>{x+=(tx-x)*.08;y+=(ty-y)*.08;sp.style.setProperty('--sx',x.toFixed(2)+'%');sp.style.setProperty('--sy',y.toFixed(2)+'%');if(Math.abs(tx-x)+Math.abs(ty-y)>.05)requestAnimationFrame(step);else run=false};
@@ -1958,11 +2043,6 @@ if(!RM&&window.gsap){
   addEventListener('scroll',()=>{if(!q){q=true;requestAnimationFrame(u)}},{passive:true});addEventListener('resize',u);u();
 })();
 
-/* big type band: the three words slide sideways as the page scrolls past */
-(function(){const bb=document.querySelector('.bigband'),row=bb&&bb.querySelector('.bbrow');if(!row)return;
-  if(RM||!(window.gsap&&window.ScrollTrigger)){bb.classList.add('st');return}
-  gsap.fromTo(row,{x:0},{x:()=>-Math.max(0,row.scrollWidth-innerWidth),ease:'none',scrollTrigger:{trigger:bb,start:()=>0,end:()=>bb.getBoundingClientRect().bottom+scrollY,scrub:.5,invalidateOnRefresh:true}});
-})();
 
 })();
 </script>

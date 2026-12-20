@@ -188,3 +188,13 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **Removed**: the hero string lights (`.garland` markup, JS and CSS), hero glitter dots, the load-time confetti, the "See how to unlock it" button inside the hero offer card, the gold ticker band, and the 2027 seal on the order card. Confetti still fires on game win and register success.
 - **Added**: a big type band (`.bigband`: Unbothered, An edge, Magnetic) that slides sideways with scroll (static and wrapped under reduced motion); a soft light that follows the pointer on the hero portrait (fine pointers only); a thin gold reading-progress line at the top; on desktop, hovering one portrait card dims the other two.
 - No factual claims, prices, codes or the H1 were changed.
+
+## 24. First screen rebuilt, flat navigation, 4.90 rating
+
+- **Type band removed** (`.bigband` markup, CSS and script).
+- **Hero rebuilt** as `<section class="hx">` (old `.hero` markup replaced; the old `.hero`, `.hb`, `.xmas` CSS is now unused and can be deleted). One path: rating pill, H1 (plain text, unchanged), italic sub, then one offer panel (price, countdown, button, trust ticks). On laptop the product trio sits under the portrait; on phones it sits under the face.
+- **Fit rule**: on laptops (1280x600 and up) and phones (360x640 and up) everything down to "Free shipping / Cash on delivery / Dermatologist-tested" is visible without scrolling. The italic sub line hides on phones shorter than 760px and on laptops shorter than 640px; the rating pill and product thumbs also hide on phones shorter than 700px.
+- **Rating** now reads "4.90 from 26 reviews" (site name dropped) in the hero and in the reviews block. The pill uses a plain translucent dark fill with a light blur, no glass highlights.
+- **Navigation**: solid ink header (no blur), logo left, "See the offer" outline pill and bag right (`#saved` text still changes as rewards unlock). The offer bar is 36px, text centred; the prev/next arrows are hidden on phones (it still rotates by itself).
+- **Fonts**: only two families are used and loaded: Libre Baskerville (headings, prices) and Outfit (everything else). Checked on the rendered page. No other font is loaded.
+- **Owner check**: 4.90 replaces 4.92 on the owner's say-so; confirm it matches karnmen.com.
