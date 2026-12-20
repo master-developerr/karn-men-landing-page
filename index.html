@@ -1194,6 +1194,43 @@ html{scroll-padding-top:76px}
   .hx-price s{font-size:.9rem}
 }
 
+/* value stack: what it is worth and what you pay */
+.free3 .fw{display:flex;align-items:baseline;justify-content:center;gap:12px;margin:14px 0 0;font-variant-numeric:tabular-nums}
+.free3 .fw s{color:rgba(244,240,234,.62);font-size:.9375rem;text-decoration-thickness:1.5px;text-decoration-color:rgba(244,240,234,.7)}
+.free3 .fw i{font:400 1.6rem/1 "Libre Baskerville",Georgia,serif;font-style:normal;color:var(--gold)}
+.worth{background:var(--ink2)}
+.worth .whead{text-align:center}
+.worth .whead h2{font-size:clamp(2rem,3.8vw,3.2rem);max-width:20ch;margin:0 auto;text-wrap:balance}
+.worth .whead .kick::after{margin-inline:auto}
+.worth .whead .lede{margin:16px auto 0;max-width:38ch}
+.wl{text-align:left;max-width:860px;margin:clamp(32px,4vw,52px) auto 0;border-top:1px solid rgba(201,164,92,.4);font-variant-numeric:tabular-nums}
+.wh,.wrow{display:grid;grid-template-columns:minmax(0,1fr) 6rem 5rem;column-gap:20px;align-items:center}
+.wh{padding:12px 0;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--t2);text-align:right}
+.wrow{padding:20px 0;border-bottom:1px solid var(--line)}
+.wrow h3{font:400 clamp(1.05rem,1.6vw,1.25rem)/1.3 "Libre Baskerville",Georgia,serif;color:var(--t)}
+.wrow p{margin:6px 0 0;font-size:.9375rem;line-height:1.5;color:var(--t2);max-width:46ch}
+.wrow s{position:relative;justify-self:end;text-decoration:none;font-size:1.05rem;color:var(--t2)}
+.wrow s::after{content:"";position:absolute;left:-3px;right:-3px;top:54%;height:1.5px;background:var(--wine);transform-origin:left center;transition:transform .8s var(--ease) .3s}
+.wl.pre s::after{transform:scaleX(0)}
+.wl.pre.on s::after{transform:scaleX(1)}
+.wrow b{justify-self:end;font:400 1.5rem/1 "Libre Baskerville",Georgia,serif;color:var(--gold)}
+.wtot{border-bottom:1px solid rgba(201,164,92,.4);background:rgba(201,164,92,.06);padding-inline:14px;margin-inline:-14px}
+.wtot h3{font-size:1.35rem}
+.wtot p{color:var(--gold)}
+.wtot s{font-size:1.2rem}
+.wtot b{font-size:2rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wcta{margin-top:clamp(28px,3.5vw,40px);text-align:center}
+.wnote{max-width:62ch;margin:20px auto 0;text-align:center;font-size:.8125rem;line-height:1.6;color:var(--t2)}
+@media(max-width:640px){
+  .wh,.wrow{grid-template-columns:minmax(0,1fr) 4.6rem 3.6rem;column-gap:10px}
+  .wrow s{font-size:.9375rem}
+  .wrow b{font-size:1.25rem}
+  .wtot b{font-size:1.5rem}
+  .wtot s{font-size:1rem}
+  .wh{font-size:.6875rem;letter-spacing:.08em}
+}
+@media(prefers-reduced-motion:reduce){.wl.pre s::after{transform:scaleX(1);transition:none}}
 /* calm pass: fewer effects, a few deliberate moves */
 .cover .bk{background:linear-gradient(180deg,rgba(40,38,36,.35) 0%,rgba(10,9,9,.45) 42%,rgba(10,9,9,.97) 100%),url(img/the-man.jpg) 50% 8%/cover #1a1717}
 .hero .spot{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle 400px at var(--sx,72%) var(--sy,34%),rgba(255,232,190,.12),transparent 72%);mix-blend-mode:screen}
@@ -1261,9 +1298,9 @@ html{scroll-padding-top:76px}
     <p class="lede dealsub">Register once and all three unlock.</p>
   </div>
   <ol class="free3">
-    <li><em>Free</em><strong>Ebook</strong><span>The Looksmaxxing Blueprint: skin, grooming and first impressions</span></li>
-    <li><em>Free</em><strong>42 days</strong><b>Daily routine checklist</b><span>A chart to tick off your routine every morning and night</span></li>
-    <li><em>Free</em><strong>7 days</strong><b>Big Day plan</b><span>Seven days to look your sharpest for a wedding, interview or date</span></li>
+    <li><em>Free</em><strong>Ebook</strong><span>The Looksmaxxing Blueprint: skin, grooming and first impressions</span><p class="fw"><s>Worth &#8377;499</s><i>&#8377;0</i></p></li>
+    <li><em>Free</em><strong>42 days</strong><b>Daily routine checklist</b><span>A chart to tick off your routine every morning and night</span><p class="fw"><s>Worth &#8377;299</s><i>&#8377;0</i></p></li>
+    <li><em>Free</em><strong>7 days</strong><b>Big Day plan</b><span>Seven days to look your sharpest for a wedding, interview or date</span><p class="fw"><s>Worth &#8377;399</s><i>&#8377;0</i></p></li>
   </ol>
   <div class="ebwrap" id="ebook"><div class="ebook">
     <div class="cover"><span class="tagfree">FREE</span><div class="bk"><small class="cvk">Looksmaxxing guide</small><div class="cvb"><strong>The Looksmaxxing Blueprint</strong><em>Look sharper. Carry yourself. Get noticed.</em><small class="cvn">KARN MEN &middot; 7 chapters</small></div></div></div>
@@ -1285,6 +1322,26 @@ html{scroll-padding-top:76px}
     </div>
   </div></div>
 </div></section>
+
+<section class="sec worth" id="worth"><div class="wrap">
+  <div class="whead">
+    <div class="kick">What you get</div>
+    <h2>&#8377;2,844 of value. Yours for &#8377;999.</h2>
+    <p class="lede">The full Routine plus three free extras, each priced on its own.</p>
+  </div>
+  <div class="wl pre" id="wl">
+    <div class="wh" aria-hidden="true"><span></span><span>Worth</span><span>You pay</span></div>
+    <div class="wrow"><div><h3>The Routine, 3 products</h3><p>Alpha Clear Facewash 100 ml, Derma Bright Serum 30 ml and SunDefy SPF 50 Sunscreen 50 ml</p></div><s><span class="sr">Worth </span>&#8377;1,647</s><b>&#8377;999</b></div>
+    <div class="wrow"><div><h3>Ebook: The Looksmaxxing Blueprint</h3><p>Seven chapters on skin, grooming and first impressions</p></div><s><span class="sr">Worth </span>&#8377;499</s><b>&#8377;0</b></div>
+    <div class="wrow"><div><h3>42-day routine tracker</h3><p>A chart to tick off your routine every morning and night</p></div><s><span class="sr">Worth </span>&#8377;299</s><b>&#8377;0</b></div>
+    <div class="wrow"><div><h3>Big Day plan</h3><p>Seven days to look your sharpest for a wedding, interview or date</p></div><s><span class="sr">Worth </span>&#8377;399</s><b>&#8377;0</b></div>
+    <div class="wrow wtot"><div><h3>Total</h3><p>You keep &#8377;1,845</p></div><s><span class="sr">Worth </span>&#8377;2,844</s><b>&#8377;999</b></div>
+  </div>
+  <div class="wcta"><a class="btn shine" href="#buy" data-ev="worth">Claim my New Year price</a></div>
+  <p class="wnote">&#8377;999 is the price once you unlock all three rewards: the card game, registering and paying online. Without them The Routine is &#8377;1,299. The ebook, tracker and plan are digital and unlock when you register. Worth is what each one is priced at on its own.</p>
+</div>
+<script>(function(){var w=document.getElementById('wl');if(!w||!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion:reduce)').matches){if(w)w.classList.remove('pre');return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){w.classList.add('on');io.disconnect()}})},{threshold:.35});io.observe(w)})();</script>
+</section>
 
 <section class="sec arch" id="man"><div class="wrap">
   <div class="kick">The man in the room</div>

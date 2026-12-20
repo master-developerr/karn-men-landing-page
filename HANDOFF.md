@@ -198,3 +198,10 @@ Scroll story: hero (become the man she notices first, 39% off, six weeks) -> off
 - **Navigation**: solid ink header (no blur), logo left, "See the offer" outline pill and bag right (`#saved` text still changes as rewards unlock). The offer bar is 36px, text centred; the prev/next arrows are hidden on phones (it still rotates by itself).
 - **Fonts**: only two families are used and loaded: Libre Baskerville (headings, prices) and Outfit (everything else). Checked on the rendered page. No other font is loaded.
 - **Owner check**: 4.90 replaces 4.92 on the owner's say-so; confirm it matches karnmen.com.
+
+## 25. Worth of each free extra, and the value section
+
+- Each free-extra card now shows a struck-through worth and a gold ₹0: ebook ₹499, 42-day tracker ₹299, Big Day plan ₹399.
+- New section `#worth` ("What you get") right after the extras: a ledger of The Routine (worth ₹1,647, pay ₹999) and the three extras (worth above, pay ₹0), total worth ₹2,844 against ₹999, "You keep ₹1,845", plus a claim button (`data-ev="worth"`).
+- The ₹999 is the price with all three rewards; the footnote says so and gives ₹1,299 without them.
+- **Owner must confirm the three worth amounts.** They are the owner's call, not measured prices; change them in the three `.fw` blocks and the `.wrow` rows, and recompute the headline total (₹1,647 + the three) and the "You keep" line. Values are static text, not tied to the `CODES`/price constants.
