@@ -374,6 +374,7 @@ input:focus{border-color:var(--pt);outline:none}
 .toc li::before{content:counter(c,decimal-leading-zero);font:400 .95rem "Libre Baskerville",serif;color:var(--wine)}
 .toc b{display:block;font-weight:500}
 .toc span{font-size:.875rem;color:var(--pt2)}
+.toc li{padding:8px 0}.toc span{font-size:.8125rem;line-height:1.35}
 .pb h4{font:400 1.05rem "Libre Baskerville",serif;margin:16px 0 6px}
 .pb p{margin:0 0 8px;max-width:none}
 .h1sub{font:400 clamp(1.25rem,2.6vw,1.9rem)/1.3 "Libre Baskerville",serif;font-style:italic;color:var(--gold);margin:18px auto 0;max-width:none}
@@ -1198,6 +1199,45 @@ html{scroll-padding-top:76px}
 .free3 .fw{display:flex;align-items:baseline;justify-content:center;gap:12px;margin:14px 0 0;font-variant-numeric:tabular-nums}
 .free3 .fw s{color:rgba(244,240,234,.62);font-size:.9375rem;text-decoration-thickness:1.5px;text-decoration-color:rgba(244,240,234,.7)}
 .free3 .fw i{font:400 1.6rem/1 "Libre Baskerville",Georgia,serif;font-style:normal;color:var(--gold)}
+/* free extras v2: picture on top, text underneath, nothing overlaps */
+ol.free3.fxs{gap:18px;max-width:1040px}
+ol.free3.fxs>li,ol.free3.fxs>li:nth-child(n){display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;aspect-ratio:auto;min-height:0;padding:0;overflow:hidden;text-align:left;background:#120e0d;border:1px solid rgba(201,164,92,.3);border-radius:10px;box-shadow:0 18px 34px -22px rgba(30,18,6,.7)}
+.fxi{aspect-ratio:4/3;flex:none;background:#1a1512 50% 50%/cover no-repeat;position:relative;overflow:hidden}
+.fxi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,9,9,0) 55%,rgba(18,14,13,.85) 100%)}
+.fxi.eb{--h:190px;display:flex;align-items:center;justify-content:center;perspective:1000px;background:radial-gradient(120% 90% at 50% 40%,#3a2f27 0%,#17110f 75%)}
+@supports(height:1cqh){.fxi.eb{container-type:size;--h:86cqh}}
+.fxi.eb::after{display:none}
+.bkw{--w:calc(var(--h)*.705);--d:calc(var(--h)*.12);position:relative;z-index:1;width:var(--w);height:var(--h);transform-style:preserve-3d}
+.bk3{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(-6deg) rotateY(28deg)}
+.bf{position:absolute;display:block;backface-visibility:hidden}
+.bfr{inset:0;transform:translateZ(calc(var(--d)/2));background:url(img/ebook-cover.jpg) 50% 50%/cover #0a0909;border-radius:1px 4px 4px 1px}
+.bfr::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,rgba(255,255,255,.16) 0,rgba(255,255,255,0) 4%,rgba(0,0,0,.34) 5.5%,rgba(255,255,255,.07) 8%,rgba(255,255,255,0) 22%,rgba(255,255,255,0) 100%)}
+.bsp{top:0;left:calc((100% - var(--d))/2);width:var(--d);height:100%;transform:rotateY(-90deg) translateZ(calc(var(--w)/2));background:linear-gradient(90deg,#1a1514,#0d0a0a);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:8% 0;color:#e8dcc4;overflow:hidden}
+.bsp i{font:400 calc(var(--d)*.42)/1 "Libre Baskerville",Georgia,serif;font-style:normal;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}
+.bsp b{font:500 calc(var(--d)*.3)/1 Outfit,sans-serif;letter-spacing:.14em;color:var(--gold);writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}
+.btp{left:0;top:calc((100% - var(--d))/2);width:100%;height:var(--d);transform:rotateX(90deg) translateZ(calc(var(--h)/2));background:repeating-linear-gradient(0deg,#d8ccb6 0 1px,#efe6d6 1px 3px)}
+.bbk{inset:0;transform:rotateY(180deg) translateZ(calc(var(--d)/2));background:#120e0d}
+.bksh{position:absolute;left:50%;bottom:7%;width:calc(var(--h)*.95);height:9%;transform:translateX(-46%);background:radial-gradient(closest-side,rgba(0,0,0,.7),rgba(0,0,0,0));filter:blur(5px)}
+.fxt{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:6px 22px 24px;flex:1 1 auto;min-height:0}
+ol.free3.fxs .fxt em{position:static;font:600 .7rem/1 Outfit,sans-serif;font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+ol.free3.fxs .fxt b{font:400 1.3rem/1.25 "Libre Baskerville",Georgia,serif;color:#f4f0ea}
+ol.free3.fxs .fxt span{margin:0;max-width:none;font-size:.9375rem;line-height:1.55;color:rgba(244,240,234,.84)}
+ol.free3.fxs .fxt .fw{justify-content:flex-start;margin:auto 0 0;padding-top:10px}
+ol.free3.fxs{align-items:stretch;grid-auto-rows:auto}
+@media(max-width:699px){.fxi{aspect-ratio:16/10}.fxt{padding:6px 18px 22px}ol.free3.fxs .fxt b{font-size:1.2rem}}
+/* ebook contents: the first six chapters are open */
+.ebook .toc{columns:1}
+.toclock{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;max-width:none;box-sizing:border-box;margin:-10px 0 24px;padding:14px 16px;border:1px dashed rgba(153,62,81,.5);border-radius:8px;background:#fff;font-size:.875rem;line-height:1.5;color:var(--pt2)}
+.toclock svg{flex:0 0 22px;width:22px;height:22px;fill:none;stroke:var(--wine);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.toclock b{color:var(--pt);font-weight:500}
+@media(min-width:901px){.ebwrap .ebook{align-items:start}.ebwrap .ebook>.cover{position:sticky;top:96px}}
+.peek{margin-top:clamp(32px,5vw,56px);padding-top:clamp(24px,4vw,40px);border-top:1px solid var(--pline)}
+.peekh{text-align:center;font:600 .72rem/1 Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--wine);margin-bottom:22px}
+.peekrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3vw,32px)}
+.peekrow figure{margin:0}
+.peekrow img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid var(--pline);box-shadow:0 18px 30px -18px rgba(30,18,6,.45)}
+.peekrow figcaption{margin-top:10px;font-size:.8125rem;line-height:1.45;color:var(--pt2);text-align:center}
+@media(max-width:699px){.peekrow{grid-template-columns:repeat(3,minmax(0,78%));overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}.peekrow figure{scroll-snap-align:center}}
 .worth{background:var(--ink2)}
 .worth .whead{text-align:center}
 .worth .whead h2{font-size:clamp(2rem,3.8vw,3.2rem);max-width:20ch;margin:0 auto;text-wrap:balance}
@@ -1213,6 +1253,9 @@ html{scroll-padding-top:76px}
 .wrow s::after{content:"";position:absolute;left:-3px;right:-3px;top:54%;height:1.5px;background:var(--wine);transform-origin:left center;transition:transform .8s var(--ease) .3s}
 .wl.pre s::after{transform:scaleX(0)}
 .wl.pre.on s::after{transform:scaleX(1)}
+.wl.gs s::after{transition:none;transform:scaleX(var(--k,1))}
+@media(max-width:640px){.wl.gs .wrow{padding-block:9px}.wl.gs .wrow h3{font-size:.98rem}.wl.gs .wrow p{margin-top:2px;font-size:.78rem;line-height:1.35}.wl.gs .wtot{padding-block:12px}.wl.gs .wh{padding-block:6px}}
+@media(max-height:780px){.wl.gs .wrow{padding-block:11px}.wl.gs .wrow p{margin-top:3px;font-size:.875rem;line-height:1.4}.wl.gs .wh{padding-block:8px}}
 .wrow b{justify-self:end;font:400 1.5rem/1 "Libre Baskerville",Georgia,serif;color:var(--gold)}
 .wtot{border-bottom:1px solid rgba(201,164,92,.4);background:rgba(201,164,92,.06);padding-inline:14px;margin-inline:-14px}
 .wtot h3{font-size:1.35rem}
@@ -1304,33 +1347,41 @@ html{scroll-padding-top:76px}
     <h2>Three free extras come with your New Year offer.</h2>
     <p class="lede dealsub">Register once and all three unlock.</p>
   </div>
-  <ol class="free3">
-    <li><em>Free</em><strong>Ebook</strong><span>The Looksmaxxing Blueprint: skin, grooming and first impressions</span><p class="fw"><s>Worth &#8377;499</s><i>&#8377;0</i></p></li>
-    <li><em>Free</em><strong>42 days</strong><b>Daily routine checklist</b><span>A chart to tick off your routine every morning and night</span><p class="fw"><s>Worth &#8377;299</s><i>&#8377;0</i></p></li>
-    <li><em>Free</em><strong>7 days</strong><b>Big Day plan</b><span>Seven days to look your sharpest for a wedding, interview or date</span><p class="fw"><s>Worth &#8377;399</s><i>&#8377;0</i></p></li>
+  <ol class="free3 fxs">
+    <li><div class="fxi eb"><div class="bksh"></div><div class="bkw"><div class="bk3" role="img" aria-label="The Looksmaxxing Blueprint ebook, shown as a 3D book"><span class="bf bfr"></span><span class="bf bsp"><i>The Looksmaxxing Blueprint</i><b>KARN MEN</b></span><span class="bf btp"></span><span class="bf bbk"></span></div></div></div><div class="fxt"><em>Free ebook</em><b>The Looksmaxxing Blueprint</b><p class="fw"><s>Worth &#8377;499</s><i>&#8377;0</i></p></div></li>
+    <li><div class="fxi" style="background-image:url(img/ex-checklist.jpg);background-position:50% 40%"></div><div class="fxt"><em>Free tracker</em><b>42 day routine checklist</b><p class="fw"><s>Worth &#8377;299</s><i>&#8377;0</i></p></div></li>
+    <li><div class="fxi" style="background-image:url(img/ex-tie.jpg);background-position:80% 30%"></div><div class="fxt"><em>Free plan</em><b>7 day Big Day plan</b><p class="fw"><s>Worth &#8377;399</s><i>&#8377;0</i></p></div></li>
   </ol>
   <div class="ebwrap" id="ebook"><div class="ebook">
-    <div class="cover"><span class="tagfree">FREE</span><div class="bk"><small class="cvk">Looksmaxxing guide</small><div class="cvb"><strong>The Looksmaxxing Blueprint</strong><em>Look sharper. Carry yourself. Get noticed.</em><small class="cvn">KARN MEN &middot; 7 chapters</small></div></div></div>
+    <div class="cover"><span class="tagfree">FREE</span><div class="bk"><small class="cvk">Looksmaxxing guide</small><div class="cvb"><strong>The Looksmaxxing Blueprint</strong><em>Look sharper. Carry yourself. Get noticed.</em><small class="cvn">KARN MEN &middot; 15 chapters</small></div></div></div>
     <div>
       <div class="kick" style="margin-bottom:10px">Free ebook</div>
       <h3 style="font-size:clamp(1.5rem,2.6vw,2rem)">The Looksmaxxing Blueprint</h3>
       <p class="ebsub">The looksmaxxing guide for Indian men: look sharper, carry yourself and get noticed.</p>
-      <div class="ebfacts"><span><b>7</b> chapters</span><span>Written for <b>Indian skin</b> and weather</span><span><b>&#8377;0</b> with this offer</span></div>
+      <div class="ebfacts"><span><b>15</b> chapters</span><span>Written for <b>Indian skin</b> and weather</span><span><b>&#8377;0</b> with this offer</span></div>
       <ol class="toc">
-        <li><span><b>Looksmaxxing starts with your skin</b>The tissue test for oily, dry or combination skin</span></li>
-        <li><span><b>The morning minute</b>Wash, dry and the two-finger sunscreen rule</span></li>
-        <li><span><b>The night minute</b>What to take off and what to put on before sleep</span></li>
-        <li><span><b>Five mistakes most men make</b>And the simple fix for each</span></li>
-        <li><span><b>Gym, beard and bike</b>Sweat, helmets and the places men forget</span></li>
-        <li><span><b>How to be noticed</b>Grooming, posture, eye contact and starting a conversation</span></li>
-        <li><span><b>Your six-week tracker</b>How to see your progress week by week</span></li>
+        <li><span><b>The framework</b>What people notice, the four layers and the 80/20 rule</span></li>
+        <li><span><b>Find your priority</b>A five minute self-audit and a plan for your type</span></li>
+        <li><span><b>Skin</b>Tissue test, morning and night routine, ingredients rated by evidence</span></li>
+        <li><span><b>Hair</b>Cuts by face shape, scalp care, the Norwood scale</span></li>
+        <li><span><b>Beard and grooming</b>Patchy beards, shaving without bumps, brows</span></li>
+        <li><span><b>Jawline and face</b>Bone versus fat, neck and posture, the truth on mewing</span></li>
       </ol>
+      <p class="toclock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span><b>Chapters 7 to 15 unlock with your order.</b> Nine more chapters, the 42 day plan and a tracker you can print.</span></p>
       <button class="btn shine" type="button" data-reg>Unlock my free ebook and 10% off</button>
+    </div>
+  </div>
+  <div class="peek"><div class="peekh">A look inside</div>
+    <div class="peekrow">
+      <figure><img src="img/eb-p2.jpg" alt="Ebook page: skin ingredients rated by evidence" width="590" height="835" decoding="async"><figcaption>Chapter 3: ingredients, rated Strong, Moderate or Limited</figcaption></figure>
+      <figure><img src="img/eb-p3.jpg" alt="Ebook page: find your face shape and the right cut" width="590" height="835" decoding="async"><figcaption>Chapter 4: your face shape and the cut that suits it</figcaption></figure>
+      <figure><img src="img/eb-p4.jpg" alt="Ebook page: where a jawline really comes from" width="590" height="835" decoding="async"><figcaption>Chapter 6: what decides a jawline, and what can change it</figcaption></figure>
     </div>
   </div></div>
 </div></section>
 
 <section class="sec worth" id="worth"><div class="wrap">
+  <div class="wpin">
   <div class="whead">
     <div class="kick">What you get</div>
     <h2>&#8377;2,844 of value. Yours for &#8377;999.</h2>
@@ -1339,10 +1390,11 @@ html{scroll-padding-top:76px}
   <div class="wl pre" id="wl">
     <div class="wh" aria-hidden="true"><span></span><span>Worth</span><span>You pay</span></div>
     <div class="wrow"><div><h3>The Routine, 3 products</h3><p>Alpha Clear Facewash 100 ml, Derma Bright Serum 30 ml and SunDefy SPF 50 Sunscreen 50 ml</p></div><s><span class="sr">Worth </span>&#8377;1,647</s><b>&#8377;999</b></div>
-    <div class="wrow"><div><h3>Ebook: The Looksmaxxing Blueprint</h3><p>Seven chapters on skin, grooming and first impressions</p></div><s><span class="sr">Worth </span>&#8377;499</s><b>&#8377;0</b></div>
+    <div class="wrow"><div><h3>Ebook: The Looksmaxxing Blueprint</h3><p>Fifteen chapters on skin, hair, jawline, body, style and presence</p></div><s><span class="sr">Worth </span>&#8377;499</s><b>&#8377;0</b></div>
     <div class="wrow"><div><h3>42-day routine tracker</h3><p>A chart to tick off your routine every morning and night</p></div><s><span class="sr">Worth </span>&#8377;299</s><b>&#8377;0</b></div>
     <div class="wrow"><div><h3>Big Day plan</h3><p>Seven days to look your sharpest for a wedding, interview or date</p></div><s><span class="sr">Worth </span>&#8377;399</s><b>&#8377;0</b></div>
     <div class="wrow wtot"><div><h3>Total</h3><p>You keep &#8377;1,845</p></div><s><span class="sr">Worth </span>&#8377;2,844</s><b>&#8377;999</b></div>
+  </div>
   </div>
   <div class="wcta"><a class="btn shine" href="#buy" data-ev="worth">Claim my New Year price</a></div>
   <p class="wnote">&#8377;999 is the price once you unlock all three rewards: the card game, registering and paying online. Without them The Routine is &#8377;1,299. The ebook, tracker and plan are digital and unlock when you register. Worth is what each one is priced at on its own.</p>
@@ -1967,7 +2019,7 @@ window.karnSpark=function(card){
    Without them, or with prefers-reduced-motion, the page is fully readable and the CSS fallbacks run. */
 (function(){
 if(!window.gsap||!window.ScrollTrigger)return;
-gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
 gsap.defaults({ease:'expo.out',duration:1});
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const mm=gsap.matchMedia();
@@ -2039,7 +2091,58 @@ mm.add('(prefers-reduced-motion: no-preference)',()=>{
     gsap.set(hidden,{autoAlpha:1,x:0,y:0,clearProps:'all'});
     if(cnt)cnt.textContent=cnt.dataset.count;
   }
-  return()=>{delete window.karnProg};
+  /* 9. value table: pinned, scrubbed reveal. Worth shows alone at the right, slides in, strikes off, then You pay appears. */
+  try{
+    const wl=$('#wl'),wp=$('.wpin'),wc=$('.wcta'),wn=$('.wnote');
+    if(wl&&wp){
+      const rows=$$('.wrow',wl),sEls=rows.map(x=>$('s',x)),bEls=rows.map(x=>$('b',x));
+      const hs=$$('.wh span',wl),hWorth=hs[1],hPay=hs[2],shiftEls=[...sEls,hWorth];
+      const target=wp.offsetHeight<=innerHeight-130?wp:wl;
+      /* distance from the Worth column to the You pay column, read from layout so transforms never skew it */
+      const shift=el=>{const ref=el===hWorth?hPay:$('b',el.parentNode);return ref.offsetLeft+ref.offsetWidth-(el.offsetLeft+el.offsetWidth)};
+      wl.classList.remove('pre');wl.classList.add('gs');
+      gsap.set([...bEls,hPay],{autoAlpha:0});
+      const phone=()=>innerWidth<700;
+      const tl=gsap.timeline({defaults:{ease:'power2.inOut'},scrollTrigger:{trigger:target,pin:target,scrub:.6,anticipatePin:1,invalidateOnRefresh:true,refreshPriority:1,
+        start:()=>{const top=Math.max(72,55+((innerHeight-55-64)-target.offsetHeight)/2);return 'top '+Math.round(top)},
+        end:()=>'+='+Math.round(innerHeight*(phone()?1.15:1.5))}});
+      /* one move per row: the Worth figure slides toward the middle, the strike draws across it while it slides,
+         and the You pay figure arrives from the right once the Worth figure has cleared its column, so nothing overlaps */
+      const rowAt=.25,gap=.2,slide=.9;
+      tl.to({},{duration:.25});
+      rows.forEach((row,i)=>{
+        const t=rowAt+i*gap,s=sEls[i],b=bEls[i];
+        tl.fromTo(s,{x:()=>shift(s)},{x:0,duration:slide},t)
+          .fromTo(s,{'--k':0},{'--k':1,duration:.55,ease:'power2.out'},t+.3)
+          .to(s,{opacity:.5,duration:.45,ease:'none'},t+.4)
+          .fromTo(b,{autoAlpha:0,x:22,y:0},{autoAlpha:1,x:0,duration:.55,ease:'power2.out'},t+.52);
+      });
+      tl.fromTo(hWorth,{x:()=>shift(hWorth)},{x:0,duration:slide},rowAt)
+        .fromTo(hPay,{autoAlpha:0,x:22},{autoAlpha:1,x:0,duration:.55,ease:'power2.out'},rowAt+.52)
+        .to({},{duration:.45});
+      hidden.push(wc,wn);gsap.set([wc,wn],{autoAlpha:0,y:22});
+      ScrollTrigger.create({trigger:wc,start:'top 94%',once:true,onEnter:()=>gsap.to([wc,wn],{autoAlpha:1,y:0,duration:1,stagger:.14,clearProps:'transform'})});
+    }
+  }catch(err){console.warn('KARN value reveal skipped',err);const w=$('#wl');if(w){w.classList.remove('gs');w.classList.remove('pre')}gsap.set(['.wcta','.wnote','.wrow b','.wh span'],{autoAlpha:1,clearProps:'all'})}
+  /* 10. free extras: the ebook is a real 3D book. It turns in once, floats, and follows the pointer. */
+  try{
+    const bk=$('.bk3'),wrap=$('.bkw');
+    if(bk&&wrap){
+      const card=bk.closest('li');
+      gsap.set(bk,{rotationX:-10,rotationY:52,y:18,autoAlpha:0});
+      ScrollTrigger.create({trigger:card,start:'top 88%',once:true,onEnter:()=>{
+        gsap.timeline()
+          .to(bk,{autoAlpha:1,y:0,rotationX:-6,rotationY:28,duration:1.8,ease:'expo.out'})
+          .to(bk,{y:-5,rotationY:33,duration:3.4,ease:'sine.inOut',yoyo:true,repeat:-1});
+      }});
+      if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+        const rx=gsap.quickTo(wrap,'rotationX',{duration:.9,ease:'power3'}),ry=gsap.quickTo(wrap,'rotationY',{duration:.9,ease:'power3'});
+        card.addEventListener('pointermove',e=>{const b=card.getBoundingClientRect();ry(((e.clientX-b.left)/b.width-.5)*22);rx(-((e.clientY-b.top)/b.height-.5)*14)});
+        card.addEventListener('pointerleave',()=>{ry(0);rx(0)});
+      }
+    }
+  }catch(err){console.warn('KARN book motion skipped',err);gsap.set('.bk3',{autoAlpha:1,clearProps:'transform'})}
+  return()=>{delete window.karnProg;const w=$('#wl');if(w)w.classList.remove('gs')};
 });
 addEventListener('load',()=>ScrollTrigger.refresh());
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>ScrollTrigger.refresh());
