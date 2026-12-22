@@ -1771,10 +1771,13 @@ function add(w){
 }
 document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a)add(a.dataset.add)});
 const sbar=$('#sbar');
-let heroGone=false,buyIn=false;
-const syncBar=()=>sbar.classList.toggle('on',heroGone&&!buyIn);
+let heroGone=false,buyIn=false,worthIn=false;
+const syncBar=()=>sbar.classList.toggle('on',heroGone&&!buyIn&&!worthIn);
 new IntersectionObserver(es=>{const en=es[es.length-1];heroGone=!en.isIntersecting&&en.boundingClientRect.top<0;syncBar()}).observe($('.hx'));
 new IntersectionObserver(es=>{buyIn=es[es.length-1].isIntersecting;syncBar()},{rootMargin:'-120px 0px -120px 0px'}).observe($('#buy'));
+/* the "What you get" section pins and plays its own reveal, so the claim bar stays out of it */
+const worthEl=$('#worth');
+if(worthEl)new IntersectionObserver(es=>{worthIn=es[es.length-1].isIntersecting;syncBar()},{rootMargin:'-35% 0px -72px 0px'}).observe(worthEl);
 
 /* ---------- modal helpers ---------- */
 let lastFocus=null;
